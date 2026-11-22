@@ -15986,18 +15986,18 @@
   {
     "job": {
       "id": "6d8c27e313c9a0693b9c3e8236c2d5cb",
-      "title": "1.000+ vacatures voor Ai Automation en werk: 19 juni 2026| Indeed",
+      "title": "1.000+ vacatures voor Ai Automation en werk: 16 ... - Indeed",
       "company": "",
-      "location": "Rotterdam",
+      "location": "",
       "url": "https://nl.indeed.com/q-ai-automation-vacatures.html?vjk=78248dca126f2313",
-      "snippet": "Ai Automation vacatures. Ai & Data Starter Rotterdam, Solutions Engineer, Automation Engineer en meer op Indeed.com",
+      "snippet": "Are interested in AI, automation and new ways of working with data. During your internship, you will work alongside experienced finance professionals and gain\u2026",
       "source": "ddg:indeed",
-      "date_found": "2026-06-23T09:33:12.931466"
+      "date_found": "2026-11-22T13:59:42.530141"
     },
     "score": 0,
-    "reason": "Search results aggregate page, not a specific job listing. No actionable information provided.",
-    "embed_sim": 0.3104745149612427,
-    "ai_native_score": 0.604915201663971
+    "reason": "API error",
+    "embed_sim": 0.40536898374557495,
+    "ai_native_score": 0.6437865495681763
   },
   {
     "job": {
@@ -25266,18 +25266,18 @@
   {
     "job": {
       "id": "bd0ceca8954b3987332d9daa86b56a45",
-      "title": "2.000+ vacatures voor Developer en werk: 2 augustus 2026| Indeed",
+      "title": "1.000+ vacatures voor Developer en werk: 21 november 2026| Indeed",
       "company": "",
       "location": "",
       "url": "https://nl.indeed.com/Developer-vacatures",
-      "snippet": "Experience with a component library (for example Storybook) and with AI-assisted development, where you review everything yourself. All roles at HCI require a VOG (certificate of conduct), because we work for the healthcare domain.",
+      "snippet": "Developer vacatures. Front End Developer, Full Stack Developer, Back End Developer en meer op Indeed.com",
       "source": "ddg:indeed",
-      "date_found": "2026-08-02T08:16:42.796779"
+      "date_found": "2026-11-22T14:00:04.759948"
     },
     "score": 0,
-    "reason": "Generic search results aggregator, not a specific job listing. No actionable role information. Cannot assess relevance.",
-    "embed_sim": 0.38197216391563416,
-    "ai_native_score": 0.640840470790863
+    "reason": "API error",
+    "embed_sim": 0.2829785943031311,
+    "ai_native_score": 0.5127264261245728
   },
   {
     "job": {
@@ -33030,14 +33030,14 @@
       "company": "",
       "location": "",
       "url": "https://nl.indeed.com/q-ai-product-developer-vacatures.html",
-      "snippet": "Jij bent een nieuwsgierige en gedreven developer die energie krijgt van het bouwen aan innovatieve software. Je denkt in oplossingen, werkt graag samen met collega's uit verschillende disciplines en vindt het leuk om nieuwe technologie\u00ebn, zoals AI, toe te passen in de praktijk.",
+      "snippet": "Als Full-stack Developer ontwikkel je end-to-end applicaties en platformcomponenten die de hoteloperatie slimmer, sneller en meer datagedreven maken. Je werkt in een modern Azure-landschap waarin data, events en AI samenkomen en draagt bij aan innovatieve oplossingen die dagelijks worden gebruikt binnen meer dan 70 Van der Valk hotels.",
       "source": "ddg:indeed",
-      "date_found": "2026-09-21T11:53:29.472564"
+      "date_found": "2026-11-22T14:00:04.759908"
     },
-    "score": 2,
-    "reason": "Generic 'AI Product Developer' search results. Snippet suggests building innovative software with AI, which aligns more with building AI products than enabling team adoption. No specific role details or location provided.",
-    "embed_sim": 0.35332950949668884,
-    "ai_native_score": 0.6765730977058411
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.2790408134460449,
+    "ai_native_score": 0.4272773861885071
   },
   {
     "job": {
@@ -38126,5 +38126,69 @@
     "reason": "API error",
     "embed_sim": 0.5058459639549255,
     "ai_native_score": 0.7343862056732178
+  },
+  {
+    "job": {
+      "id": "c2141ea2a041cfc2e84e68c6480cc55d",
+      "title": "Vacature: Data Enablement Engineer \u2013 Data & AI Enablement ...",
+      "company": "",
+      "location": "",
+      "url": "https://www.glassdoor.nl/job-listing/vacature-data-enablement-engineer-data-ai-enablement-view-vacancy-nn-group-JV_IC3049115_KO0,65_KE66,74.htm?jl=1010330568360",
+      "snippet": "You will be part of the Data & AI Enablement team and work with Data and AI engineers, Data Scientists, Product Owners, Engineering Managers, platform, governance, security and architecture specialists, and business stakeholders. You will also collaborate with the Data Engineer Guild and other communities to scale reusable practices across NN ...",
+      "source": "ddg:glassdoor",
+      "date_found": "2026-11-22T13:59:05.718479"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3700910210609436,
+    "ai_native_score": 0.6016663312911987
+  },
+  {
+    "job": {
+      "id": "4529008e25e8e9982c97490de52fb302",
+      "title": "AI Developer in Groningen bij Universitair Medisch Centrum ...",
+      "company": "Universitair Medisch Centrum ...",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1111980/ai-developer",
+      "snippet": "4 days ago \u00b7 Artificial Intelligence verandert de gezondheidszorg in hoog tempo. Van slimme data-analyse en voorspellende modellen tot generatieve AI-toepassingen die zorgprofessionals ondersteunen in hun dagelijkse werk. Wil jij als AI Developer jouw expertise\u2026",
+      "source": "ddg:magnet",
+      "date_found": "2026-11-22T13:59:14.875419"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.33889347314834595,
+    "ai_native_score": 0.6548214554786682
+  },
+  {
+    "job": {
+      "id": "f7f8aa7bc163b2655f3d98e8d792ab01",
+      "title": "100+ vacatures voor Ai en werk in \u201cthuiswerk\u201d 20 november ...",
+      "company": "",
+      "location": "",
+      "url": "https://nl.indeed.com/q-ai-l-\u201cthuiswerk\u201d-vacatures.html",
+      "snippet": "What We Offer Remote Work & Flexibility: Work 100% remotely from Germany, France, Belgium, or the Netherlands, with flexible working hours. Responsibility & Impact: Drive our Group-wide AI transformation with a high degree of autonomy, short decision-making processes, and room for your own ideas. Global Collaboration & Development: Work with international teams across our worldwide ...",
+      "source": "ddg:indeed",
+      "date_found": "2026-11-22T13:59:42.530171"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.26246410608291626,
+    "ai_native_score": 0.6337941288948059
+  },
+  {
+    "job": {
+      "id": "9f9f8138543f392e869a827a4f4d8e48",
+      "title": "AI-Trainer &-adoptiespecialist | WerkenbijDefensie.nl",
+      "company": "WerkenbijDefensie.nl",
+      "location": "",
+      "url": "https://werkenbijdefensie.nl/vacatures/niet-militaire-vacatures/ai-trainer-adoptiespecialist-e81757",
+      "snippet": "Nov 15, 2026 \u00b7 AI-Trainer &-adoptiespecialist | WerkenbijDefensie.nl",
+      "source": "ddg:web-nl",
+      "date_found": "2026-11-22T14:00:26.674853"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.2984257936477661,
+    "ai_native_score": 0.7478713393211365
   }
 ]
