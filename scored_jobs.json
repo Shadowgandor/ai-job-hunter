@@ -10962,18 +10962,18 @@
   {
     "job": {
       "id": "af2f44816e7a700c01ed8dec8efd4b4d",
-      "title": "De vacaturesite met vacatures, banen... | Nationale Vacaturebank",
-      "company": "Nationale Vacaturebank",
-      "location": "Utrecht",
+      "title": "De vacaturesite met vacatures, banen, stages en bijbanen ...",
+      "company": "",
+      "location": "",
       "url": "https://www.nationalevacaturebank.nl/",
-      "snippet": "Ergotherapeut in Utrecht. Hr medewerker in Rotterdam. Magazijnmedewerker in Breda. Onderwijsassistent in Utrecht. Onderzoeker in 's-Gravenhage. Algemeen verpleegkundige in Rotterdam.",
-      "source": "ddg:web-nl",
-      "date_found": "2026-08-14T07:18:37.148642"
+      "snippet": "Tips & tools Salariswijzer Bruto Netto Calculator Carrieretips Veelgestelde vragen Vacatures, stages en bijbanen Werkgevers Vacature plaatsen CV's zoeken Bekijk tarieven Inloggen DPG Media Over Nationale Vacaturebank DPG Media vacatures Intermediair HBO vacatures Download de app Ontdek duizenden vacatures en vind de baan die \u00e9cht bij je past.",
+      "source": "ddg:indeed",
+      "date_found": "2026-11-23T17:14:56.400795"
     },
     "score": 0,
-    "reason": "Job board directory page, not a specific role; includes nursing, HR, warehouse positions - no relevance to candidate profile",
-    "embed_sim": -0.03779494762420654,
-    "ai_native_score": 0.5282125473022461
+    "reason": "API error",
+    "embed_sim": 0.07995392382144928,
+    "ai_native_score": 0.5068434476852417
   },
   {
     "job": {
@@ -13810,18 +13810,18 @@
   {
     "job": {
       "id": "18c035e7be8d9d48b119da6c2e4ca730",
-      "title": "222.000+ vacatures voor Zoeken en werk: 14 juni 2026| Indeed",
+      "title": "221.000+ vacatures voor Zoeken en werk: 23 november 2026| Indeed",
       "company": "",
       "location": "",
       "url": "https://nl.indeed.com/Zoeken-vacatures",
-      "snippet": "Zoeken vacatures. Medewerker Klantenservice, Winkelleider Zorgwinkel, Bedrijfsleider en meer op Indeed.com",
-      "source": "ddg:glassdoor",
-      "date_found": "2026-06-16T11:06:56.923426"
+      "snippet": "Wij geven je het vertrouwen, jij brengt de energie. Maak jij het team compleet? Zin om te starten als parttime verkoopmedewerker in Gamma Groningen-Oost? Solliciteer vandaag nog! Heb je vragen over deze vacature? Neem gerust contact met ons op via groningen-oost@gamma.nl of bel naar +31 50 3181792.",
+      "source": "ddg:indeed",
+      "date_found": "2026-11-23T17:14:56.400806"
     },
     "score": 0,
-    "reason": "This is a generic search results landing page unrelated to AI or tech roles.",
-    "embed_sim": 0.06923352181911469,
-    "ai_native_score": 0.5503021478652954
+    "reason": "API error",
+    "embed_sim": 0.07433708012104034,
+    "ai_native_score": 0.5380380749702454
   },
   {
     "job": {
@@ -16566,14 +16566,14 @@
       "company": "Indeed",
       "location": "",
       "url": "https://nl.indeed.com/",
-      "snippet": "Met Indeed kan je miljoenen vacatures online bekijken en de volgende stap in je carri\u00e8re vinden. Met middelen voor het zoeken naar vacatures, cvs, bedrijfsreviews en meer, steunen we je tijdens elke stap.",
+      "snippet": "Een vacature plaatsen | Indeed voor werkgevers Een vacature plaatsen op Indeed Indeed-tarieven: de kosten van vacatureplaatsingen Veelgestelde vragen over Indeed voor werkgevers",
       "source": "ddg:indeed",
-      "date_found": "2026-06-25T08:56:16.882280"
+      "date_found": "2026-11-23T17:14:56.400767"
     },
     "score": 0,
-    "reason": "Generic job search platform homepage. Not a specific job listing. Cannot evaluate.",
-    "embed_sim": 0.016406608745455742,
-    "ai_native_score": 0.4646543562412262
+    "reason": "API error",
+    "embed_sim": -0.009973516687750816,
+    "ai_native_score": 0.5656001567840576
   },
   {
     "job": {
