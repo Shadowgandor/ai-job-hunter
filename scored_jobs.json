@@ -38190,5 +38190,101 @@
     "reason": "API error",
     "embed_sim": 0.2984257936477661,
     "ai_native_score": 0.7478713393211365
+  },
+  {
+    "job": {
+      "id": "7e7b9dab7dd2147cbb7d774015a3ba14",
+      "title": "Elektrotechniek voor bedrijven, woningen en duurzame ...",
+      "company": "",
+      "location": "",
+      "url": "https://www.kosterelektrotechniek.nl/",
+      "snippet": "Bij Koster Elektrotechniek krijgt u \u00e9\u00e9n partner voor het hele traject. Van het eerste gesprek en een helder advies tot de professionele installatie en het onderhoud van uw systemen, wij regelen het. Met meer dan 30 jaar ervaring en een team van gecertificeerde vakmensen bent u verzekerd van kwaliteit en veiligheid, voor vandaag \u00e9n voor de toekomst.",
+      "source": "ddg:magnet",
+      "date_found": "2026-11-24T16:55:25.951464"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.16368761658668518,
+    "ai_native_score": 0.639308750629425
+  },
+  {
+    "job": {
+      "id": "946ddae8f5ec458d7381f00dfe3687dd",
+      "title": "Elektrotechnische installaties - Koster Elektrotechniek B.V.",
+      "company": "Koster Elektrotechniek B.V.",
+      "location": "",
+      "url": "https://www.kosterelektrotechniek.nl/woningen/elektrotechnische-installaties/",
+      "snippet": "Bij nieuwe woningbouwprojecten komt meer kijken dan alleen het neerzetten van een solide constructie. Een veilige, effici\u00ebnte en toekomstbestendige elektrotechnische installatie vormt de ruggengraat van iedere moderne woning. Daarom is het van groot belang om vanaf het eerste ontwerp samen te werken met een partner die niet alleen deskundig is, maar ook meedenkt en ontzorgt. Koster ...",
+      "source": "ddg:magnet",
+      "date_found": "2026-11-24T16:55:25.951481"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.10113400220870972,
+    "ai_native_score": 0.6345798373222351
+  },
+  {
+    "job": {
+      "id": "8671c6e088c62430b740909311170c7e",
+      "title": "Revisie kleine verdeler - Koster Elektrotechniek B.V.",
+      "company": "Koster Elektrotechniek B.V.",
+      "location": "",
+      "url": "https://www.kosterelektrotechniek.nl/referenties/revisie-kleine-verdeler/",
+      "snippet": "Klein van formaat, groot belang: revisie van een verdeelkast Ook een kleine verdeelkast verdient aandacht. Bij deze ruim vijftien jaar oude kast hebben we versleten onderdelen vervangen en de bedrading vernieuwd. Want ook bij kleinere werkzaamheden staan kwaliteit en veiligheid bij ons voorop.",
+      "source": "ddg:magnet",
+      "date_found": "2026-11-24T16:55:25.951514"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.046212226152420044,
+    "ai_native_score": 0.4444061517715454
+  },
+  {
+    "job": {
+      "id": "15d2934b349d2ff74682760b6fb02b6b",
+      "title": "Renovatie - Koster Elektrotechniek B.V.",
+      "company": "Koster Elektrotechniek B.V.",
+      "location": "",
+      "url": "https://www.kosterelektrotechniek.nl/woningen/renovatie/",
+      "snippet": "Koster Elektrotechniek helpt u besparen op verlichtingskosten door onder meer de aanleg van: energiezuinige (led-)lampen systemen voor aanwezigheids- en bewegingsdetectie. Hiermee kunt u vaak zo'n 20% op uw verlichtingskosten besparen.",
+      "source": "ddg:magnet",
+      "date_found": "2026-11-24T16:55:25.951527"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.05976272374391556,
+    "ai_native_score": 0.5904074907302856
+  },
+  {
+    "job": {
+      "id": "3e571559276346792d03432c2fd8854b",
+      "title": "Elektrotechnische installaties - Koster Elektrotechniek B.V.",
+      "company": "Koster Elektrotechniek B.V.",
+      "location": "",
+      "url": "https://www.kosterelektrotechniek.nl/utiliteitsbouw/elektrotechnische-installaties/",
+      "snippet": "Bij het realiseren of onderhouden van moderne gebouwen speelt een betrouwbare elektrotechnische installatie een cruciale rol. Of het nu gaat om nieuwbouw, renovatie of het waarborgen van de continu\u00efteit van bestaande systemen: de kwaliteit van de elektrotechniek bepaalt voor een groot deel het comfort, de veiligheid en de effici\u00ebntie van een pand. Koster Elektrotechniek ondersteunt ...",
+      "source": "ddg:indeed",
+      "date_found": "2026-11-24T16:56:05.477549"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.15827593207359314,
+    "ai_native_score": 0.5699677467346191
+  },
+  {
+    "job": {
+      "id": "e7ea5ab49421882aaa4470924b7a9cbc",
+      "title": "Opnieuw BRL 6000-gecertificeerd - Koster Elektrotechniek B.V.",
+      "company": "Koster Elektrotechniek B.V.",
+      "location": "",
+      "url": "https://www.kosterelektrotechniek.nl/nieuws/opnieuw-brl-6000-gecertificeerd/",
+      "snippet": "Oct 22, 2026 \u00b7 Van een meterkast bij u thuis tot de complete elektrotechnische installatie van een groot kantoorpand: bij Koster Elektrotechniek staan kwaliteit en veiligheid voorop. Met onze vernieuwde BRL 6000-certificering onderstrepen we dat we deze belofte ook waarmaken.",
+      "source": "ddg:indeed",
+      "date_found": "2026-11-24T16:56:05.477575"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.1268162578344345,
+    "ai_native_score": 0.5246860980987549
   }
 ]
