@@ -38286,5 +38286,133 @@
     "reason": "API error",
     "embed_sim": 0.1268162578344345,
     "ai_native_score": 0.5246860980987549
+  },
+  {
+    "job": {
+      "id": "dd3bcd1a4eaf587b9c0fce174aacfe5a",
+      "title": "Vacature: AI engineer, Inspectie Leefomgeving en Transport ...",
+      "company": "",
+      "location": "",
+      "url": "https://www.werkenvoornederland.nl/vacatures/ai-engineer-ILT-2026-9526",
+      "snippet": "Hoe zet je AI in om het toezicht op de veiligheid en leefbaarheid van Nederland slimmer en effectiever te maken? Als AI engineer bij de Inspectie Leefomgeving en Transport (ILT) ontwikkel je innovatieve AI-oplossingen die verder gaan dan een experiment of prototype.",
+      "source": "ddg:web-nl",
+      "date_found": "2026-11-25T16:44:17.232022"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.23176540434360504,
+    "ai_native_score": 0.7051719427108765
+  },
+  {
+    "job": {
+      "id": "c9fd0352c02b7a87e1b6dd6e7627ef3e",
+      "title": "9 vacatures voor artificial intelligence develope in ...",
+      "company": "",
+      "location": "",
+      "url": "https://www.glassdoor.nl/Vacature/nederland--artificial-intelligence-develope-vacatures-SRCH_IL.0,9_IN178_KO10,43.htm",
+      "snippet": "Zoek vacatures voor Artificial intelligence develope in Nederland met bedrijfsbeoordelingen en salarissen. 9 vacatures voor Artificial intelligence develope in Nederland.",
+      "source": "ddg:glassdoor",
+      "date_found": "2026-11-25T16:44:25.740940"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.17905452847480774,
+    "ai_native_score": 0.6469186544418335
+  },
+  {
+    "job": {
+      "id": "77ad59e43f72d4babab0a88bd0c5646e",
+      "title": "AI stagiair \u2013 CBS - Werken in AI",
+      "company": "Werken in AI",
+      "location": "",
+      "url": "https://werkeninai.nl/ai-stagiair-cbs/",
+      "snippet": "Je bent bijna klaar met jouw universitaire opleiding, met als studierichting Artificial Intelligence of Computer Science and Engineering en zoekt een afstudeerstage om deze studie succesvol af te ronden.",
+      "source": "ddg:werkeninai",
+      "date_found": "2026-11-25T16:44:29.702981"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.35135430097579956,
+    "ai_native_score": 0.7712631821632385
+  },
+  {
+    "job": {
+      "id": "6286b58a73149cf7675f56276e472911",
+      "title": "AI Software Engineer (.NET, React) in Utrecht | Pearson ...",
+      "company": "Pearson ...",
+      "location": "Utrecht",
+      "url": "https://pearsonpartners.nl/vacature/ai-software-engineer-net-react/",
+      "snippet": "Oct 23, 2026 \u00b7 Een softwarebedrijf in de provincie Utrecht bouwt een cloudplatform voor accountants, administratiekantoren en ondernemers. Het team neemt een AI Software Engineer aan.",
+      "source": "ddg:web-nl",
+      "date_found": "2026-11-25T16:44:58.337242"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3211408257484436,
+    "ai_native_score": 0.6414442658424377
+  },
+  {
+    "job": {
+      "id": "aeaa5d38a431a358125bd328d6fd869c",
+      "title": "Software Engineer AI in Utrecht | Pearson & Partners",
+      "company": "Pearson & Partners",
+      "location": "Utrecht",
+      "url": "https://pearsonpartners.nl/vacature/software-engineer-ai/",
+      "snippet": "Oct 27, 2026 \u00b7 Een softwarebedrijf in de provincie Utrecht bouwt een cloudplatform voor accountants, administratiekantoren en ondernemers. Het team neemt een Software Engineer AI aan.",
+      "source": "ddg:web-nl",
+      "date_found": "2026-11-25T16:44:58.337263"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.43031173944473267,
+    "ai_native_score": 0.7567890286445618
+  },
+  {
+    "job": {
+      "id": "91eac8de002fac8711c3998ec3762a9d",
+      "title": "AI Agent Engineer in Hilversum bij Hunkem\u00f6ller | Magnet.me",
+      "company": "Hunkem\u00f6ller",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1114467/ai-agent-engineer",
+      "snippet": "16 hours ago \u00b7 This position is for an AI Agent Engineer to build and run AI agents that take on the routine work in Hunkem\u00f6ller's head office roles. When a role opens, you work with the department to map its work, judge honestly how much an agent can take on, and\u2026",
+      "source": "ddg:magnet",
+      "date_found": "2026-11-25T16:45:21.360303"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4195234775543213,
+    "ai_native_score": 0.666466236114502
+  },
+  {
+    "job": {
+      "id": "00d5602b815c0240ae5a9c318aa978b9",
+      "title": "AI & Automation Engineer in Eindhoven bij SendCloud | Magnet ...",
+      "company": "Sendcloud",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1111768/ai---automation-engineer",
+      "snippet": "Nov 18, 2026 \u00b7 As a AI & Automation Engineer, you are first and foremost a builder. You design and build AI agents, AI workflows, automations and data solutions that boost internal efficiency and power decision-making across Sendcloud.",
+      "source": "ddg:magnet",
+      "date_found": "2026-11-25T16:45:21.360326"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3959236145019531,
+    "ai_native_score": 0.634872317314148
+  },
+  {
+    "job": {
+      "id": "6dfe96b599f2cbd2c15235f657cec4b4",
+      "title": "AI Solution Engineer in Utrecht bij Capgemini | Magnet.me",
+      "company": "Capgemini",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1113842/ai-solution-engineer",
+      "snippet": "3 days ago \u00b7 As an AI Solution Engineer within the ADM practice, you design and build production-grade AI and automation solutions that enhance application development and maintenance delivery.",
+      "source": "ddg:magnet",
+      "date_found": "2026-11-25T16:45:21.360335"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.43193376064300537,
+    "ai_native_score": 0.694936215877533
   }
 ]
