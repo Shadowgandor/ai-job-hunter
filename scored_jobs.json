@@ -28962,18 +28962,18 @@
   {
     "job": {
       "id": "3d9551246e68bd010dfe32b7ecdde8e0",
-      "title": "50+ vacatures voor Ai Enablement Specialist en werk - Indeed",
+      "title": "50+ vacatures voor Ai Enablement Specialist en werk: 25 ...",
       "company": "",
       "location": "",
       "url": "https://nl.indeed.com/q-ai-enablement-specialist-vacatures.html",
-      "snippet": "Ai Enablement Specialist vacatures. Forward Deployed Engineer, Specialist, IT Technician en meer op Indeed.com.",
+      "snippet": "Ai Enablement Specialist vacatures. Content Marketing Manager, Product Owner, Senior Market Analyst en meer op Indeed.com",
       "source": "ddg:indeed",
-      "date_found": "2026-08-28T18:09:31.092725"
+      "date_found": "2026-11-26T16:19:26.093447"
     },
     "score": 0,
-    "reason": "Not a specific job listing \u2014 generic Indeed search results page. Title 'AI Enablement Specialist' is promising, but no actual job details, company, location, or requirements provided to evaluate.",
-    "embed_sim": 0.33753788471221924,
-    "ai_native_score": 0.6914593577384949
+    "reason": "API error",
+    "embed_sim": 0.3300379812717438,
+    "ai_native_score": 0.6650840044021606
   },
   {
     "job": {
@@ -32994,18 +32994,18 @@
   {
     "job": {
       "id": "70b93eaf3dd6ae447572a1d1c876a21c",
-      "title": "228 vacatures voor adoptie consultant in Nederland | Glassdoor",
+      "title": "233 vacatures voor adoptie consultant in Nederland | Glassdoor",
       "company": "Glassdoor",
       "location": "",
       "url": "https://www.glassdoor.nl/Vacature/nederland-adoptie-consultant-vacatures-SRCH_IL.0,9_IN178_KO10,28.htm",
-      "snippet": "Zoek vacatures voor Adoptie consultant in Nederland met bedrijfsreviews en salarissen. 228 vacatures voor Adoptie consultant in Nederland.",
+      "snippet": "Zoek vacatures voor Adoptie consultant in Nederland met bedrijfsreviews en salarissen. 233 vacatures voor Adoptie consultant in Nederland.",
       "source": "ddg:glassdoor",
-      "date_found": "2026-09-21T11:53:19.918694"
+      "date_found": "2026-11-26T16:18:46.034451"
     },
     "score": 0,
-    "reason": "Generic search results page for 'Adoption Consultant' roles across Netherlands. No specific job listing, no details, and 'adoption' here likely refers to business process adoption, not AI tool adoption in engineering teams.",
-    "embed_sim": 0.1638525426387787,
-    "ai_native_score": 0.5948784947395325
+    "reason": "API error",
+    "embed_sim": 0.16411331295967102,
+    "ai_native_score": 0.6029126644134521
   },
   {
     "job": {
@@ -38414,5 +38414,133 @@
     "reason": "API error",
     "embed_sim": 0.43193376064300537,
     "ai_native_score": 0.694936215877533
+  },
+  {
+    "job": {
+      "id": "fdc4959c7e6036247bd3d3c5e6134644",
+      "title": "Data Enablement Engineer \u2013 Data & AI Enablement - LinkedIn",
+      "company": "",
+      "location": "Den Haag",
+      "url": "https://nl.linkedin.com/jobs/view/data-enablement-engineer-\u2013-data-ai-enablement-at-nn-group-4492156248",
+      "snippet": "Nov 19, 2026 \u00b7 Solliciteer naar Data Enablement Engineer \u2013 Data & AI Enablement bij NN Group in Den Haag. Fulltime Senior medewerker rol. Bekijk verantwoordelijkheden, kwalificaties en vergelijkbare vacatures op LinkedIn.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-11-26T16:18:41.724368"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3732372522354126,
+    "ai_native_score": 0.6148035526275635
+  },
+  {
+    "job": {
+      "id": "0830731eecbfa707525971dd51c5eb3d",
+      "title": "AI Enablement Lead bij MR MARVIS - Amsterdam - LinkedIn",
+      "company": "Mr Marvis - Amsterdam - Linkedin",
+      "location": "Amsterdam",
+      "url": "https://nl.linkedin.com/jobs/view/ai-enablement-lead-at-mr-marvis-4478164027",
+      "snippet": "Solliciteer naar AI Enablement Lead bij MR MARVIS in Amsterdam. Fulltime Senior medewerker rol. Bekijk verantwoordelijkheden, kwalificaties en vergelijkbare vacatures op LinkedIn.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-11-26T16:18:41.724403"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.18589407205581665,
+    "ai_native_score": 0.6879616975784302
+  },
+  {
+    "job": {
+      "id": "89cd2a06f7c9ceb4241be133d1e53c69",
+      "title": "AI Engineer-Anthropic-University/Graduate Level - Netherlands ...",
+      "company": "Netherlands ...",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-engineer-anthropic-university-graduate-level-netherlands-western-europe-at-newrocket-4486441547",
+      "snippet": "NewRocket is seeking a hands-on AI Engineer \u2013 Campus and Graduate Level to support the design, development, testing, and deployment of AI-enabled solutions for enterprise clients.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-11-26T16:18:41.724414"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.47213268280029297,
+    "ai_native_score": 0.6648436784744263
+  },
+  {
+    "job": {
+      "id": "1b59b9d29900fe5766e15fa40e25aae5",
+      "title": "Senior Manager - Product and GTM Enablement - LinkedIn",
+      "company": "",
+      "location": "Amsterdam",
+      "url": "https://nl.linkedin.com/jobs/view/senior-manager-product-and-gtm-enablement-at-datasnipper-4484030728",
+      "snippet": "Solliciteer naar Senior Manager - Product and GTM Enablement bij DataSnipper in Amsterdam. Fulltime Senior medewerker rol. Bekijk verantwoordelijkheden, kwalificaties en vergelijkbare vacatures op LinkedIn.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-11-26T16:18:41.724419"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.16271033883094788,
+    "ai_native_score": 0.43105795979499817
+  },
+  {
+    "job": {
+      "id": "b4cfbafba59f6d805e7bb0b5ee7e0ab7",
+      "title": "200+ vacatures voor Ai Developer en werk in Rotterdam 23 ...",
+      "company": "",
+      "location": "",
+      "url": "https://nl.indeed.com/q-ai-developer-l-rotterdam-vacatures.html?vjk=eb76e2c5e0b0bc0a",
+      "snippet": "Ben jij een ervaren developer met een passie voor slimme software en AI? Wil je bouwen aan innovatieve toepassingen die direct bijdragen aan beter onderwijs en studiesucces?",
+      "source": "ddg:indeed",
+      "date_found": "2026-11-26T16:18:50.572551"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.2841726541519165,
+    "ai_native_score": 0.6281784772872925
+  },
+  {
+    "job": {
+      "id": "4b8968b8912910dff5c43041f1b2bd86",
+      "title": "Vacature: Machine learning engineer, Rijkswaterstaat - Werken ...",
+      "company": "Werken ...",
+      "location": "",
+      "url": "https://www.werkenvoornederland.nl/vacatures/machine-learning-engineer-RWS-2026-5889",
+      "snippet": "2 days ago \u00b7 Als medior machine learning engineer bij Rijkswaterstaat ontwikkel jij innovatieve AI-oplossingen die echt impact maken. Van generatieve AI tot slimme data-analyse: jouw werk helpt collega\u2019s beter beslissen en effici\u00ebnter werken.",
+      "source": "ddg:web-nl",
+      "date_found": "2026-11-26T16:19:08.637497"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.20213225483894348,
+    "ai_native_score": 0.6244804859161377
+  },
+  {
+    "job": {
+      "id": "e4abee6d2da68f8cadaf7fc76e10a194",
+      "title": "AI Solution Engineer in Amsterdam bij HEMA | Magnet.me",
+      "company": "Hema",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1110180/ai-solution-engineer",
+      "snippet": "Nov 13, 2026 \u00b7 Als AI Solution Engineer gebruik je AI om (AI-)toepassingen te bouwen die het werk van je HEMA-collega's \u00e9cht slimmer maken. Samen met collega\u2019s van verschillende teams zet je idee\u00ebn om in werkende oplossingen, in tools als Claude, Copilot, Lovable en Power Automate.",
+      "source": "ddg:magnet",
+      "date_found": "2026-11-26T16:19:30.781243"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3857712149620056,
+    "ai_native_score": 0.746124804019928
+  },
+  {
+    "job": {
+      "id": "ae4cae55193b38b509bdb9dd4eff8dc8",
+      "title": "Consultant AI Engineer | AI Lab in Amsterdam bij EY | Magnet ...",
+      "company": "Ey",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1118272/consultant-ai-engineer---ai-lab",
+      "snippet": "1 day ago \u00b7 We are seeking a Consultant AI Engineer | AI Lab to build, test and deploy enterprise-grade AI solutions. In this role, you will translate technical designs and business requirements into working AI applications, contribute to prototypes and develop\u2026",
+      "source": "ddg:magnet",
+      "date_found": "2026-11-26T16:19:30.781261"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.5288614630699158,
+    "ai_native_score": 0.6800511479377747
   }
 ]
