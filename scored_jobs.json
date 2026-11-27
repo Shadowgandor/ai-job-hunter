@@ -38542,5 +38542,133 @@
     "reason": "API error",
     "embed_sim": 0.5288614630699158,
     "ai_native_score": 0.6800511479377747
+  },
+  {
+    "job": {
+      "id": "814933f76b3bb1541654454584328fd9",
+      "title": "AI Developer (Azure) bij Next Force - Amsterdam - LinkedIn",
+      "company": "Next Force - Amsterdam - Linkedin",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-developer-azure-at-next-force-recruitment-4462318380",
+      "snippet": "In this role, you will design and build advanced AI agents, cloud-native services, retrieval pipelines, vector-based search systems, and custom copilots using Azure AI Foundry, Azure OpenAI,...",
+      "source": "ddg:linkedin",
+      "date_found": "2026-11-27T16:02:40.808908"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.39146143198013306,
+    "ai_native_score": 0.48742416501045227
+  },
+  {
+    "job": {
+      "id": "f544e6c0e53ad276ad970fc3ac4f63aa",
+      "title": "AI Platform Engineer Capabilities bij Kyndryl - Noord-Holland ...",
+      "company": "Kyndryl - Noord-Holland ...",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-platform-engineer-capabilities-at-kyndryl-4483621660",
+      "snippet": "Shape, maintain, and implement the long-term AI developer experience (DevEx) to reduce friction for engineering teams building AI applications. Drive the adoption of Machine Learning and Artificial Intelligence As a Platform (MAAP) capabilities across various domains.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-11-27T16:02:40.808922"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4837016463279724,
+    "ai_native_score": 0.5671288967132568
+  },
+  {
+    "job": {
+      "id": "9287ee5900c4ab17fc631e9a519987cb",
+      "title": "AI Platform Engineer bij Schuberg Philis - Schiphol-Rijk ...",
+      "company": "Schuberg Philis - Schiphol-Rijk ...",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-platform-engineer-at-schuberg-philis-4482894865",
+      "snippet": "Oct 23, 2026 \u00b7 Think Kubernetes platforms, deployment automation, observability, security and developer experience. Think AI workloads built around Large Language Models, retrieval systems, graph technologies and modern data platforms.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-11-27T16:02:40.808937"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.44591209292411804,
+    "ai_native_score": 0.49996843934059143
+  },
+  {
+    "job": {
+      "id": "441e744c4d8780d9719b097d5b8fb4db",
+      "title": "Platform Engineer (Developer Enablement) in Utrecht bij Nedap ...",
+      "company": "Nedap ...",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1118666/platform-engineer--developer-enablement-",
+      "snippet": "1 day ago \u00b7 As Platform Engineer (Developer Enablement) in the Developer Enablement team, you\u2019ll help build the Cross Target Deployment Layer: one platform for all Nedap business units to run their applications on Kubernetes, so no team has to reinvent the whee\u2026",
+      "source": "ddg:magnet",
+      "date_found": "2026-11-27T16:02:48.937598"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3541191816329956,
+    "ai_native_score": 0.5290086269378662
+  },
+  {
+    "job": {
+      "id": "7ce127a512cb60d4014110042339efa2",
+      "title": "AI platform engineer in Eindhoven bij Itility | Magnet.me",
+      "company": "Itility",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1101629/ai-platform-engineer",
+      "snippet": "Oct 27, 2026 \u00b7 Wil jij werken op het snijvlak van cloud, platform engineering en AI? Bij Itility krijg je de ruimte om te bouwen aan een platform dat onze engineers en klantenteams helpt slimmer, effici\u00ebnter en veiliger te werken.",
+      "source": "ddg:magnet",
+      "date_found": "2026-11-27T16:02:48.937625"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.2766505181789398,
+    "ai_native_score": 0.5857368111610413
+  },
+  {
+    "job": {
+      "id": "17768557c70707324934ef3e8c6cd406",
+      "title": "AI-consultancy en Adoptie vacatures (244) | AI Vacatures",
+      "company": "AI Vacatures",
+      "location": "",
+      "url": "https://www.aivacatures.nl/vacatures/ai-consultancy-en-adoptie",
+      "snippet": "Bekijk 244 actuele vacatures voor AI-consultancy en Adoptie in Nederland en remote. Vergelijk salaris, werkplek en dienstverband en solliciteer direct.",
+      "source": "ddg:web-nl",
+      "date_found": "2026-11-27T16:03:20.804086"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.2793995141983032,
+    "ai_native_score": 0.7395836114883423
+  },
+  {
+    "job": {
+      "id": "0d93c0cd16c1fd3e09609ea6a7e3a57f",
+      "title": "Data and AI Office Lead in Rotterdam bij Eneco | Magnet.me",
+      "company": "Eneco",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1113796/data-and-ai-office-lead",
+      "snippet": "5 days ago \u00b7 The world we work in is constantly evolving. Eneco is a frontrunner in the energy transition, with new sustainable energy sources and innovative ways of energy storage and management. At the same time, our customers are changing rapidly, and the dig\u2026",
+      "source": "ddg:magnet",
+      "date_found": "2026-11-27T16:03:28.809825"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.16664278507232666,
+    "ai_native_score": 0.44631609320640564
+  },
+  {
+    "job": {
+      "id": "ae7564ca479d851feaeb76ae5397c4e4",
+      "title": "Data & AI Quality Engineering Architect bij CGI Nederland ...",
+      "company": "Cgi Nederland ...",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/data-ai-quality-engineering-architect-at-cgi-nederland-4480813203",
+      "snippet": "AI gaat in hoog tempo van pilots naar productie, en juist d\u00e1\u00e1r ontstaan de echte uitdagingen: betrouwbaarheid, non-regression, auditability, explainability, compliance en kostenbeheersing. Wil jij organisaties helpen om data & AI op schaal te industrialiseren, met quality en governance by design, dan is deze rol als Quality Engineering Architect \u2013 Data & AI Enablement iets voor jou.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-11-27T16:03:37.023658"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3121832013130188,
+    "ai_native_score": 0.6559578776359558
   }
 ]
