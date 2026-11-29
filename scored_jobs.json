@@ -33448,10 +33448,10 @@
       "url": "https://www.glassdoor.nl/job-listing/platform-enablement-ai-engineer-payoneer-JV_KO0,31_KE32,40.htm?jl=1010256260263",
       "snippet": "To operate at scale, the team builds and owns its internal platform, and is progressively evolving into an AI-native, automation-first function. This is a hands-on, individual-contributor position focused on engineering delivery and technical ownership rather than people management.",
       "source": "ddg:glassdoor",
-      "date_found": "2026-09-28T12:47:53.947093"
+      "date_found": "2026-11-29T14:59:37.508033"
     },
-    "score": 7,
-    "reason": "Platform Enablement & AI Engineer \u2014 strong match conceptually. Hands-on, individual-contributor, AI-native platform work is very aligned. No location provided but Payoneer may be remote-friendly. Missing detail on whether this is about enabling teams to use AI tools or building ML systems.",
+    "score": 0,
+    "reason": "API error",
     "embed_sim": 0.28249919414520264,
     "ai_native_score": 0.638856828212738
   },
@@ -38814,5 +38814,133 @@
     "reason": "API error",
     "embed_sim": 0.3396615982055664,
     "ai_native_score": 0.5885465145111084
+  },
+  {
+    "job": {
+      "id": "0d2bf3d9fc4ca9b0618d2827328c47d6",
+      "title": "38 vacatures voor ai engineer remote in Nederland | Glassdoor",
+      "company": "Glassdoor",
+      "location": "",
+      "url": "https://www.glassdoor.nl/Vacature/ai-engineer-remote-vacatures-SRCH_IN178_KO0,18.htm",
+      "snippet": "Zoek vacatures voor Ai engineer remote. Vind de juiste vacature voor Ai engineer remote met bedrijfsreviews en salarissen. 38 vacatures voor Ai engineer remote.",
+      "source": "ddg:glassdoor",
+      "date_found": "2026-11-29T14:59:13.748244"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.2552264332771301,
+    "ai_native_score": 0.6644209623336792
+  },
+  {
+    "job": {
+      "id": "1ab0b56da4647fd74295a99d3f8d84d9",
+      "title": "118 vacatures voor tooling engineer in Greup | Glassdoor",
+      "company": "Glassdoor",
+      "location": "",
+      "url": "https://www.glassdoor.nl/Vacature/greup-tooling-engineer-vacatures-SRCH_IL.0,5_IC3048771_KO6,22.htm",
+      "snippet": "Zoek naar vacatures voor Tooling engineer in Greup met bedrijfsreviews en salarissen. 118 vacatures voor Tooling engineer in Greup.",
+      "source": "ddg:glassdoor",
+      "date_found": "2026-11-29T14:59:13.748257"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.282190203666687,
+    "ai_native_score": 0.6608643531799316
+  },
+  {
+    "job": {
+      "id": "1226a376a410273a2e38946967776538",
+      "title": "Senior Software Engineer \u2013 AI Platform & Developer Tooling",
+      "company": "",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/senior-software-engineer-\u2013-ai-platform-developer-tooling-at-swisscom-4432319904",
+      "snippet": "Jul 1, 2026 \u00b7 You will be the hands-on engineer owning and evolving a portfolio of AI-adjacent products, ranging from full-stack web applications to developer CLI tools and AI agent infrastructure. You'll work at the intersection of backend engineering, cloud platforms, and the emerging world of AI agents, MCP (Model Context Protocol), and intelligent tooling.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-11-29T14:59:33.847248"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.6384720802307129,
+    "ai_native_score": 0.6684245467185974
+  },
+  {
+    "job": {
+      "id": "34912a11132f5368a08577e038daa4ec",
+      "title": "AI Engineer bij Accenture the Netherlands - Amsterdam ...",
+      "company": "Accenture The Netherlands - Amsterdam ...",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-engineer-at-accenture-the-netherlands-4489594643",
+      "snippet": "As an AI/ML Computational Scientist, you will design, build, and operationalize artificial intelligence and machine learning solutions for enterprise clients, combining custom models with cloud...",
+      "source": "ddg:linkedin",
+      "date_found": "2026-11-29T14:59:33.847271"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.403850793838501,
+    "ai_native_score": 0.5662534236907959
+  },
+  {
+    "job": {
+      "id": "6b0dac7089b9f917d438868ff66d9abe",
+      "title": "Senior AI Automation Engineer in Tilburg bij Basic Fit ...",
+      "company": "Basic Fit ...",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1118333/senior-ai-automation-engineer",
+      "snippet": "3 days ago \u00b7 Als Senior AI & Automation Engineer bouw je oplossingen waarmee business teams hun dagelijkse werkzaamheden slimmer uitvoeren. Samen met de Product Owner, business owners en gebruikers ontdek je automatiseringskansen en realiseer je oplossingen die in de praktijk werken.",
+      "source": "ddg:magnet",
+      "date_found": "2026-11-29T14:59:46.187721"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.36036497354507446,
+    "ai_native_score": 0.6706221699714661
+  },
+  {
+    "job": {
+      "id": "6a6d1949f49c01d1a5c3aecd05f174fc",
+      "title": "AI-specialist vacatures (57) | AI Vacatures",
+      "company": "AI Vacatures",
+      "location": "",
+      "url": "https://www.aivacatures.nl/vacatures/ai-specialist",
+      "snippet": "Bekijk 57 actuele vacatures voor AI-specialist in Nederland en remote. Vergelijk salaris, werkplek en dienstverband en solliciteer direct.",
+      "source": "ddg:web-nl",
+      "date_found": "2026-11-29T14:59:49.899539"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.34074974060058594,
+    "ai_native_score": 0.6912737488746643
+  },
+  {
+    "job": {
+      "id": "b25b74959e00783ee9c9358721942b9c",
+      "title": "3.000+ vacatures voor Way Working en werk: 2 juli 2026| Indeed",
+      "company": "",
+      "location": "",
+      "url": "https://nl.indeed.com/q-way-working-vacatures.html",
+      "snippet": "This role is a good fit for an operator who enjoys working with machines and likes solving practical technical issues. Work in a 3 or 5-shift schedule.",
+      "source": "ddg:indeed",
+      "date_found": "2026-11-29T14:59:54.170232"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.1562337577342987,
+    "ai_native_score": 0.650061845779419
+  },
+  {
+    "job": {
+      "id": "d6e19f0cca45b7379f24da5813164c08",
+      "title": "1.000+ vacatures voor Ai Design en werk: 27 november 2026| Indeed",
+      "company": "",
+      "location": "",
+      "url": "https://nl.indeed.com/q-ai-design-vacatures.html",
+      "snippet": "You\u2019ll work on designing and building innovative AI solutions and software components, experimenting with the latest AI technologies, frameworks, and tools and applying them to concrete client solutions.",
+      "source": "ddg:indeed",
+      "date_found": "2026-11-29T14:59:54.170265"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.32219865918159485,
+    "ai_native_score": 0.6046729683876038
   }
 ]
