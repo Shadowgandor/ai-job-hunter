@@ -14578,18 +14578,18 @@
   {
     "job": {
       "id": "0d9e2d06072fac828f93dcbfbf6e68d5",
-      "title": "853 vacatures voor ai developer in Amsterdam | Glassdoor",
+      "title": "931 vacatures voor ai developer in Amsterdam | Glassdoor",
       "company": "Glassdoor",
       "location": "Amsterdam",
       "url": "https://www.glassdoor.nl/Vacature/amsterdam-ai-developer-vacatures-SRCH_IL.0,9_IC3064478_KO10,22.htm",
-      "snippet": "Zoek vacatures voor Ai developer in Amsterdam met bedrijfsreviews en salarissen. 853 vacatures voor Ai developer in Amsterdam.",
+      "snippet": "Zoek vacatures voor Ai developer in Amsterdam met bedrijfsreviews en salarissen. 931 vacatures voor Ai developer in Amsterdam.",
       "source": "ddg:glassdoor",
-      "date_found": "2026-09-03T10:37:06.312473"
+      "date_found": "2026-11-30T18:15:20.261513"
     },
     "score": 0,
-    "reason": "Search results page/directory, not an actual job posting. Generic directory with 853 listings.",
-    "embed_sim": 0.2870563268661499,
-    "ai_native_score": 0.6780080199241638
+    "reason": "API error",
+    "embed_sim": 0.2941456139087677,
+    "ai_native_score": 0.6729179620742798
   },
   {
     "job": {
@@ -33016,12 +33016,12 @@
       "url": "https://nl.indeed.com/q-ai-developer-l-eindhoven-vacatures.html?vjk=da79705c793c1755",
       "snippet": "Ai Developer vacatures in Eindhoven. Developer, Senior .NET Developer, Software Tester en meer op Indeed.com",
       "source": "ddg:indeed",
-      "date_found": "2026-09-21T11:53:29.472547"
+      "date_found": "2026-11-30T18:15:11.215336"
     },
-    "score": 1,
-    "reason": "AI Developer roles in Eindhoven (outside preferred 40km range from Utrecht). Aggregate listing with no specific job details. Location does not match candidate requirement unless fully remote, which is not indicated.",
-    "embed_sim": 0.26539620757102966,
-    "ai_native_score": 0.6961159706115723
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.2653960883617401,
+    "ai_native_score": 0.6961158514022827
   },
   {
     "job": {
@@ -33698,18 +33698,18 @@
   {
     "job": {
       "id": "3556d88806a6ed2bb370446b7da1c3fe",
-      "title": "2.909 vacatures voor ai lead in Nederland | Glassdoor",
+      "title": "2.468 vacatures voor ai lead in Nederland | Glassdoor",
       "company": "Glassdoor",
       "location": "",
       "url": "https://www.glassdoor.nl/Vacature/nederland-ai-lead-vacatures-SRCH_IL.0,9_IN178_KO10,17.htm",
-      "snippet": "Zoek vacatures voor Ai lead in Nederland met bedrijfsreviews en salarissen. 2.909 vacatures voor Ai lead in Nederland.",
+      "snippet": "Zoek vacatures voor Ai lead in Nederland met bedrijfsreviews en salarissen. 2.468 vacatures voor Ai lead in Nederland.",
       "source": "ddg:glassdoor",
-      "date_found": "2026-09-30T11:51:48.370759"
+      "date_found": "2026-11-30T18:14:17.265143"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.10202779620885849,
-    "ai_native_score": 0.6608560085296631
+    "embed_sim": 0.10217039287090302,
+    "ai_native_score": 0.6528972387313843
   },
   {
     "job": {
@@ -38942,5 +38942,69 @@
     "reason": "API error",
     "embed_sim": 0.32219865918159485,
     "ai_native_score": 0.6046729683876038
+  },
+  {
+    "job": {
+      "id": "3bc036e6d2cd7d324ce72d3f0d4b57c7",
+      "title": "Leidschendam - Werken in AI",
+      "company": "Werken in AI",
+      "location": "",
+      "url": "https://werkeninai.nl/tag/leidschendam/feed/",
+      "snippet": "Leidschendam - \ud83e\udd16 Werken in AI Vacature: Fugro in Leidschendam zoekt een IT Project Manager Data and AI | Fulltime | Startdatum: geen Are you ready to lead the future of technology at Fugro? For our global IT team, we are looking for an IT Project Manager AI & Data who will be the lead behind our innovative AI and Data projects on a [\u2026]",
+      "source": "ddg:werkeninai",
+      "date_found": "2026-11-30T18:14:45.860295"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3549181818962097,
+    "ai_native_score": 0.6125193238258362
+  },
+  {
+    "job": {
+      "id": "358e88b30e932e2b745393f6fe37bd71",
+      "title": "AI Adoptie Specialist- Maastricht bij CGI Nederland ...",
+      "company": "Cgi Nederland ...",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-adoptie-specialist-maastricht-at-cgi-nederland-4494170546",
+      "snippet": "5 days ago \u00b7 Een AI-oplossing is pas een succes als mensen er dagelijks mee werken. Als AI Adoptie Specialist zorg jij dat dat gebeurt: je helpt organisaties medewerkers meenemen, vaardigheden op te...",
+      "source": "ddg:linkedin",
+      "date_found": "2026-11-30T18:14:50.148664"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.2163853943347931,
+    "ai_native_score": 0.7288606762886047
+  },
+  {
+    "job": {
+      "id": "4eca8f91465bbe9e2852064619aec4ba",
+      "title": "Applied AI Specialist bij Riverflex - Amsterdam - LinkedIn",
+      "company": "Riverflex - Amsterdam - Linkedin",
+      "location": "Amsterdam",
+      "url": "https://nl.linkedin.com/jobs/view/applied-ai-specialist-at-riverflex-4493875620",
+      "snippet": "3 days ago \u00b7 Solliciteer naar Applied AI Specialist bij Riverflex in Amsterdam. Fulltime Senior medewerker rol. Bekijk verantwoordelijkheden, kwalificaties en vergelijkbare vacatures op LinkedIn.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-11-30T18:14:50.148672"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4022449254989624,
+    "ai_native_score": 0.6582711935043335
+  },
+  {
+    "job": {
+      "id": "40a91bde07cebadd42dcb7075ec3474a",
+      "title": "AI-Trainer &-adoptiespecialist - Jobbird.com bij Jobster ...",
+      "company": "Jobster ...",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-trainer-adoptiespecialist-jobbird-com-at-jobster-4485412168",
+      "snippet": "Als AI- Trainer en Adoptiespecialist helpt u de NLDA om AI op een veilige, verantwoorde en bruikbare manier toe te passen. U adviseert collega\u2019s, ontwikkelt praktische ondersteuning en draagt bij...",
+      "source": "ddg:linkedin",
+      "date_found": "2026-11-30T18:14:50.148693"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.28617119789123535,
+    "ai_native_score": 0.7864118814468384
   }
 ]
