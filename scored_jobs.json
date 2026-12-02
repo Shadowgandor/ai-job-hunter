@@ -24002,18 +24002,18 @@
   {
     "job": {
       "id": "7d9bc52ebd7b9667d82be3a77bffba42",
-      "title": "Consultant AI in Zoetermeer bij Highberg B.V. | Magnet.me | #1057441 (nl)",
+      "title": "Consultant AI in Zoetermeer bij Highberg B.V. | Magnet.me",
       "company": "Highberg B.V.",
       "location": "",
       "url": "https://magnet.me/nl-NL/vacature/1057441/consultant-ai",
-      "snippet": "July 10, 2026 - Develop AI strategies and translate them into practical roadmaps, from initial pilots to organization-wide adoption and integration.",
+      "snippet": "You are experienced in working with a variety of AI tools and Large Language Models (LLMs). You are proactive, take initiative, and quickly find your way within complex organizations.",
       "source": "ddg:magnet",
-      "date_found": "2026-09-27T11:19:00.459029"
+      "date_found": "2026-12-02T01:03:18.343579"
     },
-    "score": 7,
-    "reason": "AI Consultant role in Zoetermeer (near Utrecht). Develops AI strategies and drives organization-wide adoption - aligns well with candidate's goal of championing AI adoption. Zoetermeer is ~25km from Utrecht. Good fit if strategy work translates to practical implementation.",
-    "embed_sim": 0.4565678536891937,
-    "ai_native_score": 0.7009987235069275
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3933895230293274,
+    "ai_native_score": 0.5341299772262573
   },
   {
     "job": {
@@ -32934,14 +32934,14 @@
       "company": "Capgemini",
       "location": "",
       "url": "https://www.magnet.me/nl-NL/vacature/888588/digital-adoption-specialist",
-      "snippet": "Wij zoeken een Digital Adoption specialist die (complexe) technische transformaties in de digitale werkplek vanuit een mensgerichte kant begeleidt en succesvol maakt. Je zorgt voor waardering van technologie bij de medewerkers en verhoogt de productiviteit en digitale vaardigheden in tijden van continue digitale werkplekverandering.",
+      "snippet": "Met Digital Adoption staat de medewerker centraal en verzekeren we het succes van technologie. Jouw uitdaging bestaat uit het snel doorgronden van de verandering en het leveren van een succesvol adoptieprogramma voor onze klanten.",
       "source": "ddg:magnet",
-      "date_found": "2026-09-20T10:33:58.374048"
+      "date_found": "2026-12-02T01:03:54.547011"
     },
-    "score": 3,
-    "reason": "Weak match. 'Digital Adoption Specialist' at Capgemini in Utrecht\u2014location is ideal, but focus appears to be on general digital workplace transformation and change management, not specifically AI tooling enablement. Lacks the technical AI champion/engineering focus candidate seeks. Title suggests broader organizational change work.",
-    "embed_sim": 0.1672932505607605,
-    "ai_native_score": 0.7157644629478455
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.0792059674859047,
+    "ai_native_score": 0.7241697907447815
   },
   {
     "job": {
@@ -33522,18 +33522,18 @@
   {
     "job": {
       "id": "f7e116ac55c8cfe2dae3361a777130e0",
-      "title": "50+ vacatures voor Ai Enablement Specialist en werk: 24 ...",
+      "title": "75+ vacatures voor Ai Enablement Specialist en werk: 30 ...",
       "company": "",
       "location": "",
       "url": "https://nl.indeed.com/q-ai-enablement-specialist-vacatures.html?vjk=208ab7fcbdafe9cd",
-      "snippet": "As a sales enablement specialist, you\u2019ll design, plan, and deliver end-to-end enablement programs for TOPdesk representatives.",
+      "snippet": "Als Power Platform Engineer bij Meijburg vertaal je bedrijfsbehoeften naar concrete, werkende oplossingen op het Microsoft Power Platform.",
       "source": "ddg:indeed",
-      "date_found": "2026-09-29T12:03:13.159412"
+      "date_found": "2026-12-02T01:03:37.207461"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.3264261484146118,
-    "ai_native_score": 0.6230101585388184
+    "embed_sim": 0.20111796259880066,
+    "ai_native_score": 0.6155132055282593
   },
   {
     "job": {
@@ -33970,18 +33970,18 @@
   {
     "job": {
       "id": "f694bb9cbdd231b0b949564893970be9",
-      "title": "1.000+ vacatures voor Ai Engineer en werk: 15 juli 2026| Indeed",
+      "title": "1.000+ vacatures voor Ai Engineer en werk: 22 ... - Indeed",
       "company": "",
       "location": "",
       "url": "https://nl.indeed.com/q-ai-engineer-vacatures.html?vjk=15bc9039524ca2a4",
-      "snippet": "Jij verbindt INEX cloud en slimme sensor\u2011AI platformen met de wifi- en netwerkomgevingen van onze klanten. Je helpt ontwerpen, migreren, implementeren en onderhouden zodat alarmen, data en inzichten veilig, snel en betrouwbaar stromen \u2014 door heel Nederland.",
-      "source": "ddg:web-nl",
-      "date_found": "2026-10-01T12:22:20.126644"
+      "snippet": "We zoeken een nieuwsgierige engineer die graag bouwt en energie krijgt van complexe technische vraagstukken. Als ML/AI Engineer land je thuis.",
+      "source": "ddg:indeed",
+      "date_found": "2026-12-02T01:03:37.207504"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.20498964190483093,
-    "ai_native_score": 0.4568219780921936
+    "embed_sim": 0.2788487672805786,
+    "ai_native_score": 0.72223299741745
   },
   {
     "job": {
@@ -39006,5 +39006,197 @@
     "reason": "API error",
     "embed_sim": 0.28617119789123535,
     "ai_native_score": 0.7864118814468384
+  },
+  {
+    "job": {
+      "id": "9b038585e2268c4068824a1ffcc64acd",
+      "title": "Onboarding & Adoption Specialist bij Roxit - Zoetermeer ...",
+      "company": "Roxit - Zoetermeer ...",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/onboarding-adoption-specialist-at-roxit-4478888059",
+      "snippet": "Oct 15, 2026 \u00b7 Als Onboarding & Adoption Specialist ben jij de sleutelfiguur die ervoor zorgt dat onze klanten, zoals gemeenten, provincies, waterschappen en aannemers, maximale waarde halen uit ons...",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-02T01:03:45.437740"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.2206374555826187,
+    "ai_native_score": 0.4928201735019684
+  },
+  {
+    "job": {
+      "id": "88df6537cc6c4845ca329e95847832ae",
+      "title": "Onboarding & Adoption Specialist bij Roxit - Zoetermeer ...",
+      "company": "Roxit - Zoetermeer ...",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/onboarding-adoption-specialist-at-roxit-4478453408",
+      "snippet": "Oct 14, 2026 \u00b7 Als Onboarding & Adoption Specialist ben jij de onmisbare schakel achter een geslaagde livegang: je combineert de functionele en technische configuratie van de software met het begeleiden van...",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-02T01:03:45.437747"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3285755515098572,
+    "ai_native_score": 0.6443200707435608
+  },
+  {
+    "job": {
+      "id": "29c47a61f908935ec70f0a56acb875a1",
+      "title": "25+ vacatures voor Ai Ml Engineer en werk in Utrecht ... - Indeed",
+      "company": "",
+      "location": "Utrecht",
+      "url": "https://nl.indeed.com/q-ai-ml-engineer-l-utrecht-(provincie)-vacatures.html?vjk=baf257e6725688f1",
+      "snippet": "Ai Ml Engineer vacatures in Utrecht (provincie). Ai Engineer, Machine Learning Engineer, Data Scientist en meer op Indeed.com",
+      "source": "ddg:web-nl",
+      "date_found": "2026-12-02T01:03:49.992011"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3422797620296478,
+    "ai_native_score": 0.6471322774887085
+  },
+  {
+    "job": {
+      "id": "2a71e482f7260c79f56c5f645694e9a8",
+      "title": "AI & Automation Specialist in Breda bij Fingerspitz | Magnet ...",
+      "company": "Fingerspitz",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1091960/ai---automation-specialist",
+      "snippet": "Oct 10, 2026 \u00b7 Als AI & Automation Specialist ben je een disruptor van bestaande processen en werk je nauw samen met de Innovation Manager om kansen te identificeren en om te zetten in slimme AI- en automatiseringsoplossingen.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-02T01:03:54.547034"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3081112802028656,
+    "ai_native_score": 0.7434982061386108
+  },
+  {
+    "job": {
+      "id": "db62d376b70f8a79b782ac0e4c86c515",
+      "title": "AI Specialist in Hoogerheide bij Ministerie van Defensie ...",
+      "company": "Ministerie Van Defensie ...",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1114319/ai-specialist",
+      "snippet": "Nov 24, 2026 \u00b7 AI Specialist: ben jij nieuwsgierig naar de mogelijkheden van kunstmatige intelligentie en wil je bijdragen aan innovatieve manieren van opleiden en trainen binnen Defensie? Tijdens je Specialistisch Dienjaar bij het RAETC werk je met AI-technologie\u00ebn, zoals generatieve AI en machine learning.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-02T01:03:54.547043"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3791534900665283,
+    "ai_native_score": 0.718284010887146
+  },
+  {
+    "job": {
+      "id": "df8876f913c87a7e4913973bada7c63b",
+      "title": "Adoption & Implementation Specialist in Rotterdam bij Van ...",
+      "company": "Van ...",
+      "location": "",
+      "url": "https://www.magnet.me/nl-NL/vacature/1066480/adoption---implementation-specialist",
+      "snippet": "To ensure existing applications continue to deliver maximum value, the Production Engineering Application Management team is looking for an Adoption & Implementation Specialist. This role is essential in connecting users, stakeholders and development teams.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-02T01:03:54.547052"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.298289954662323,
+    "ai_native_score": 0.6195935606956482
+  },
+  {
+    "job": {
+      "id": "93c36f054981e8cc29071af19b6be905",
+      "title": "Internship: AI Adoption in Gorinchem bij Damen Shipyards ...",
+      "company": "Damen Shipyards ...",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1115161/internship--ai-adoption",
+      "snippet": "Nov 25, 2026 \u00b7 Internship: AI Adoption is a full-time assignment on sight in Gorinchem, the headquarters of Damen.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-02T01:03:54.547058"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.29107844829559326,
+    "ai_native_score": 0.6188247799873352
+  },
+  {
+    "job": {
+      "id": "467735d19d72205c5e271dc33f7da1f2",
+      "title": "38 vacatures voor ai engineer remote in Nederland | Glassdoor",
+      "company": "Glassdoor",
+      "location": "",
+      "url": "https://www.glassdoor.nl/Vacature/nederland-ai-engineer-remote-vacatures-SRCH_IL.0,9_IN178_KO10,28.htm",
+      "snippet": "Zoek vacatures voor Ai engineer remote in Nederland met bedrijfsreviews en salarissen. 38 vacatures voor Ai engineer remote in Nederland.",
+      "source": "ddg:glassdoor",
+      "date_found": "2026-12-02T01:03:59.157510"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.24416419863700867,
+    "ai_native_score": 0.6576781868934631
+  },
+  {
+    "job": {
+      "id": "950627a6aa309f2e3a715691a77c9488",
+      "title": "Vacature: AI Specialist, Ministerie van Defensie - Werken ...",
+      "company": "Werken ...",
+      "location": "",
+      "url": "https://www.werkenvoornederland.nl/vacatures/ai-specialist-KLU-2026-7892",
+      "snippet": "Nov 24, 2026 \u00b7 AI Specialist Ministerie van Defensie Hoogerheide - route Universitair Master, Hbo, Wo bachelor 38 uur Schaal 9 / \u20ac4.087 - \u20ac5.878 (bruto) ICT Solliciteren Kenmerk: 83885, Plaatsingsdatum: 24 november 2026",
+      "source": "ddg:web-nl",
+      "date_found": "2026-12-02T01:04:04.186423"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.1867530345916748,
+    "ai_native_score": 0.6361138820648193
+  },
+  {
+    "job": {
+      "id": "c00f27b7f0c98f16e478a346d1c89216",
+      "title": "Data & AI Engineer | FREELANCER bij ADC Consulting ... - LinkedIn",
+      "company": "Adc Consulting ... - Linkedin",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/data-ai-engineer-freelancer-at-adc-consulting-4487795728",
+      "snippet": "Nov 5, 2026 \u00b7 This way, we turn complex data into clear roadmaps, scalable foundations, AI-powered tools, and experiences people actually enjoy using. Freelance Data & AI Engineering opportunities Are you a freelancer interested in applying your data, engineering, cloud or AI expertise to real business challenges?",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-02T01:04:13.076957"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.5067139267921448,
+    "ai_native_score": 0.44155922532081604
+  },
+  {
+    "job": {
+      "id": "e588daef09b08eea216fd1d1e1b3a94c",
+      "title": "Senior AI Enablement Engineer bij Nedap - Groenlo - LinkedIn",
+      "company": "Nedap - Groenlo - Linkedin",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/senior-ai-enablement-engineer-at-nedap-4484936627",
+      "snippet": "Oct 29, 2026 \u00b7 Solliciteer naar Senior AI Enablement Engineer bij Nedap in Groenlo. Fulltime Senior medewerker rol. Bekijk verantwoordelijkheden, kwalificaties en vergelijkbare vacatures op LinkedIn.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-02T01:04:39.557617"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.41986367106437683,
+    "ai_native_score": 0.7635228633880615
+  },
+  {
+    "job": {
+      "id": "9f462e6671440dceb386ae30e1f5b435",
+      "title": "Senior AI Enablement Engineer . bij Nedap - Groenlo ...",
+      "company": "Nedap - Groenlo ...",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/senior-ai-enablement-engineer-at-nedap-4483029266",
+      "snippet": "Oct 29, 2026 \u00b7 As a SeniorAI Enablement Engineer, you help software teams use AI thoughtfully in their daily work. You combine technical understanding with the ability to guide people through change. In one...",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-02T01:04:39.557625"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.5040092468261719,
+    "ai_native_score": 0.8178700804710388
   }
 ]
