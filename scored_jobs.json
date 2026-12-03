@@ -12370,18 +12370,18 @@
   {
     "job": {
       "id": "a7b9f18004437b4a1dcd623998e91f30",
-      "title": "147 vacatures voor ai machine learning engineer in Nederland | Glassdoor",
-      "company": "Glassdoor",
+      "title": "128 vacatures voor ai machine learning engineer in Nederland ...",
+      "company": "",
       "location": "",
       "url": "https://www.glassdoor.nl/Vacature/nederland-ai-machine-learning-engineer-vacatures-SRCH_IL.0,9_IN178_KO10,38.htm",
-      "snippet": "Vaardigheden: Documenteren, Analytisch vermogen, Machinaal leren, AI, Communicatieve vaardigheden ... Vacatures voor machine learning engineer (m/v/x) in NijmegenVacatures in NijmegenVacatures bij Monkeybridge in Nijmegen",
+      "snippet": "Zoek vacatures voor Ai machine learning engineer in Nederland met bedrijfsreviews en salarissen. 128 vacatures voor Ai machine learning engineer in Nederland.",
       "source": "ddg:glassdoor",
-      "date_found": "2026-06-12T10:06:34.493747"
+      "date_found": "2026-12-03T06:08:09.897881"
     },
     "score": 0,
-    "reason": "Glassdoor job listing page (aggregator), not a specific job posting. Cannot assess relevance without actual job details.",
-    "embed_sim": 0.2953956127166748,
-    "ai_native_score": 0.6190522313117981
+    "reason": "API error",
+    "embed_sim": 0.2675531804561615,
+    "ai_native_score": 0.6001706123352051
   },
   {
     "job": {
@@ -39198,5 +39198,85 @@
     "reason": "API error",
     "embed_sim": 0.5040092468261719,
     "ai_native_score": 0.8178700804710388
+  },
+  {
+    "job": {
+      "id": "baaa1d5701455cf267db4137b68d0b3c",
+      "title": "Software Engineer - AI Platform in Den Haag bij PostNL ...",
+      "company": "Postnl ...",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1108962/software-engineer---ai-platform",
+      "snippet": "Nov 11, 2026 \u00b7 You develop platform services, internal tooling and automation that make it easier for teams to build, deploy and operate reusable data and AI components. Your focus is on writing high-quality software, improving developer experience and creating reusable platform capabilities.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-03T06:08:19.047678"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4322783052921295,
+    "ai_native_score": 0.6454589366912842
+  },
+  {
+    "job": {
+      "id": "618c258f9e39d0bb856d72d1b56e2c43",
+      "title": "Data & AI adoption Intern in Amsterdam bij ING | Magnet.me",
+      "company": "Ing",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1109980/data---ai-adoption-intern",
+      "snippet": "Nov 13, 2026 \u00b7 As an AI Adoption Intern in the Data & AI team of the Global Investment Center (GIC), you will help identify, design and structure the AI use cases that matter most to the business, and help build more scalable, data-driven ways of working across markets.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-03T06:08:37.015500"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.39915433526039124,
+    "ai_native_score": 0.6743961572647095
+  },
+  {
+    "job": {
+      "id": "c40324732ededcecf30c7e5146f64779",
+      "title": "AI Builder bij Contentoo - Amsterdam | LinkedIn Vacatures",
+      "company": "Contentoo - Amsterdam",
+      "location": "Amsterdam",
+      "url": "https://nl.linkedin.com/jobs/view/ai-builder-at-contentoo-4487795153",
+      "snippet": "Nov 5, 2026 \u00b7 Solliciteer naar AI Builder bij Contentoo in Amsterdam. Fulltime Instapniveau rol. Bekijk verantwoordelijkheden, kwalificaties en vergelijkbare vacatures op LinkedIn.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-03T06:08:42.111713"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.19599805772304535,
+    "ai_native_score": 0.5438054203987122
+  },
+  {
+    "job": {
+      "id": "d6668c569a04ae5adc6de1e73c5feb44",
+      "title": "25+ vacatures voor Ai Student en werk: 3 december 2026| Indeed",
+      "company": "",
+      "location": "",
+      "url": "https://nl.indeed.com/q-ai-student-vacatures.html?vjk=fe88c4e90f34243a",
+      "snippet": "Earn a competitive student salary with flexible working hours. This role is all about driving impact\u2014you'll analyze data, help identify opportunities, and\u2026",
+      "source": "ddg:indeed",
+      "date_found": "2026-12-03T06:09:01.937459"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.30929258465766907,
+    "ai_native_score": 0.6051228046417236
+  },
+  {
+    "job": {
+      "id": "aadb2a6d8c9fcced666b7d95145c2819",
+      "title": "13.000+ vacatures voor Ai en werk: 2 december 2026| Indeed",
+      "company": "",
+      "location": "",
+      "url": "https://nl.indeed.com/Ai-vacatures",
+      "snippet": "Je ontwikkelt slimme applicaties, automatiseert processen en onderzoekt hoe AI onze organisatie verder kan versterken.",
+      "source": "ddg:indeed",
+      "date_found": "2026-12-03T06:09:01.937482"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.12420283257961273,
+    "ai_native_score": 0.49942639470100403
   }
 ]
