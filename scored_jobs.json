@@ -27074,18 +27074,18 @@
   {
     "job": {
       "id": "aa6cda0f39ac700d9ec7abe4020f0e11",
-      "title": "ai developers vacatures",
+      "title": "1.000+ vacatures voor Ai Developers en werk: 24 september ...",
       "company": "",
       "location": "",
       "url": "https://nl.indeed.com/q-ai-developers-vacatures.html?vjk=359103a020796a29",
-      "snippet": "The AI Builder Experience AI-Powered Development: You'll be developing real customer solutions with the best-in-class suite of leading-edge AI tools: Including Cursor, Claude, and our coding products like Vibes , to accelerate development.",
+      "snippet": "We zoeken een ervaren full stack developer die een belangrijke rol wil spelen in de verdere ontwikkeling van het platform. Dit is waar we naar op zoek zijn*.",
       "source": "ddg:indeed",
-      "date_found": "2026-08-13T07:21:54.885251"
+      "date_found": "2026-12-04T14:17:58.035622"
     },
     "score": 0,
-    "reason": "Generic job search results page (Indeed aggregator). No specific job listing provided. Cannot evaluate actual positions.",
-    "embed_sim": 0.46451178193092346,
-    "ai_native_score": 0.7314340472221375
+    "reason": "API error",
+    "embed_sim": 0.18480589985847473,
+    "ai_native_score": 0.6280699372291565
   },
   {
     "job": {
@@ -39278,5 +39278,69 @@
     "reason": "API error",
     "embed_sim": 0.12420283257961273,
     "ai_native_score": 0.49942639470100403
+  },
+  {
+    "job": {
+      "id": "c5a0c9cd2a0a12279125a74b65e7a755",
+      "title": "Senior Data Engineer Deep Turnaround - Werken in AI",
+      "company": "Werken in AI",
+      "location": "",
+      "url": "https://werkeninai.nl/senior-data-engineer-deep-turnaround-schiphol/",
+      "snippet": "As a Sr. Data Engineer at Deep Turnaround, you\u2019ll work with advanced AI technology to predict and prevent aircraft delays. You\u2019ll directly contribute to improving the efficiency and reliability of airports worldwide.",
+      "source": "ddg:werkeninai",
+      "date_found": "2026-12-04T14:17:22.927293"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4419460892677307,
+    "ai_native_score": 0.6726782321929932
+  },
+  {
+    "job": {
+      "id": "55d4f2e2c517ee46f5b09bf988ee987b",
+      "title": "Software Engineer bij Maxymum - Utrecht | LinkedIn Vacatures",
+      "company": "Maxymum - Utrecht",
+      "location": "Utrecht",
+      "url": "https://nl.linkedin.com/jobs/view/software-engineer-at-maxymum-4486199473",
+      "snippet": "Solliciteer naar Software Engineer bij Maxymum in Utrecht. Fulltime Instapniveau rol. Bekijk verantwoordelijkheden, kwalificaties en vergelijkbare vacatures op LinkedIn.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-04T14:17:26.727176"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.23716436326503754,
+    "ai_native_score": 0.5850381851196289
+  },
+  {
+    "job": {
+      "id": "ed28ef33971eb557eac168d735948d13",
+      "title": "Artificial Intelligence Engineer bij Searchability ... - LinkedIn",
+      "company": "Searchability ... - Linkedin",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/artificial-intelligence-engineer-at-searchability\u00ae-4489929003",
+      "snippet": "Our client is a fast growing AI specialist working with industrial companies in maritime and offshore, manufacturing, logistics and energy. They help clients work out where AI makes a real...",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-04T14:17:35.864792"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.5564888715744019,
+    "ai_native_score": 0.6089389324188232
+  },
+  {
+    "job": {
+      "id": "e9b9d28c0ee7c65bab28465766e5aabd",
+      "title": "AI Engineer bij Cefetra Group - Rotterdam | LinkedIn Vacatures",
+      "company": "Cefetra Group - Rotterdam",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-engineer-at-cefetra-group-4495592581",
+      "snippet": "Join Cefetra Group\u2019s new AI Innovation Hub as an AI Engineer and shape how AI creates value across our international trading business, from agents and workflows integrated with our core...",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-04T14:17:35.864848"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4092038869857788,
+    "ai_native_score": 0.6079471111297607
   }
 ]
