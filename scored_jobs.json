@@ -34066,18 +34066,18 @@
   {
     "job": {
       "id": "191ad0991ef0403d7a27298bec13955b",
-      "title": "144 vacature (s) voor Head of ways of working in Nederland",
+      "title": "147 vacature (s) voor Head of ways of working in Nederland",
       "company": "",
       "location": "",
       "url": "https://www.glassdoor.nl/Vacature/head-of-ways-of-working-vacatures-SRCH_KO0,23.htm",
-      "snippet": "AI is already woven into how we work and what we build. We're not starting from zero our AI Lab is up and running, with a dedicated team that explores new ideas, tests them in the real world, and turns the promising ones into working solutions for both our people and our customers.",
+      "snippet": "Zoek vacatures voor Head of ways of working. Vind de juiste vacature voor Head of ways of working met bedrijfsreviews en salarissen. 187 vacatures voor Head of ways of working.",
       "source": "ddg:glassdoor",
-      "date_found": "2026-10-03T11:03:07.436413"
+      "date_found": "2026-12-05T15:09:51.816405"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.3331020176410675,
-    "ai_native_score": 0.685265302658081
+    "embed_sim": 0.08499352633953094,
+    "ai_native_score": 0.5905313491821289
   },
   {
     "job": {
@@ -39342,5 +39342,117 @@
     "reason": "API error",
     "embed_sim": 0.4092038869857788,
     "ai_native_score": 0.6079471111297607
+  },
+  {
+    "job": {
+      "id": "513abbc8dc0f0d0e5632f2bfb96fc33f",
+      "title": "Senior AI Engineer bij Levy Professionals - Amsterdam ...",
+      "company": "Levy Professionals - Amsterdam ...",
+      "location": "Amsterdam",
+      "url": "https://nl.linkedin.com/jobs/view/senior-ai-engineer-at-levy-professionals-4494647544",
+      "snippet": "Nov 25, 2026 \u00b7 Solliciteer naar Senior AI Engineer bij Levy Professionals in Amsterdam. Fulltime Senior medewerker rol. Bekijk verantwoordelijkheden, kwalificaties en vergelijkbare vacatures op LinkedIn.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-05T15:09:13.531725"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3958842158317566,
+    "ai_native_score": 0.7320926785469055
+  },
+  {
+    "job": {
+      "id": "7e95dfaccbb370c1b66fed71ddce6ae1",
+      "title": "AI Engineer in Hilversum bij SLTN Inter Access | Magnet.me",
+      "company": "Sltn Inter Access",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1120734/ai-engineer",
+      "snippet": "3 days ago \u00b7 Bouw mee aan intelligente en autonome AI-oplossingen Wil jij verder kijken dan alleen data-analyse en werken met de nieuwste AI-technologie\u00ebn? Als AI Engineer bij SLTN werk je over het volledige AI-spectrum. Je ontwikkelt Machine Learning-modellen,\u2026",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-05T15:09:42.945890"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.38920462131500244,
+    "ai_native_score": 0.5766978859901428
+  },
+  {
+    "job": {
+      "id": "48b67e6e7031e81f85689278441c5034",
+      "title": "AI infrastructure transformation Engineer in Amsterdam bij ...",
+      "company": "...",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1119996/ai-infrastructure-transformation-engineer",
+      "snippet": "4 days ago \u00b7 Write, review and debug code, scripts and infrastructure-as-code for AI infrastructure, automation and tooling, and help set quality standards for the team Architect, configure and provision compute resources across cloud and on-premises environments, including GPU clusters and distributed training setups, optimizing for performance and utilization",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-05T15:09:42.945903"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4969751834869385,
+    "ai_native_score": 0.6515144109725952
+  },
+  {
+    "job": {
+      "id": "5007a829d99cb0d47caa472090095e8c",
+      "title": "AI Engineer in Veldhoven bij Heeyoo | Magnet.me",
+      "company": "Heeyoo",
+      "location": "Utrecht",
+      "url": "https://magnet.me/nl-NL/vacature/1104382/ai-engineer",
+      "snippet": "Nov 1, 2026 \u00b7 AI is niet meer weg te denken uit IT-projecten, maar \u00e9cht goede AI engineers wel. Jij zorgt niet alleen dat het werkt, maar ook dat het klopt. Senior AI Engineer. Locatie: Hengelo, of Utrecht, Hoogeveen, Veldhoven en Zoetermeer. 32 tot 40 uur. Werkplek: bij de klant en thuis. Max. 10 uur reistijd per week. Wat ga je doen als AI Engineer? Je bouwt, traint en implementeert machine learning ...",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-05T15:09:42.945920"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.29974430799484253,
+    "ai_native_score": 0.5864855647087097
+  },
+  {
+    "job": {
+      "id": "659d28a10614b2783a963bed22c907a0",
+      "title": "Vacature voor een functie als Head of AI & Growth ...",
+      "company": "",
+      "location": "",
+      "url": "https://www.glassdoor.nl/job-listing/head-of-ai-growth-intelligence-ing-JV_IC3064478_KO0,30_KE31,34.htm?jl=1010344044195",
+      "snippet": "2 days ago \u00b7 Roles and responsibilities As Head of AI & Growth Intelligence, you lead the cross-product team responsible for growth intelligence, AI capability building and the adoption of AI-native ways of working across Investments Growth NL.",
+      "source": "ddg:glassdoor",
+      "date_found": "2026-12-05T15:09:51.816379"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.412314236164093,
+    "ai_native_score": 0.7331501841545105
+  },
+  {
+    "job": {
+      "id": "289dafa80e253905a8e3256b6800c3e6",
+      "title": "AI Agent Developer in Delft bij Exact Software | Magnet.me",
+      "company": "Exact Software",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1120584/ai-agent-developer",
+      "snippet": "3 days ago \u00b7 Design and implement new AI-powered features that enhance user productivity and experience. Collaborate closely with product owners, designers, and data scientists to bring ideas to life. Contribute to the integration of AI models and services into our existing platforms. Explore and prototype innovative solutions using .NET and Azure technologies.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-05T15:10:00.619740"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.46316319704055786,
+    "ai_native_score": 0.5168883204460144
+  },
+  {
+    "job": {
+      "id": "970d91e42493925fe1b6edbda5165daa",
+      "title": "Full-stack AI Engineer in Amsterdam bij Van Lanschot Kempen ...",
+      "company": "Van Lanschot Kempen ...",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1118973/full-stack-ai-engineer",
+      "snippet": "Nov 27, 2026 \u00b7 Als Full\u2011stack AI Engineer binnen de afdeling Digital Innovation & Analytics sluit je je aan bij het Client AI & Analytics Team (CAIA). Ons werk zit dicht op de klant. CAIA is een multidisciplinair Scrumteam van software\u2011engineers, data scientists e\u2026",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-05T15:10:04.231510"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.31827542185783386,
+    "ai_native_score": 0.6494518518447876
   }
 ]
