@@ -1218,18 +1218,18 @@
   {
     "job": {
       "id": "75459f2be5d78cd19ee3024b5fc087cb",
-      "title": "300+ vacatures voor Ai Adoption Lead en werk: 7 september ...",
+      "title": "400+ vacatures voor Ai Adoption Lead en werk: 28 november ...",
       "company": "",
       "location": "",
       "url": "https://nl.indeed.com/q-ai-adoption-lead-vacatures.html?vjk=d693b2e7b375a706",
-      "snippet": "ABN AMRO\u2019s AI team is seeking a visionary GenAI Project Lead to guide our efforts in leveraging AI across various domains in banking, including the creation of agentic AI solutions.",
+      "snippet": "Ai Adoption Lead vacatures. Shift Leader, Senior Consulting Engineer, Vice President of Product en meer op Indeed.com",
       "source": "ddg:indeed",
-      "date_found": "2026-09-16T10:47:04.496535"
+      "date_found": "2026-12-06T15:09:22.523232"
     },
-    "score": 3,
-    "reason": "Generic job search aggregator page for 'AI Adoption Lead' roles. ABN AMRO GenAI Project Lead mentioned is about creating agentic AI solutions and banking applications, not helping dev teams adopt AI tools. Cannot properly assess from snippet.",
-    "embed_sim": 0.30241623520851135,
-    "ai_native_score": 0.6833428740501404
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.26145637035369873,
+    "ai_native_score": 0.6929804086685181
   },
   {
     "job": {
@@ -9320,7 +9320,7 @@
       "url": "https://nl.indeed.com/q-ai-developers-vacatures.html",
       "snippet": "Ai Developers vacatures. Technical Lead, PHP Developer, Java Developer en meer op Indeed.com",
       "source": "ddg:indeed",
-      "date_found": "2026-10-06T12:41:50.915403"
+      "date_found": "2026-12-06T15:10:22.853936"
     },
     "score": 0,
     "reason": "API error",
@@ -13778,18 +13778,18 @@
   {
     "job": {
       "id": "073816cc7f1cf56b33617cf1f6be0a08",
-      "title": "1.000+ vacatures voor Ai Engineer en werk: 4 juli 2026| Indeed",
+      "title": "1.000+ vacatures voor Ai Engineer en werk: 2 december 2026 ...",
       "company": "",
       "location": "",
       "url": "https://nl.indeed.com/Ai-Engineer-vacatures",
-      "snippet": "We zetten bedrijfsbreed volop in op deze technologie en zoeken mensen die AI aantoonbaar omhelsd hebben. Dit betekent dat je bij ons de vrijheid krijgt om te experimenteren met nieuwe tools om processen te versnellen, zolang je kritisch blijft op de output en de controle behoudt.",
+      "snippet": "You\u2019ll work on designing and building innovative AI solutions and software components, experimenting with the latest AI technologies, frameworks, and tools and\u2026",
       "source": "ddg:indeed",
-      "date_found": "2026-09-29T12:03:13.159455"
+      "date_found": "2026-12-06T15:09:59.925796"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.15738441050052643,
-    "ai_native_score": 0.6316094398498535
+    "embed_sim": 0.32751938700675964,
+    "ai_native_score": 0.621274471282959
   },
   {
     "job": {
@@ -27618,18 +27618,18 @@
   {
     "job": {
       "id": "ac2f3f96653e330f73fc31c0a7bfff63",
-      "title": "25+ vacatures voor Ai Agent Developer en werk in Utrecht (provincie) 16 augustus 2026| Indeed",
+      "title": "25+ vacatures voor Ai Agent Developer en werk in Utrecht ...",
       "company": "",
       "location": "Utrecht",
       "url": "https://nl.indeed.com/q-ai-agent-developer-l-utrecht-(provincie)-vacatures.html",
-      "snippet": "Ai Agent Developer vacatures in Utrecht (provincie). Ai Engineer, Functional Lead, Automation Engineer en meer op Indeed.com",
+      "snippet": "Ai Agent Developer vacatures in Utrecht (provincie). Ai Engineer, Architect, Functional Lead en meer op Indeed.com",
       "source": "ddg:web-nl",
-      "date_found": "2026-08-17T06:45:22.978920"
+      "date_found": "2026-12-06T15:09:04.827815"
     },
     "score": 0,
-    "reason": "Generic Indeed search results page listing multiple vacancies, not a specific job posting. Cannot evaluate individual opportunities.",
-    "embed_sim": 0.41880685091018677,
-    "ai_native_score": 0.7802321314811707
+    "reason": "API error",
+    "embed_sim": 0.3160777986049652,
+    "ai_native_score": 0.7442576885223389
   },
   {
     "job": {
@@ -34322,18 +34322,18 @@
   {
     "job": {
       "id": "c1447c656ad4b3f517ca308af76097ef",
-      "title": "26 vacature (s) voor Digital adoption manager in Nederland",
+      "title": "34 vacature (s) voor Digital adoption manager in Nederland",
       "company": "",
       "location": "",
       "url": "https://www.glassdoor.nl/Vacature/digital-adoption-manager-vacatures-SRCH_KO0,24.htm",
-      "snippet": "Zoek vacatures voor Digital adoption manager. Vind de juiste vacature voor Digital adoption manager met bedrijfsreviews en salarissen. 26 vacatures voor Digital adoption manager.",
+      "snippet": "Zoek vacatures voor Digital adoption manager. Vind de juiste vacature voor Digital adoption manager met bedrijfsreviews en salarissen. 34 vacatures voor Digital adoption manager.",
       "source": "ddg:glassdoor",
-      "date_found": "2026-10-06T12:42:20.808769"
+      "date_found": "2026-12-06T15:10:13.531639"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.17067447304725647,
-    "ai_native_score": 0.6307547092437744
+    "embed_sim": 0.16522318124771118,
+    "ai_native_score": 0.619987964630127
   },
   {
     "job": {
@@ -39454,5 +39454,101 @@
     "reason": "API error",
     "embed_sim": 0.31827542185783386,
     "ai_native_score": 0.6494518518447876
+  },
+  {
+    "job": {
+      "id": "b99d18ff7dfac332904add19c91db7ab",
+      "title": "Agentic AI Developer bij Tisser - Amsterdam | LinkedIn Vacatures",
+      "company": "Tisser - Amsterdam",
+      "location": "Amsterdam",
+      "url": "https://nl.linkedin.com/jobs/view/agentic-ai-developer-at-tisser-4496709214",
+      "snippet": "Real Impact: Working on cutting-edge AI projects that are deployed to real enterprise clients. Elite Environment: Hybrid working setup in Amsterdam at AI AM, Amsterdam\u2019s largest hub for applied AI. Supportive Team: Work together with a team of driven and dedicated developers. Competitive Compensation: Based on qualifications and experience.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-06T15:09:31.294130"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.5575268268585205,
+    "ai_native_score": 0.7272005081176758
+  },
+  {
+    "job": {
+      "id": "2bd5f2c8f563d1714012d3a9b27a2b95",
+      "title": "AI Agent Engineer - Microsoft Foundry bij S [&]T ... - LinkedIn",
+      "company": "S [&]T ... - Linkedin",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-agent-engineer-microsoft-foundry-at-s-t-4491140423",
+      "snippet": "Requirements: Hands-on experience with Microsoft Foundry in a delivered project. 3+ years of software development experience in Python and/or C#/.NET. Experience building AI agents using frameworks such as Microsoft Agent Framework, Semantic Kernel, or LangGraph. Strong knowledge of Microsoft Azure and Microsoft Entra ID.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-06T15:09:31.294154"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4337950348854065,
+    "ai_native_score": 0.5888132452964783
+  },
+  {
+    "job": {
+      "id": "e467499816c72616f37bd8ab69ebb60d",
+      "title": "Software Engineer (AI-first) bij TapRaise - Breda - LinkedIn",
+      "company": "Tapraise - Breda - Linkedin",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/software-engineer-ai-first-at-tapraise-4491576356",
+      "snippet": "Experience level: senior. Experience with our stack: TypeScript, NestJS, React, Tailwind, PHP, Symfony, MySQL, MongoDB, Google Cloud. You already work AI-first: AI coding tools are part of your daily workflow. Experience with agentic platforms such as Google Agent Platform, Hermes, OpenClaw or equivalent is a great plus.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-06T15:09:31.294165"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.6455779671669006,
+    "ai_native_score": 0.6245757341384888
+  },
+  {
+    "job": {
+      "id": "4bc602e0f7a331c01eeb0ed9cb2a542f",
+      "title": "AI Transformation Lead Global Martech bij ING Nederland ...",
+      "company": "Ing Nederland ...",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-transformation-lead-global-martech-at-ing-nederland-4495178843",
+      "snippet": "4 days ago \u00b7 Lead the AI-First Transformation of Martech Drive the adoption of AI-first ways of working across engineering and business domains. Help IT Area Leads and Product Area Leads embed AI throughout software engineering, testing, operations, content management, campaign execution, customer journey optimization, and personalization.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-06T15:09:40.493394"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.36171942949295044,
+    "ai_native_score": 0.662370502948761
+  },
+  {
+    "job": {
+      "id": "7fb6a404bc32ac1937e5261de383b557",
+      "title": "400+ vacatures voor Ai Applied en werk: 3 december 2026| Indeed",
+      "company": "",
+      "location": "",
+      "url": "https://nl.indeed.com/q-ai-applied-vacatures.html",
+      "snippet": "Ai Applied vacatures. Information Technology Manager, Senior Applied Scientist, Product Owner en meer op Indeed.com",
+      "source": "ddg:indeed",
+      "date_found": "2026-12-06T15:09:59.925803"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.22384853661060333,
+    "ai_native_score": 0.5515201687812805
+  },
+  {
+    "job": {
+      "id": "f430da601a6f578b46b9975b26c06ede",
+      "title": "109 vacatures voor adoption specialist in Oegstgeest | Glassdoor",
+      "company": "Glassdoor",
+      "location": "",
+      "url": "https://www.glassdoor.nl/Vacature/oegstgeest-adoption-specialist-vacatures-SRCH_IL.0,10_IC3048400_KO11,30.htm",
+      "snippet": "Zoek vacatures voor Adoption specialist in Oegstgeest met bedrijfsreviews en salarissen. 109 vacatures voor Adoption specialist in Oegstgeest.",
+      "source": "ddg:glassdoor",
+      "date_found": "2026-12-06T15:10:13.531647"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.16774287819862366,
+    "ai_native_score": 0.556368350982666
   }
 ]
