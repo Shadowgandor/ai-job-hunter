@@ -9986,34 +9986,34 @@
   {
     "job": {
       "id": "009c640cc50b8b62282de0bb267611f1",
-      "title": "Conversational AI Engineer \u2013 PostNL - Werken in AI",
+      "title": "Conversational AI Engineer - PostNL - Werken in AI",
       "company": "Werken in AI",
       "location": "",
       "url": "https://werkeninai.nl/conversational-ai-engineer-postnl/",
-      "snippet": "You will work within the IT department in the Conversational AI team, a dynamic agile team full of young and driven colleagues. Together, you are committed to developing innovative solutions that transform and improve PostNL\u2019s customer service.",
+      "snippet": "In the role of conversational AI engineer (DevOps engineer within PostNL), you will play a crucial role in the technical development and rollout of our AI solutions. You will work on implementing and configuring botflows, combining your technical knowledge with insights from data, and applying this to create a seamless experience for our customers.",
       "source": "ddg:werkeninai",
-      "date_found": "2026-10-07T12:35:20.050130"
+      "date_found": "2026-12-08T17:37:26.320007"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.42960378527641296,
-    "ai_native_score": 0.6935755014419556
+    "embed_sim": 0.4793108105659485,
+    "ai_native_score": 0.6578704118728638
   },
   {
     "job": {
       "id": "62444b0db904eb6770b417a5c5a7288c",
-      "title": "Machine Learning Engineer - ING - Werken in AI",
+      "title": "Machine Learning Engineer \u2013 ING - Werken in AI",
       "company": "Werken in AI",
       "location": "Amsterdam",
       "url": "https://werkeninai.nl/machine-learning-engineer-ing/",
       "snippet": "Vacature: ING in Amsterdam zoekt een Machine Learning Engineer voor 36 uur per week | Salaris: van \u20ac 4,240 tot \u20ac 6,882,- per maand",
       "source": "ddg:werkeninai",
-      "date_found": "2026-10-07T12:34:43.587769"
+      "date_found": "2026-12-08T17:37:26.320037"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.4444648027420044,
-    "ai_native_score": 0.5792394280433655
+    "embed_sim": 0.4518437087535858,
+    "ai_native_score": 0.5863016247749329
   },
   {
     "job": {
@@ -39662,5 +39662,37 @@
     "reason": "API error",
     "embed_sim": 0.33177459239959717,
     "ai_native_score": 0.5813941359519958
+  },
+  {
+    "job": {
+      "id": "71e2268bc7330db292ea8a5840c0f285",
+      "title": "Hoofddorp - Werken in AI",
+      "company": "Werken in AI",
+      "location": "",
+      "url": "https://werkeninai.nl/tag/hoofddorp/feed/",
+      "snippet": "Vacature: Schiphol zoekt een Senior Data Engineer Deep Turnaround voor 36 uur per week| Fulltime | Salaris: \u20ac 5173 tot \u20ac 7176 | Sluitingsdatum: onbekend. Nice to know (you) As a Sr. Data Engineer at Deep Turnaround, you\u2019ll work with advanced AI technology to predict and prevent aircraft delays. You\u2019ll directly contribute to improving the [\u2026]",
+      "source": "ddg:werkeninai",
+      "date_found": "2026-12-08T17:37:16.961539"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.31900808215141296,
+    "ai_native_score": 0.5242936611175537
+  },
+  {
+    "job": {
+      "id": "a51026e66b34f6bae077f1f938c73c2b",
+      "title": "411 vacature (s) voor Ai intern engineer in Nederland",
+      "company": "",
+      "location": "",
+      "url": "https://www.glassdoor.nl/Vacature/ai-intern-engineer-vacatures-SRCH_KO0,18.htm",
+      "snippet": "Zoek vacatures voor Ai intern engineer. Vind de juiste vacature voor Ai intern engineer met bedrijfsreviews en salarissen. 411 vacatures voor Ai intern engineer.",
+      "source": "ddg:glassdoor",
+      "date_found": "2026-12-08T17:37:35.046953"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.18796750903129578,
+    "ai_native_score": 0.6415429711341858
   }
 ]
