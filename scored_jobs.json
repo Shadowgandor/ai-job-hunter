@@ -9479,8 +9479,8 @@
       "location": "",
       "url": "https://werkeninai.nl/",
       "snippet": "Mar 25, 2026 \u00b7 Ontdek de beste AI vacatures bij 'Werken in AI'. Voor alle professionals in AI. Blader door vacatures bij toonaangevende bedrijven, ontdek unieke carri\u00e8rekansen, en zet de volgende stap in je loopbaan.",
-      "source": "ddg:web-nl",
-      "date_found": "2026-10-09T12:31:13.621189"
+      "source": "ddg:werkeninai",
+      "date_found": "2026-12-09T19:55:39.482491"
     },
     "score": 0,
     "reason": "API error",
@@ -39694,5 +39694,69 @@
     "reason": "API error",
     "embed_sim": 0.18796750903129578,
     "ai_native_score": 0.6415429711341858
+  },
+  {
+    "job": {
+      "id": "e742b3d5b276cf2982b738d692fa5d1f",
+      "title": "AI Engineer bij ANVA - Amersfoort | LinkedIn Vacatures",
+      "company": "Anva - Amersfoort",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-engineer-at-anva-4495482666",
+      "snippet": "6 days ago \u00b7 AI is central to ANVA's future and to how we work. As an AI-first company, we are actively embedding Generative AI into both our products and internal ways of working. Our AI team is a small, cross-functional team of engineers, a product owner and an engineering manager. To strengthen our AI capabilities, we are now hiring a Medior AI Engineer that can grow to senior level.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-09T19:55:58.631467"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.5029040575027466,
+    "ai_native_score": 0.7216314077377319
+  },
+  {
+    "job": {
+      "id": "42c1d0b03beb5cc379d1d2753396550e",
+      "title": "AI Transformation Lead (d/f/m) bij 4flow - Nederland ...",
+      "company": "4Flow - Nederland ...",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-transformation-lead-d-f-m-at-4flow-4495719346",
+      "snippet": "6 days ago \u00b7 You will define the strategic direction of our AI Hub, drive the development of our AI portfolio and bring together strategy, business, technology and transformation. Working closely with our executive management and consulting teams, you will establish AI as an integral part of our consulting services, products and ways of working.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-09T19:55:58.631536"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3535996079444885,
+    "ai_native_score": 0.6349679231643677
+  },
+  {
+    "job": {
+      "id": "5a8b7f3132dcc9757aeefdc4844338b6",
+      "title": "AI Developer .NET in Utrecht | Pearson & Partners",
+      "company": "Pearson & Partners",
+      "location": "Utrecht",
+      "url": "https://pearsonpartners.nl/vacature/ai-developer-net/",
+      "snippet": "Oct 27, 2026 \u00b7 Een softwarebedrijf in de provincie Utrecht bouwt een cloudplatform voor accountants, administratiekantoren en ondernemers. Het team neemt een AI Developer .NET aan.",
+      "source": "ddg:web-nl",
+      "date_found": "2026-12-09T19:56:08.930138"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.41830015182495117,
+    "ai_native_score": 0.685722291469574
+  },
+  {
+    "job": {
+      "id": "074bde90226f2a2f98f5b6d9259cdb7d",
+      "title": "25+ vacatures voor Artificial Intelligence en werk in Utrecht ...",
+      "company": "",
+      "location": "",
+      "url": "https://nl.indeed.com/q-artificial-intelligence-l-utrecht-(provincie)-vacatures.html?vjk=d307a079de034f26",
+      "snippet": "Wil jij aan de slag als Start als AI Engineer in Nederland!? Ontwikkel slimme AI-toepassingen en werk aan innovatieve projecten.",
+      "source": "ddg:web-nl",
+      "date_found": "2026-12-09T19:56:30.848109"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.2953733503818512,
+    "ai_native_score": 0.7405246496200562
   }
 ]
