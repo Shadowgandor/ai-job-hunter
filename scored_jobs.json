@@ -5666,18 +5666,18 @@
   {
     "job": {
       "id": "c605c96686d37dda410812f17d147cd5",
-      "title": "Junior Machine Learning Engineer Operations - Albert Heijn - \ud83e\udd16 Werken in AI",
-      "company": "\ud83e\udd16 Werken in AI",
-      "location": "",
+      "title": "Junior Machine Learning Engineer Operations \u2013 Albert HeijnAlle fulltime vacatures in AI - Werken in AIConversational AI Engineer - PostNL - Werken in AI",
+      "company": "Werken in AI",
+      "location": "Hilversum",
       "url": "https://werkeninai.nl/junior-machine-learning-engineer-operations-albert-heijn/",
-      "snippet": "October 15, 2024 - You\u2019re finished work for the day, you\u2019ve pushed your code, and it\u2019s been reviewed and merged, you need to pick up some groceries on the way home. You bike to your local Albert Heijn and you think to yourself with a smile that the forecasting model that you and your team just deployed is already running behind the scenes to make sure that your favorite products are fresh and available! As you walk through the refrigerated aisles you pick up a bargain \u2013 some salad leaves that ha",
+      "snippet": "As a Junior Machine Learning Engineer at AH Technology, you will: Work on different aspects of our in-house machine learning solutions including software engineering, data engineering and automation Collaborate with product owners, analysts, data scientists and engineers to deploy and continually improve machine learning models AI DevOps Engineer \u2013 Universiteit Leiden Vacature: KRO-NCRV in Hilversum zoekt een fulltime Creative Technologist (AI & Interactie) voor 32 tot 36 uur per week | Salaris:",
       "source": "ddg:werkeninai",
-      "date_found": "2026-09-24T11:03:01.253704"
+      "date_found": "2026-12-10T21:56:39.745450"
     },
-    "score": 1,
-    "reason": "Junior ML Engineer role focused on building forecasting models for Albert Heijn. Requires ML expertise (model deployment, operations). Candidate explicitly does NOT want model-building roles and is senior-level, not junior. Clear mismatch on seniority and technical direction.",
-    "embed_sim": 0.2842620015144348,
-    "ai_native_score": 0.465711385011673
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.5482549667358398,
+    "ai_native_score": 0.5787835717201233
   },
   {
     "job": {
@@ -6226,18 +6226,18 @@
   {
     "job": {
       "id": "cab3708dde1a28703750377b1210a48b",
-      "title": "12.000+ vacatures voor Ai en werk: 6 oktober 2026| Indeed",
+      "title": "12.000+ vacatures voor Ai en werk: 9 december 2026| Indeed",
       "company": "",
       "location": "",
       "url": "https://nl.indeed.com/q-\"ai\"-vacatures.html",
-      "snippet": "Ai vacatures. Internship Software Development, Product Owner, Informatiemanager en meer op Indeed.com",
+      "snippet": "Ai vacatures. Ai Engineer, Specialist, Teamleider en meer op Indeed.com",
       "source": "ddg:indeed",
-      "date_found": "2026-10-06T12:41:50.915410"
+      "date_found": "2026-12-10T21:55:53.793537"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.29173582792282104,
-    "ai_native_score": 0.5976150035858154
+    "embed_sim": 0.2357359528541565,
+    "ai_native_score": 0.6057196855545044
   },
   {
     "job": {
@@ -9826,18 +9826,18 @@
   {
     "job": {
       "id": "91bbdb6b04c7db822aa91e5ff118061d",
-      "title": "800+ vacatures voor Artificial Intelligence en werk: 8 ...",
+      "title": "400+ vacatures voor Artificial Intelligence en werk: 9 ...",
       "company": "",
       "location": "",
       "url": "https://nl.indeed.com/Artificial-Intelligence-vacatures",
-      "snippet": "Artificial Intelligence vacatures. Stagiair, Ai Engineer, Internal Auditor en meer op Indeed.com",
-      "source": "ddg:web-nl",
-      "date_found": "2026-10-10T11:50:48.356841"
+      "snippet": "Artificial Intelligence vacatures. Engineer, Ai Engineer, Conversational Ai Consultant en meer op Indeed.com",
+      "source": "ddg:indeed",
+      "date_found": "2026-12-10T21:55:35.800264"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.3227514624595642,
-    "ai_native_score": 0.7219967842102051
+    "embed_sim": 0.3341063857078552,
+    "ai_native_score": 0.6773819327354431
   },
   {
     "job": {
@@ -14562,18 +14562,18 @@
   {
     "job": {
       "id": "3a22521a35e96349dde96fd8485c42f2",
-      "title": "18 vacatures voor ai developer technology engineer in ...",
+      "title": "20 vacatures voor ai developer technology engineer in ...",
       "company": "",
       "location": "",
       "url": "https://www.glassdoor.nl/Vacature/nederland-ai-developer-technology-engineer-vacatures-SRCH_IL.0,9_IN178_KO10,42.htm",
-      "snippet": "Zoek vacatures voor Ai developer technology engineer in Nederland met bedrijfsreviews en salarissen. 18 vacatures voor Ai developer technology engineer in Nederland.",
+      "snippet": "Zoek vacatures voor Ai developer technology engineer in Nederland met bedrijfsreviews en salarissen. 20 vacatures voor Ai developer technology engineer in Nederland.",
       "source": "ddg:glassdoor",
-      "date_found": "2026-10-07T12:35:34.597696"
+      "date_found": "2026-12-10T21:56:23.530967"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.38623136281967163,
-    "ai_native_score": 0.7277149558067322
+    "embed_sim": 0.3694841265678406,
+    "ai_native_score": 0.7109779119491577
   },
   {
     "job": {
@@ -39758,5 +39758,101 @@
     "reason": "API error",
     "embed_sim": 0.2953733503818512,
     "ai_native_score": 0.7405246496200562
+  },
+  {
+    "job": {
+      "id": "db1faac82be966c2de333d12917a11a2",
+      "title": "AI platform engineer in Eindhoven bij Itility | Magnet.me",
+      "company": "Itility",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1101628/ai-platform-engineer",
+      "snippet": "Oct 27, 2026 \u00b7 Wil jij werken op het snijvlak van cloud, platform engineering en AI? Bij Itility krijg je de ruimte om te bouwen aan een platform dat onze engineers en klantenteams helpt slimmer, effici\u00ebnter en veiliger te werken. Je ontwikkelt niet alleen nieuwe\u2026",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-10T21:55:31.226592"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.2722827196121216,
+    "ai_native_score": 0.5653407573699951
+  },
+  {
+    "job": {
+      "id": "e0b02f6bdbf4502383cf7fbcc16145b5",
+      "title": "AI Engineer in Amsterdam bij ABN AMRO | Magnet.me",
+      "company": "Abn Amro",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1095870/ai-engineer",
+      "snippet": "As an AI Engineer, you\u2019ll join our AI team, which builds GenAI applications that go into production at one of the Netherlands' largest banks. Voice agents handling thousands of contact center calls. AI lending assistants support lenders in writing c\u2026",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-10T21:55:31.226619"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.5286229848861694,
+    "ai_native_score": 0.740085244178772
+  },
+  {
+    "job": {
+      "id": "1e6f673add0d8eabc53cf5c86372e849",
+      "title": "AI Vacatures | D\u00e9 vacaturesite voor werk in AI",
+      "company": "D\u00e9 vacaturesite voor werk in AI",
+      "location": "",
+      "url": "https://www.aivacatures.nl/",
+      "snippet": "Vind AI-vacatures in heel Nederland, van AI engineer en data scientist tot AI-consultant. Op kantoor, hybride of remote. D\u00e9 vacaturesite voor werk in AI.",
+      "source": "ddg:web-nl",
+      "date_found": "2026-12-10T21:55:49.216161"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.22956274449825287,
+    "ai_native_score": 0.7162445187568665
+  },
+  {
+    "job": {
+      "id": "419bf9471fd42613351e0679c323018f",
+      "title": "AI Engineer bij neno - Amsterdam | LinkedIn Vacatures",
+      "company": "Neno - Amsterdam",
+      "location": "Amsterdam",
+      "url": "https://nl.linkedin.com/jobs/view/ai-engineer-at-neno-4495830522",
+      "snippet": "Nov 28, 2026 \u00b7 Solliciteer naar AI Engineer bij neno in Amsterdam. Fulltime Senior medewerker rol. Bekijk verantwoordelijkheden, kwalificaties en vergelijkbare vacatures op LinkedIn.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-10T21:56:03.537348"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3354337513446808,
+    "ai_native_score": 0.6697431206703186
+  },
+  {
+    "job": {
+      "id": "6800ee4e1bc56dcf9c55b272794f6a18",
+      "title": "Internship - AI & BI Change & Communications in Amsterdam bij ...",
+      "company": "...",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1121636/internship---ai---bi-change---communications",
+      "snippet": "6 days ago \u00b7 During this internship, you will: Drive communication: Create engaging communications, newsletters, updates and campaigns to increase awareness of AI and BI developments. Support change and adoption: Help colleagues embrace AI and BI solutions and new data-driven ways of working.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-10T21:56:13.694135"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.37368044257164,
+    "ai_native_score": 0.6406769156455994
+  },
+  {
+    "job": {
+      "id": "a13c451d310b6dab96a8cc1ac886b076",
+      "title": "Staff Product Manager, Growth bij Manychat - Amsterdam ...",
+      "company": "Manychat - Amsterdam ...",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/staff-product-manager-growth-at-manychat-4491869371",
+      "snippet": "An AI-native way of working. You use AI tools for analysis, research, writing, and prototyping, and you keep finding new ways to make yourself and the team more efficient.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-10T21:56:19.066184"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4506940245628357,
+    "ai_native_score": 0.6584247946739197
   }
 ]
