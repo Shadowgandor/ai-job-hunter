@@ -1030,14 +1030,14 @@
       "company": "Conversational AI - ABN AMRO - Werken in AI",
       "location": "",
       "url": "https://werkeninai.nl/data-engineer-conversational-ai-abn-amro/",
-      "snippet": "At a glance We are looking for an enthusiastic colleague that will help us shape the future of Conversational AI at ABN AMRO in the role of an engineering who can maintain and improve our Conversational AI workflows by automating the data and ml processes used within the team to improve solutions like Chatbot Anna, Conversational IVR (Voicebot) and LLM-based Advisor Assist.",
+      "snippet": "Here at Team Advanced Conversational Engagement, part of the Customer Interaction Domain, we maintain and innovate on top of our conversational bot, Interactive voice response (IVR), and internal Advisor Assist tooling.",
       "source": "ddg:werkeninai",
-      "date_found": "2026-10-06T12:42:04.757493"
+      "date_found": "2026-12-11T22:48:42.782115"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.4755350351333618,
-    "ai_native_score": 0.5963151454925537
+    "embed_sim": 0.4853439927101135,
+    "ai_native_score": 0.6463595032691956
   },
   {
     "job": {
@@ -10114,18 +10114,18 @@
   {
     "job": {
       "id": "3705e6b1dd9fc0551cb167e43d000eb3",
-      "title": "Sr. Data Scientist & AI Expert - dentsu - \ud83e\udd16 Werken in AI",
-      "company": "\ud83e\udd16 Werken in AI",
+      "title": "Sr. Data Scientist & AI Expert \u2013 dentsu - Werken in AI",
+      "company": "Werken in AI",
       "location": "",
       "url": "https://werkeninai.nl/sr-data-scientist-ai-expert-dentsu/",
-      "snippet": "October 25, 2024 - Your expertise in data science and statistics allows you to uncover trends and create strategies that directly impact client success. In this role, you\u2019ll design and build predictive models, develop algorithms, and implement end-to-end solutions for our clients. You\u2019re always on top of the latest technologies, like AI, and you love experimenting with new ways to elevate your work.",
+      "snippet": "In this role, you\u2019ll design and build predictive models, develop algorithms, and implement end-to-end solutions for our clients. You\u2019re always on top of the latest technologies, like AI, and you love experimenting with new ways to elevate your work.",
       "source": "ddg:werkeninai",
-      "date_found": "2026-06-06T08:30:50.947491"
+      "date_found": "2026-12-11T22:49:10.418280"
     },
-    "score": 1,
-    "reason": "Sr. Data Scientist role focused on building predictive models and algorithms \u2014 pure ML/data science, not AI enablement for dev teams",
-    "embed_sim": 0.0,
-    "ai_native_score": 0.0
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4251660704612732,
+    "ai_native_score": 0.6737775206565857
   },
   {
     "job": {
@@ -11554,18 +11554,18 @@
   {
     "job": {
       "id": "262efd0a0444952abb11382487e7291e",
-      "title": "Technical Specialist AI - Loyens & Loeff - Werken in AI",
+      "title": "Technical Specialist AI \u2013 Loyens & Loeff - Werken in AI",
       "company": "Werken in AI",
       "location": "",
       "url": "https://werkeninai.nl/technical-specialist-ai-loyens-loeff/",
-      "snippet": "Your responsibilities as a technical specialist AI: working in a multidisciplinary IT team and collaborating with the business, you are going to combine standard product groups into solutions by developing: API`s, Connectors, Databases, Applications, Azure Components, programming custom interfaces, etc.;",
+      "snippet": "You will be using your technology skills to create, and maintain, different types of technological solutions. After adoption of the solution, maintenance and updates are part of your role as well. The IT department is organised to optimize the agile way of working.",
       "source": "ddg:werkeninai",
-      "date_found": "2026-10-10T11:50:27.019248"
+      "date_found": "2026-12-11T22:49:10.418254"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.6644462943077087,
-    "ai_native_score": 0.5973145961761475
+    "embed_sim": 0.5179939866065979,
+    "ai_native_score": 0.6688634157180786
   },
   {
     "job": {
@@ -14278,14 +14278,14 @@
       "company": "Werken ...",
       "location": "",
       "url": "https://werkeninai.nl/ai-devops-engineer-universiteit-leiden/",
-      "snippet": "Als AI DevOps Engineer draag je direct bij aan de toepassing van AI voor onderwijs, onderzoek en bedrijfsvoering. De Universiteit Leiden heeft de ambitie een leidende rol te spelen door in-house applicaties met AI te ontwikkelen en in te zetten. Jij bent betrokken vanaf het achterhalen van de vraag van de klant tot het omzetten hiervan in werkende features. Je werkt hierbij nauw samen met de ...",
+      "snippet": "Als AI DevOps Engineer draag je direct bij aan de toepassing van AI voor onderwijs, onderzoek en bedrijfsvoering. De Universiteit Leiden heeft de ambitie een leidende rol te spelen door in-house applicaties met AI te ontwikkelen en in te zetten.",
       "source": "ddg:werkeninai",
-      "date_found": "2026-06-17T10:49:56.346063"
+      "date_found": "2026-12-11T22:48:42.782124"
     },
-    "score": 4,
-    "reason": "AI DevOps at academic institution. Focuses on building/deploying AI applications rather than helping teams adopt AI tools. University context suggests research/ML focus. Location (Leiden) is outside preferred 40km radius from Utrecht.",
-    "embed_sim": 0.22608450055122375,
-    "ai_native_score": 0.6452553272247314
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.2884101867675781,
+    "ai_native_score": 0.680135190486908
   },
   {
     "job": {
@@ -39854,5 +39854,85 @@
     "reason": "API error",
     "embed_sim": 0.4506940245628357,
     "ai_native_score": 0.6584247946739197
+  },
+  {
+    "job": {
+      "id": "704358f139aa4e49f74f66e79192b097",
+      "title": "Medior AI Engineer in Utrecht | Pearson & Partners",
+      "company": "Pearson & Partners",
+      "location": "Utrecht",
+      "url": "https://pearsonpartners.nl/vacature/medior-ai-engineer/",
+      "snippet": "Nov 20, 2026 \u00b7 Een IT-consultancy in de regio Utrecht bouwt GenAI-oplossingen voor opdrachtgevers en adviseert ze over de adoptie van AI. Je werkt samen met software engineers en data scientists.",
+      "source": "ddg:web-nl",
+      "date_found": "2026-12-11T22:48:24.724874"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.36355581879615784,
+    "ai_native_score": 0.7837405204772949
+  },
+  {
+    "job": {
+      "id": "08b78d3a660694e300af0ca7a684b3f0",
+      "title": "AI Engineer \u2013 GenAI & Enterprise Integrations ...",
+      "company": "",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-engineer-\u2013-genai-enterprise-integrations-nederlandstalig-at-the-new-wave-it-4490452269",
+      "snippet": "Nov 17, 2026 \u00b7 Als AI Engineer bouw en implementeer je AI-oplossingen bij onze klanten. Je ontwikkelt onder meer agents, documentverwerking en LLM-integraties, koppelt die aan bestaande systemen en zorgt dat...",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-11T22:48:29.495057"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4098948538303375,
+    "ai_native_score": 0.7079690098762512
+  },
+  {
+    "job": {
+      "id": "ad92053b9153feab528ea462060b7897",
+      "title": "AI Engineer in Rotterdam bij Pararius | Magnet.me",
+      "company": "Pararius",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1122575/ai-engineer",
+      "snippet": "5 days ago \u00b7 We zoeken een AI Engineer die de kar trekt: iemand die de techniek doorgrondt, disciplines verbindt, versnelling aanjaagt \u00e9n faciliteert, en iemand die de razendsnel veranderende wereld van AI blijft begrijpen en vertalen naar concrete waarde voor onze producten.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-11T22:49:06.298230"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.29381313920021057,
+    "ai_native_score": 0.6705491542816162
+  },
+  {
+    "job": {
+      "id": "1b299e9834a4a3612c1990b8b3336d27",
+      "title": "Senior Platform Engineer - Developer Experience bij kaiko.ai ...",
+      "company": "Kaiko.Ai ...",
+      "location": "Amsterdam",
+      "url": "https://nl.linkedin.com/jobs/view/senior-platform-engineer-developer-experience-at-kaiko-ai-4498784524",
+      "snippet": "1 day ago \u00b7 Solliciteer naar Senior Platform Engineer - Developer Experience bij kaiko.ai in Amsterdam. Fulltime Niet van toepassing rol. Bekijk verantwoordelijkheden, kwalificaties en vergelijkbare vacatures op LinkedIn.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-11T22:49:15.235127"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.39932161569595337,
+    "ai_native_score": 0.5739506483078003
+  },
+  {
+    "job": {
+      "id": "dda686ec4a32dead55cb7316c489b3e0",
+      "title": "Intern AI Application Developer bij Philips - Eindhoven ...",
+      "company": "Philips - Eindhoven ...",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/intern-ai-application-developer-at-philips-4471454655",
+      "snippet": "AI & Software Integration: You have practical experience building AI-powered applications, including prompt design, output validation, and working with LLM APIs.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-11T22:49:15.235161"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3942749500274658,
+    "ai_native_score": 0.6382765173912048
   }
 ]
