@@ -5366,14 +5366,14 @@
       "company": "Werken in AI",
       "location": "",
       "url": "https://werkeninai.nl/machine-learning-graduate-internship-boskalis/",
-      "snippet": "Work with engineers from the offshore and dredging divisions to identify the most important signals and processes for the various Boskalis fleets. Research and develop efficient methods for classification, exploring both AI-based approaches and hybrid models which integrate physics-based principles with semi-supervised machine learning algorithms.",
+      "snippet": "Within a vibrant company culture you will be working as part of a diverse, international team of experts. We offer you the opportunity to realize your full personal potential and expand your professional career by creating new horizons.",
       "source": "ddg:werkeninai",
-      "date_found": "2026-07-25T08:02:58.900883"
+      "date_found": "2026-12-13T20:51:28.933436"
     },
     "score": 0,
-    "reason": "Machine Learning Graduate Internship \u2014 explicitly an internship (candidate only seeks senior roles) focused on developing ML classification models and research. Not a match on seniority, role type, or candidate background.",
-    "embed_sim": 0.31857943534851074,
-    "ai_native_score": 0.3983622193336487
+    "reason": "API error",
+    "embed_sim": 0.4273366332054138,
+    "ai_native_score": 0.5733070373535156
   },
   {
     "job": {
@@ -9554,18 +9554,18 @@
   {
     "job": {
       "id": "cc35e25b9303ccc2c3976e550a8b2508",
-      "title": "Chapter Lead Conversational AI Engineering - ABN AMRO",
-      "company": "ABN AMRO",
+      "title": "Chapter Lead Conversational AI Engineering - ABN AMRO - ...",
+      "company": "...",
       "location": "",
       "url": "https://werkeninai.nl/chapter-lead-conversational-ai-engineering-abn-amro/",
-      "snippet": "You have a broad technical Data Engineering knowledge; You have experience with technologies like AI Services of Azure (Conversational Language Understanding, AI Search, OpenAI, etc.) Databricks and Microsoft Copilot Studio; Good programming skills in Python and Pyspark; You have working experience in the DevOps and Scrum way of working.",
+      "snippet": "Do you think you\u2018re a fit? Check your profile: You have working experience in the DevOps and Scrum way of working. You are given every opportunity and independence to demonstrate your professional expertise in a no-nonsense environment and to further develop yourself.",
       "source": "ddg:werkeninai",
-      "date_found": "2026-10-10T11:50:27.019279"
+      "date_found": "2026-12-13T20:51:28.933386"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.5837950110435486,
-    "ai_native_score": 0.6930047273635864
+    "embed_sim": 0.4427706003189087,
+    "ai_native_score": 0.6975197196006775
   },
   {
     "job": {
@@ -39934,5 +39934,117 @@
     "reason": "API error",
     "embed_sim": 0.3942749500274658,
     "ai_native_score": 0.6382765173912048
+  },
+  {
+    "job": {
+      "id": "c26b2dd938956c153adc66a3aeb7121e",
+      "title": "AI Enablement Engineer bij Wonderful - Amsterdam - LinkedIn",
+      "company": "Wonderful - Amsterdam - Linkedin",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-enablement-engineer-at-wonderful-4493664561",
+      "snippet": "As an AI Enablement Engineer at Wonderful your mission will be to help our teams, customers and partners develop the skills to take enterprise AI from concept to working solution.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-13T20:51:42.175627"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.44731825590133667,
+    "ai_native_score": 0.7080556154251099
+  },
+  {
+    "job": {
+      "id": "2418323f0e6714d93eaabf16b44ce50e",
+      "title": "Robin Radar Systems zoekt een AI Enablement Engineer in Delft ...",
+      "company": "",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-enablement-engineer-at-robin-radar-systems-4473502122?gh_src=Up!Rotterdam+job+board",
+      "snippet": "You work side-by-side with Operations, Finance, Marketing, and Engineering teams \u2013 unblocking technical hurdles, building rapid prototypes, and showcasing plug-and-play setups.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-13T20:51:42.175649"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.24558159708976746,
+    "ai_native_score": 0.48935720324516296
+  },
+  {
+    "job": {
+      "id": "b1cb4563a9b3adec881b024a4c90ef9c",
+      "title": "Senior Engineer - AI-Native Developer Environment & Agentic ...",
+      "company": "AI-Native Developer Environment & Agentic ...",
+      "location": "Amsterdam",
+      "url": "https://nl.linkedin.com/jobs/view/senior-engineer-ai-native-developer-environment-agentic-tooling-at-octagon-professionals-international-4490592403",
+      "snippet": "Solliciteer naar Senior Engineer - AI-Native Developer Environment & Agentic Tooling bij Octagon Professionals International in Amsterdam Area. Fulltime Senior medewerker rol. Bekijk verantwoordelijkheden, kwalificaties en vergelijkbare vacatures op LinkedIn.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-13T20:51:47.112022"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.5683631896972656,
+    "ai_native_score": 0.7870678901672363
+  },
+  {
+    "job": {
+      "id": "44cc98d0679c38efe656312949f209f6",
+      "title": "AI Solutions Engineer bij SevenLab - Amsterdam - LinkedIn",
+      "company": "Sevenlab - Amsterdam - Linkedin",
+      "location": "Amsterdam",
+      "url": "https://nl.linkedin.com/jobs/view/ai-solutions-engineer-at-sevenlab-4489014076",
+      "snippet": "Nov 11, 2026 \u00b7 Solliciteer naar AI Solutions Engineer bij SevenLab in Amsterdam. Fulltime Medewerker rol. Bekijk verantwoordelijkheden, kwalificaties en vergelijkbare vacatures op LinkedIn.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-13T20:51:47.112029"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4291650652885437,
+    "ai_native_score": 0.6508779525756836
+  },
+  {
+    "job": {
+      "id": "04400ec44880d6ce956a196f8cccaa17",
+      "title": "AI Engineer bij MarvelX AI - Amsterdam | LinkedIn Vacatures",
+      "company": "Marvelx Ai - Amsterdam",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-engineer-at-marvelx-ai-4495941776",
+      "snippet": "Nov 30, 2026 \u00b7 As a founding AI Engineer, you\u2019ll be at the core of MarvelX\u2019s product and tech evolution. You\u2019ll take ownership of designing and building agentic systems that can handle high-stakes,...",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-13T20:51:47.112045"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.39793330430984497,
+    "ai_native_score": 0.6424022316932678
+  },
+  {
+    "job": {
+      "id": "643ede694d2c66585579db09d281406b",
+      "title": "NS - Werken in AI",
+      "company": "Werken in AI",
+      "location": "Utrecht",
+      "url": "https://werkeninai.nl/tag/ns/feed/",
+      "snippet": "Vacature: De NS in Utrecht zoekt een Data & AI specialist voor 32 tot 36 uur per week | Salaris: van \u20ac 4.190,- tot \u20ac 7.015,- per maand | Sluitingsdatum: 24 oktober 2024.",
+      "source": "ddg:werkeninai",
+      "date_found": "2026-12-13T20:52:05.996357"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.2021268904209137,
+    "ai_native_score": 0.5561540126800537
+  },
+  {
+    "job": {
+      "id": "4d644718c4603aa5fde786a72ccf45da",
+      "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
+      "company": "",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1129396/senior-atlassian-cloud-engineer--confluence---ai-enablement",
+      "snippet": "1 day ago \u00b7 Dropbox is looking for a Senior Atlassian Cloud Engineer, Confluence & AI Enablement to help shape the future of enterprise knowledge and collaboration. As part of our Corporate IT Productivity & Collaboration organization, you'll take a leading rol\u2026",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-13T20:52:14.677164"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4710320234298706,
+    "ai_native_score": 0.4270329475402832
   }
 ]
