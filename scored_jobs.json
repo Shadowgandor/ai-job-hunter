@@ -10466,18 +10466,18 @@
   {
     "job": {
       "id": "46d16323a54d56a8439a586cb2e1ae3c",
-      "title": "255 vacature (s) voor Adoption specialist in Nederland",
+      "title": "300 vacature (s) voor Adoption specialist in Nederland",
       "company": "",
       "location": "",
       "url": "https://www.glassdoor.nl/Vacature/nederland-adoption-specialist-vacatures-SRCH_IL.0,9_KO10,29.htm",
-      "snippet": "Zoek vacatures voor Adoption specialist in Nederland met bedrijfsreviews en salarissen. 255 vacatures voor Adoption specialist in Nederland.",
+      "snippet": "Zoek vacatures voor Adoption specialist in Nederland met bedrijfsreviews en salarissen. 300 vacatures voor Adoption specialist in Nederland.",
       "source": "ddg:glassdoor",
-      "date_found": "2026-10-14T11:06:06.723896"
+      "date_found": "2026-12-15T00:22:12.776310"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.1837490350008011,
-    "ai_native_score": 0.6060371398925781
+    "embed_sim": 0.20316439867019653,
+    "ai_native_score": 0.5986354947090149
   },
   {
     "job": {
@@ -26946,18 +26946,18 @@
   {
     "job": {
       "id": "2aa6eef900a9a61485af2566f9187f32",
-      "title": "1.139 vacatures voor adoption in Nederland | Glassdoor",
+      "title": "1.236 vacatures voor adoption in Nederland | Glassdoor",
       "company": "Glassdoor",
       "location": "",
       "url": "https://www.glassdoor.nl/Vacature/nederland-adoption-vacatures-SRCH_IL.0,9_IN178_KO10,18.htm",
-      "snippet": "Zoek vacatures voor Adoption in Nederland met bedrijfsreviews en salarissen. 1.139 vacatures voor Adoption in Nederland.",
+      "snippet": "Zoek vacatures voor Adoption in Nederland met bedrijfsreviews en salarissen. 1.236 vacatures voor Adoption in Nederland.",
       "source": "ddg:glassdoor",
-      "date_found": "2026-10-14T11:06:06.723920"
+      "date_found": "2026-12-15T00:22:12.776370"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.051366277039051056,
-    "ai_native_score": 0.5896175503730774
+    "embed_sim": 0.05116502568125725,
+    "ai_native_score": 0.5959670543670654
   },
   {
     "job": {
@@ -34152,7 +34152,7 @@
       "url": "https://nl.linkedin.com/jobs/ai-adoption-jobs",
       "snippet": "5,000+ topvacatures voor Ai Adoption in Nederland vandaag. Benut uw professionele netwerk en vind een baan. Dagelijks worden nieuwe vacatures voor Ai Adoption toegevoegd.",
       "source": "ddg:linkedin",
-      "date_found": "2026-10-04T11:44:07.806202"
+      "date_found": "2026-12-15T00:22:08.804818"
     },
     "score": 0,
     "reason": "API error",
@@ -40046,5 +40046,165 @@
     "reason": "API error",
     "embed_sim": 0.4710320234298706,
     "ai_native_score": 0.4270329475402832
+  },
+  {
+    "job": {
+      "id": "b1f3554e9903e7724fd233eef4119d01",
+      "title": "Senior AI Engineer in Eindhoven bij delaware | Magnet.me",
+      "company": "Delaware",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1126484/senior-ai-engineer",
+      "snippet": "6 days ago \u00b7 Ben jij een Senior AI Engineer die AI-oplossingen niet alleen bedenkt, maar ook bouwt en in productie brengt? Wij zoeken een collega met ervaring in RAG, agentic systemen en full stack development met TypeScript, Python en React op Azure.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-15T00:21:37.415450"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4023045599460602,
+    "ai_native_score": 0.6517956852912903
+  },
+  {
+    "job": {
+      "id": "ebc7edf02e73b345efaeb7dd2010e0f4",
+      "title": "Onboarding & Adoption Specialist in Zwolle bij Roxit | Magnet ...",
+      "company": "Roxit",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1098456/onboarding---adoption-specialist",
+      "snippet": "Oct 21, 2026 \u00b7 Als Onboarding & Adoption Specialist ben jij de onmisbare schakel achter een geslaagde livegang: je combineert de functionele en technische configuratie van de software met het begeleiden van onze gebruikers.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-15T00:21:50.889090"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.27074891328811646,
+    "ai_native_score": 0.6160428524017334
+  },
+  {
+    "job": {
+      "id": "8dd80f84e91e0f4626d8ceafbd780700",
+      "title": "AI Productivity Specialist in Helmond bij AAE Mechatronics ...",
+      "company": "Aae Mechatronics ...",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1111986/ai-productivity-specialist",
+      "snippet": "Nov 18, 2026 \u00b7 Je bent binnen AAE het centrale kennispunt voor AI in het dagelijkse werk en ontwikkelt diepgaande kennis van Microsoft Copilot en relevante AI-tools. Je combineert praktische ondersteuning met training, communicatie en organisatiebrede AI-adoptie.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-15T00:21:50.889102"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.31329017877578735,
+    "ai_native_score": 0.7386758327484131
+  },
+  {
+    "job": {
+      "id": "a9591706b9302efa72a69ec71fb6c308",
+      "title": "AI Workflow Automation Specialist bij Jobgether - Nederland ...",
+      "company": "Jobgether - Nederland ...",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-workflow-automation-specialist-at-jobgether-4499335064",
+      "snippet": "We are seeking an AI Workflow Automation Specialist to drive the practical adoption of artificial intelligence and automation across a professional services environment.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-15T00:22:08.804829"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.5352738499641418,
+    "ai_native_score": 0.6270712018013
+  },
+  {
+    "job": {
+      "id": "d7ad7babc82528769f13afa1c9aea169",
+      "title": "AI-Trainer &-adoptiespecialist - Jobbird.com bij Jobster ...",
+      "company": "Jobster ...",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-trainer-adoptiespecialist-jobbird-com-at-jobster-4490619885",
+      "snippet": "Nov 16, 2026 \u00b7 Als AI- Trainer en Adoptiespecialist helpt u de NLDA om AI op een veilige, verantwoorde en bruikbare manier toe te passen. U adviseert collega\u2019s, ontwikkelt praktische ondersteuning en draagt bij...",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-15T00:22:08.804851"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.2804003357887268,
+    "ai_native_score": 0.782133936882019
+  },
+  {
+    "job": {
+      "id": "5045178083008959019841bafb6645f6",
+      "title": "AI Applied Engineer (Forward Deployed) - LinkedIn",
+      "company": "",
+      "location": "Utrecht",
+      "url": "https://nl.linkedin.com/jobs/view/ai-applied-engineer-forward-deployed-at-vivadata-4492631882",
+      "snippet": "Solliciteer naar AI Applied Engineer (Forward Deployed) bij VIVADATA in Utrecht. Fulltime Instapniveau rol. Bekijk verantwoordelijkheden, kwalificaties en vergelijkbare vacatures op LinkedIn.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-15T00:22:31.034294"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3407529890537262,
+    "ai_native_score": 0.6107205152511597
+  },
+  {
+    "job": {
+      "id": "8d3aa40beb68235a98ef6e0b2608cb35",
+      "title": "AI solutions engineer - Rail & Public Transport - LinkedIn",
+      "company": "",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-solutions-engineer-rail-public-transport-at-cgi-nederland-4487775938",
+      "snippet": "Als AI Solutions Engineer werk je op het snijvlak van software engineering en de nieuwste ontwikkelingen binnen Artificial Intelligence. Je opereert dicht op de technologie \u00e9n dicht op de...",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-15T00:22:31.034309"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3100396990776062,
+    "ai_native_score": 0.6753063797950745
+  },
+  {
+    "job": {
+      "id": "c92cd7585c31a871dc050383b06445a7",
+      "title": "Senior Sales AI Enablement Specialist (flexible location)",
+      "company": "",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/senior-sales-ai-enablement-specialist-flexible-location-at-abb-4497232446",
+      "snippet": "Dec 1, 2026 \u00b7 Driving user enablement, change management, and training to embed AI into everyday sales routines and foster human-AI collaboration. Ensuring all deployed solutions comply with data privacy, architecture, cybersecurity, and responsible AI governance standards while measuring portfolio business value.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-15T00:22:35.424176"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.548271656036377,
+    "ai_native_score": 0.6432070732116699
+  },
+  {
+    "job": {
+      "id": "c918b0224fcce0dbc1781ef23bba258a",
+      "title": "25+ vacatures voor Ai Automattion Engineer en werk: 11 ...",
+      "company": "",
+      "location": "",
+      "url": "https://nl.indeed.com/q-ai-automattion-engineer-vacatures.html?vjk=5838af3ffa518f4c",
+      "snippet": "Je vormt samen met een tweede AI Engineer een klein team, en jullie bouwen systemen die in alle 16 klinieken worden gebruikt. Je krijgt volledige toegang tot Claude en tot de tooling die je nodig hebt.",
+      "source": "ddg:indeed",
+      "date_found": "2026-12-15T00:22:49.675541"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.24849796295166016,
+    "ai_native_score": 0.7321712970733643
+  },
+  {
+    "job": {
+      "id": "13d42cdcd7bb274f64eef277cd4441a2",
+      "title": "200+ vacatures voor Ai Prompt Engineering en werk: 12 ...",
+      "company": "",
+      "location": "",
+      "url": "https://nl.indeed.com/q-ai-prompt-engineering-vacatures.html?vjk=0560c78902473882",
+      "snippet": "Ai Prompt Engineering vacatures. Engineer, Ai Developer, Ai Engineer en meer op Indeed.com",
+      "source": "ddg:indeed",
+      "date_found": "2026-12-15T00:22:49.675552"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3570113778114319,
+    "ai_native_score": 0.7561913728713989
   }
 ]
