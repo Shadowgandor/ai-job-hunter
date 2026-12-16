@@ -11910,14 +11910,14 @@
       "company": "Werken in AI",
       "location": "Amsterdam",
       "url": "https://werkeninai.nl/category/fulltime/",
-      "snippet": "Vacature: Het Amsterdam UMC in Amsterdam zoekt een Coordinator of AI Initiatives, Amsterdam Center for AI and Health voor 28 tot 36 uur per week | Salaris: tussen \u20ac 3.598 - \u20ac 5.669 per maand, op basis van fulltime | Sluitingsdatum: 18 februari 2026.",
+      "snippet": "Apr 9, 2026 \u00b7 Vacature: Het Amsterdam UMC in Amsterdam zoekt een Coordinator of AI Initiatives, Amsterdam Center for AI and Health voor 28 tot 36 uur per week | Salaris: tussen \u20ac 3.598 \u2013 \u20ac 5.669 per maand, op basis van fulltime | Sluitingsdatum: 18 februari 2026.",
       "source": "ddg:werkeninai",
-      "date_found": "2026-10-14T11:05:18.987384"
+      "date_found": "2026-12-16T01:53:09.823631"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.3398241698741913,
-    "ai_native_score": 0.6675664782524109
+    "embed_sim": 0.35250744223594666,
+    "ai_native_score": 0.6804177165031433
   },
   {
     "job": {
@@ -13730,18 +13730,18 @@
   {
     "job": {
       "id": "a12a9271c4a05bea95ce6cf336d4cc2b",
-      "title": "300+ vacatures voor Artificial Intelligence en werk: 16 augustus 2026| Indeed",
+      "title": "400+ vacatures voor Artificial Intelligence en werk: 15 ...",
       "company": "",
-      "location": "Utrecht",
+      "location": "",
       "url": "https://nl.indeed.com/q-artificial-intelligence-vacatures.html",
-      "snippet": "Als Data Scientist ontwikkel je AI-oplossingen die verder gaan dan een proof of concept. Je bouwt, traint en implementeert modellen die dagelijks worden\u2026 \u00b7 Alle vacatures voor Good Company - Utrecht vacatures - vacatures voor Data Scientist (m/v) in Utrecht bekijken",
-      "source": "ddg:web-nl",
-      "date_found": "2026-08-17T06:45:14.161029"
+      "snippet": "Minimaal twee jaar werkervaring als data scientist, ML-engineer of AI-engineer, bij voorkeur met toepassingen die echt in productie draaien. Aantoonbare ervaring met het bouwen van toepassingen op large language models (zoals Claude of GPT): prompt engineering, agents en tool use, RAG of MCP.",
+      "source": "ddg:indeed",
+      "date_found": "2026-12-16T01:52:49.563285"
     },
     "score": 0,
-    "reason": "Generic Indeed search results page, not a specific job listing. Cannot evaluate. Also, Data Scientist roles (building/training models) explicitly don't match candidate profile.",
-    "embed_sim": 0.2023380845785141,
-    "ai_native_score": 0.5074264407157898
+    "reason": "API error",
+    "embed_sim": 0.2336822897195816,
+    "ai_native_score": 0.726090133190155
   },
   {
     "job": {
@@ -24050,18 +24050,18 @@
   {
     "job": {
       "id": "d1561befee24e722e7323402cab9e968",
-      "title": "Full stack AI developer in Deventer bij Witteveen+Bos | Magnet.me",
-      "company": "Witteveen+Bos",
+      "title": "Full stack AI developer in Deventer bij Witteveen+Bos ...",
+      "company": "Witteveen+Bos ...",
       "location": "",
       "url": "https://magnet.me/nl-NL/vacature/816092/full-stack-ai-developer",
-      "snippet": "De opkomst van AI-technologie markeert een nieuw tijdperk, waarvan wij als Witteveen+Bos de meerwaarde optimaal willen benutten. Om ons groeiende AI-team te versterken zoeken wij een full stack AI developer.",
+      "snippet": "Oct 23, 2026 \u00b7 De opkomst van AI-technologie markeert een nieuw tijdperk, waarvan wij als Witteveen+Bos de meerwaarde optimaal willen benutten. Om ons groeiende AI-team te versterken zoeken wij een full stack AI developer.",
       "source": "ddg:magnet",
-      "date_found": "2026-07-25T08:02:03.318524"
+      "date_found": "2026-12-16T01:53:01.125892"
     },
-    "score": 2,
-    "reason": "Full stack AI developer at engineering firm \u2014 likely focused on building AI solutions/models, not enabling dev teams to adopt AI tools. Location (Deventer) is ~60km from Utrecht, outside preferred range. No indication of DevEx/adoption focus.",
-    "embed_sim": 0.39802372455596924,
-    "ai_native_score": 0.6697127223014832
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.28946101665496826,
+    "ai_native_score": 0.6253021955490112
   },
   {
     "job": {
@@ -40206,5 +40206,21 @@
     "reason": "API error",
     "embed_sim": 0.3570113778114319,
     "ai_native_score": 0.7561913728713989
+  },
+  {
+    "job": {
+      "id": "dd5758246ef1e1cf62516a69533b7ec2",
+      "title": "AI & Automation Engineer in Leiden bij Samotics B.V ...",
+      "company": "Samotics B.V ...",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1129431/ai---automation-engineer",
+      "snippet": "4 days ago \u00b7 The AI & Automation Engineer role supports Samotics' teams as it scales globally. Leiden, Netherlands Commercial The Role \ud83d\udc65 You build the AI tools and automations that support the teams' workflows. You help teams become self-sufficient in using AI to automate their own workflows.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-16T01:53:56.051569"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.47015616297721863,
+    "ai_native_score": 0.6276968121528625
   }
 ]
