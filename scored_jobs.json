@@ -12306,18 +12306,18 @@
   {
     "job": {
       "id": "7b653ff069256ba60e12c7cce5e7c1ac",
-      "title": "AI Engineer vacatures in Nederland - DataJobs.nl",
-      "company": "DataJobs.nl",
-      "location": "",
+      "title": "AI Engineer vacatures in Nederland | DataJobs",
+      "company": "DataJobs",
+      "location": "Utrecht",
       "url": "https://www.datajobs.nl/vacatures/ai-engineer",
-      "snippet": "Bekijk actuele AI Engineer vacatures, gevraagde skills, locaties en werkgevers. Solliciteer rechtstreeks op passende AI-functies.",
+      "snippet": "Er staan nu 39 AI Engineer vacatures open in Nederland, bij 24 werkgevers. De meeste in Amsterdam (13), Utrecht (8) en Eindhoven (3); 24 noemen het salaris.",
       "source": "ddg:web-nl",
-      "date_found": "2026-09-03T10:38:05.100821"
+      "date_found": "2026-12-16T16:40:24.798709"
     },
     "score": 0,
-    "reason": "Generic AI Engineer job listing aggregator page. No specific role details, location, or company information provided.",
-    "embed_sim": 0.3830624222755432,
-    "ai_native_score": 0.7219958901405334
+    "reason": "API error",
+    "embed_sim": 0.241079181432724,
+    "ai_native_score": 0.6244093775749207
   },
   {
     "job": {
@@ -13298,18 +13298,18 @@
   {
     "job": {
       "id": "93174fdd8c531deceafd00280d36fa9d",
-      "title": "ai engineer vacatures in Utrecht (provincie) - Indeed",
+      "title": "ai engineer vacatures in Utrecht (provincie)",
       "company": "",
-      "location": "Utrecht",
+      "location": "",
       "url": "https://nl.indeed.com/q-ai-engineer-l-utrecht-(provincie)-vacatures.html?vjk=2d082e6fdb1afc73",
-      "snippet": "Ai Engineer vacatures in Utrecht (provincie). Ai Engineer, Data Scientist, Senior Data Engineer en meer op Indeed.com",
+      "snippet": "Coachen van collega's in best practices rondom MLOps, model lifecycle management en AI-engineering, waarbij je jouw kennis als Machine Learning Engineer deelt. Ontwikkelen van innovatieve ML/AI-oplossingen met Python voor complexe klantvragen, bijvoorbeeld rondom automatisering, voorspelling en personalisatie.",
       "source": "ddg:web-nl",
-      "date_found": "2026-10-16T10:36:00.334442"
+      "date_found": "2026-12-16T16:40:24.798676"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.40606915950775146,
-    "ai_native_score": 0.694527268409729
+    "embed_sim": 0.441913366317749,
+    "ai_native_score": 0.6563299298286438
   },
   {
     "job": {
@@ -19010,18 +19010,18 @@
   {
     "job": {
       "id": "91b0b68e314001e89985ffa55f6c7960",
-      "title": "9.000 vacatures voor Artificial Intelligence Specialist in Netherlands (49 nieuw)",
+      "title": "Vacatures voor Artificial Intelligence Specialist in ...",
       "company": "",
       "location": "",
       "url": "https://nl.linkedin.com/jobs/artificial-intelligence-specialist-jobs",
-      "snippet": "Meld u aan om een vacaturemelding te maken voor vacatures voor Artificial Intelligence Specialist in Netherlands.",
-      "source": "ddg:web-nl",
-      "date_found": "2026-09-08T10:31:17.240671"
+      "snippet": "4,000+ topvacatures voor Artificial Intelligence Specialist in Nederland vandaag. Benut uw professionele netwerk en vind een baan. Dagelijks worden nieuwe vacatures voor Artificial Intelligence Specialist toegevoegd.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-16T16:41:36.725337"
     },
     "score": 0,
-    "reason": "LinkedIn job search aggregation page, not a specific job listing \u2014 no actual role details to evaluate",
-    "embed_sim": 0.34203189611434937,
-    "ai_native_score": 0.6925615668296814
+    "reason": "API error",
+    "embed_sim": 0.2592313885688782,
+    "ai_native_score": 0.6896352767944336
   },
   {
     "job": {
@@ -34674,18 +34674,18 @@
   {
     "job": {
       "id": "44f6e2f9bdc95c2e2c6ccd9fcaafb64d",
-      "title": "168 vacatures voor agentic ai developer in Nederland | Glassdoor",
+      "title": "215 vacatures voor agentic ai developer in Nederland | Glassdoor",
       "company": "Glassdoor",
       "location": "",
       "url": "https://www.glassdoor.nl/Vacature/nederland-agentic-ai-developer-vacatures-SRCH_IL.0,9_IN178_KO10,30.htm",
-      "snippet": "Hands-on experience with AI-powered development, agentic workflows or AI agents, combined with a strong interest in applying AI to software engineering.\u2026",
+      "snippet": "Zoek vacatures voor Agentic ai developer in Nederland met bedrijfsreviews en salarissen. 215 vacatures voor Agentic ai developer in Nederland.",
       "source": "ddg:glassdoor",
-      "date_found": "2026-10-13T13:28:19.643338"
+      "date_found": "2026-12-16T16:40:48.126511"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.4756118953227997,
-    "ai_native_score": 0.7640914916992188
+    "embed_sim": 0.36963731050491333,
+    "ai_native_score": 0.7376874685287476
   },
   {
     "job": {
@@ -34744,12 +34744,12 @@
       "url": "https://magnet.me/nl-NL/vacature/1092240/head-of-developer-experience--devex-",
       "snippet": "Platform Strategy: owning the DevEx roadmap and our internal developer platform as a product. AI-Native Transformation: leading on our DevEx AI roadmap and driving AI enablement across Product & Technology. Team Leadership: line-managing and growing the DevEx engineering team.",
       "source": "ddg:magnet",
-      "date_found": "2026-10-14T11:05:52.521402"
+      "date_found": "2026-12-16T16:41:13.667132"
     },
     "score": 0,
     "reason": "API error",
     "embed_sim": 0.5174930095672607,
-    "ai_native_score": 0.660029947757721
+    "ai_native_score": 0.6600301265716553
   },
   {
     "job": {
@@ -40222,5 +40222,53 @@
     "reason": "API error",
     "embed_sim": 0.47015616297721863,
     "ai_native_score": 0.6276968121528625
+  },
+  {
+    "job": {
+      "id": "b818168e2556ee51dbf203f414dbab44",
+      "title": "Knab - Werken in AI",
+      "company": "Werken in AI",
+      "location": "Amsterdam",
+      "url": "https://werkeninai.nl/tag/knab/feed/",
+      "snippet": "Vacatures voor AI banen in Nederland Knab - \ud83e\udd16 Werken in AI Vacature: Knab in Amsterdam zoekt een Data scientist | Fulltime | Sluitingsdatum: onbekend. Are you passionate about turning data into actionable insights that drive business impact?",
+      "source": "ddg:werkeninai",
+      "date_found": "2026-12-16T16:40:29.080379"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.2586466670036316,
+    "ai_native_score": 0.550790548324585
+  },
+  {
+    "job": {
+      "id": "0dfdd4be7fa650a19bc52fde809e5d33",
+      "title": "Internship AI Solutions Developer in Rotterdam bij MediaMarkt ...",
+      "company": "Mediamarkt ...",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1130150/internship-ai-solutions-developer",
+      "snippet": "3 days ago \u00b7 Internship AI Solutions Developer We are looking for people who are passionate about technology and eager to provide our customers with the best shopping experience. People who want to make a difference. People like you.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-16T16:41:13.667123"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.38028979301452637,
+    "ai_native_score": 0.5486758351325989
+  },
+  {
+    "job": {
+      "id": "45eab4009a79fa5811dc52b7be9f21c5",
+      "title": "Technical Adoption Specialist bij Nedap - Groenlo - LinkedIn",
+      "company": "Nedap - Groenlo - Linkedin",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/technical-adoption-specialist-at-nedap-4497308621",
+      "snippet": "Dec 3, 2026 \u00b7 Solliciteer naar Technical Adoption Specialist bij Nedap in Groenlo. Fulltime Instapniveau rol. Bekijk verantwoordelijkheden, kwalificaties en vergelijkbare vacatures op LinkedIn.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-16T16:41:36.725347"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.2606707215309143,
+    "ai_native_score": 0.6691843271255493
   }
 ]
