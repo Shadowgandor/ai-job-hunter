@@ -9234,18 +9234,18 @@
   {
     "job": {
       "id": "3bc4e4956dbf0e12966cc03d2f24740c",
-      "title": "1.429 vacature(s) voor Ai engineer in Nederland - Glassdoor",
+      "title": "1.624 vacature(s) voor Ai engineer in Nederland - Glassdoor",
       "company": "",
       "location": "",
       "url": "https://www.glassdoor.nl/Vacature/ai-engineer-vacatures-SRCH_KO0,11.htm",
-      "snippet": "Zoek vacatures voor Ai engineer. Vind de juiste vacature voor Ai engineer met bedrijfsreviews en salarissen. 1.429 vacatures voor Ai engineer.",
+      "snippet": "Zoek vacatures voor Ai engineer. Vind de juiste vacature voor Ai engineer met bedrijfsreviews en salarissen. 1.624 vacatures voor Ai engineer.",
       "source": "ddg:glassdoor",
-      "date_found": "2026-10-15T10:48:14.147705"
+      "date_found": "2026-12-17T12:18:30.394510"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.25876325368881226,
-    "ai_native_score": 0.6810075044631958
+    "embed_sim": 0.2489911913871765,
+    "ai_native_score": 0.6666098833084106
   },
   {
     "job": {
@@ -10578,18 +10578,18 @@
   {
     "job": {
       "id": "8050341c804f3881aeba3eb6ddf587bc",
-      "title": "703 vacatures voor tooling engineer in Nederland | Glassdoor",
+      "title": "663 vacatures voor tooling engineer in Nederland | Glassdoor",
       "company": "Glassdoor",
       "location": "",
       "url": "https://www.glassdoor.nl/Vacature/nederland-tooling-engineer-vacatures-SRCH_IL.0,9_IN178_KO10,26.htm",
-      "snippet": "Zoek vacatures voor Tooling engineer in Nederland met bedrijfsreviews en salarissen. 703 vacatures voor Tooling engineer in Nederland.",
+      "snippet": "Zoek vacatures voor Tooling engineer in Nederland met bedrijfsreviews en salarissen. 663 vacatures voor Tooling engineer in Nederland.",
       "source": "ddg:glassdoor",
-      "date_found": "2026-10-15T10:48:14.147735"
+      "date_found": "2026-12-17T12:18:30.394483"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.2213943600654602,
-    "ai_native_score": 0.6088701486587524
+    "embed_sim": 0.2220587581396103,
+    "ai_native_score": 0.628275990486145
   },
   {
     "job": {
@@ -40270,5 +40270,85 @@
     "reason": "API error",
     "embed_sim": 0.2606707215309143,
     "ai_native_score": 0.6691843271255493
+  },
+  {
+    "job": {
+      "id": "0a363541072b9592244f5761a5d8453b",
+      "title": "Software Engineer (AI-first) bij TapRaise - Breda - LinkedIn",
+      "company": "Tapraise - Breda - Linkedin",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/software-engineer-ai-first-at-tapraise-4500150743",
+      "snippet": "About the role We are looking for a software engineer who is an AI enthusiastic and has embraced the new ways of working/developing (not writing code but leveraging AI to do it). You stay up to date with model releases and you know when to use which model or AI tool. Claude Code/Codex has been fully adopted by our development team.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-17T12:17:48.838330"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.6616844534873962,
+    "ai_native_score": 0.7991860508918762
+  },
+  {
+    "job": {
+      "id": "16ae848ec297419482487d41a8b409d3",
+      "title": "AI QA Builder bij ECI Software Solutions - Leusden - LinkedIn",
+      "company": "Eci Software Solutions - Leusden - Linkedin",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-qa-builder-at-eci-software-solutions-4440726965",
+      "snippet": "You have hands-on experience with AI applications in software development, automation or quality assurance, and you can quickly put new AI tools to productive use. You can bring development teams along in using automated quality checks, AI applications and new QA ways of working. You have strong communication skills in Dutch and English.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-17T12:17:48.838380"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4633598327636719,
+    "ai_native_score": 0.6210920214653015
+  },
+  {
+    "job": {
+      "id": "f14612f89257fcb092830db396ab2217",
+      "title": "Marketing Operations, AI & Analytics Manager - EMEA",
+      "company": "EMEA",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/marketing-operations-ai-analytics-manager-emea-at-axis-communications-4496357564",
+      "snippet": "Nov 30, 2026 \u00b7 Adoption & Collaboration: Help teams adopt new AI-enabled ways of working through guidance, training, and reusable approaches. Work with cross-functional partners to align business needs with platform capabilities. Marketing Analytics & Performance Insights: Develop EMEA-wide dashboards, reporting, and KPI frameworks.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-17T12:17:48.838416"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.388560950756073,
+    "ai_native_score": 0.4064212441444397
+  },
+  {
+    "job": {
+      "id": "b6a5a1a5138bfe968e481e5e75069d76",
+      "title": "AI Engineer in Amsterdam bij SuitSupply | Magnet.me",
+      "company": "Suitsupply",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1120332/ai-engineer",
+      "snippet": "Dec 2, 2026 \u00b7 As one of Suitsupply\u2019s first dedicated AI Engineers, you will build the agents that turn our GCP data platform and governed context layer into automated, tool-calling workflows running real business processes. This role is forward-deployed: you will\u2026",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-17T12:18:21.697133"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.43674391508102417,
+    "ai_native_score": 0.5706952810287476
+  },
+  {
+    "job": {
+      "id": "c2548fc1965c566cd1eb98b959e98404",
+      "title": "800+ vacatures voor Ai Stage en werk: 13 december 2026| Indeed",
+      "company": "",
+      "location": "",
+      "url": "https://nl.indeed.com/q-ai-stage-vacatures.html?vjk=30d0582d83c17a4c",
+      "snippet": "Are you comfortable working with information, identifying key insights and communicating them clearly? Do you have a structured and detail-oriented way of working?",
+      "source": "ddg:indeed",
+      "date_found": "2026-12-17T12:18:38.306004"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.28594231605529785,
+    "ai_native_score": 0.509208619594574
   }
 ]
