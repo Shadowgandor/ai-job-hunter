@@ -5782,14 +5782,14 @@
       "company": "",
       "location": "",
       "url": "https://nl.indeed.com/q-ai-integration-engineer-vacatures.html",
-      "snippet": "As Staff Engineer (gn) \u2013 AI Enablement, you will close the gap between AI potential and engineering reality. We have the platform, the tools, and the ambition \u2013 what we need is the person who sees where AI is changing how we build, drives that change without being asked, and makes it stick across teams. You work hands-on across our engineering organisation \u2013 enabling engineers to think ...",
+      "snippet": "You work hands-on across our engineering organisation \u2013 enabling engineers to think and build with AI, leading our AI Community of Practice, and accelerating the shift to agent-driven workflows.",
       "source": "ddg:indeed",
-      "date_found": "2026-10-18T10:18:58.400903"
+      "date_found": "2026-12-18T11:57:57.286268"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.4432560205459595,
-    "ai_native_score": 0.7350520491600037
+    "embed_sim": 0.34275391697883606,
+    "ai_native_score": 0.6747815608978271
   },
   {
     "job": {
@@ -11090,18 +11090,18 @@
   {
     "job": {
       "id": "99d458215e303409ce1d3b570513f574",
-      "title": "200+ vacatures voor Ai Engineer en werk in Amsterdam 16 ...",
+      "title": "300+ vacatures voor Ai Engineer en werk in Amsterdam 18 ...",
       "company": "",
       "location": "Amsterdam",
       "url": "https://nl.indeed.com/q-ai-engineer-l-amsterdam-vacatures.html?vjk=d1c60d60ff79a024",
-      "snippet": "Ai Engineer vacatures in Amsterdam. Cloud Engineer, Engineer, Data Consultant en meer op Indeed.com",
+      "snippet": "Ai Engineer vacatures in Amsterdam. Ai Engineer, Machine Learning Engineer, Data Scientist en meer op Indeed.com",
       "source": "ddg:indeed",
-      "date_found": "2026-10-17T10:05:38.541819"
+      "date_found": "2026-12-18T11:57:57.286280"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.31505030393600464,
-    "ai_native_score": 0.6243657469749451
+    "embed_sim": 0.3402024805545807,
+    "ai_native_score": 0.6949205994606018
   },
   {
     "job": {
@@ -17314,18 +17314,18 @@
   {
     "job": {
       "id": "24e72cb5e21a5285f624e480ae3f1146",
-      "title": "75+ vacatures voor Artificial Intelligence Engineer en werk ...",
+      "title": "100+ vacatures voor Artificial Intelligence Engineer en werk ...",
       "company": "",
       "location": "",
       "url": "https://nl.indeed.com/q-artificial-intelligence-engineer-vacatures.html?vjk=2d082e6fdb1afc73",
-      "snippet": "Artificial Intelligence Engineer vacatures. Ai Engineer, Data Scientist, Machine Learning Engineer en meer op Indeed.com",
+      "snippet": "Je werkt aan spannende AI projecten bij uiteenlopende opdrachtgevers, waar je als AI Engineer jouw expertise in Machine Learning en Data Engineering volledig kunt benutten.",
       "source": "ddg:indeed",
-      "date_found": "2026-10-09T12:31:46.126393"
+      "date_found": "2026-12-18T11:57:57.286276"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.38495567440986633,
-    "ai_native_score": 0.7077444791793823
+    "embed_sim": 0.2500343918800354,
+    "ai_native_score": 0.6551539301872253
   },
   {
     "job": {
@@ -28242,18 +28242,18 @@
   {
     "job": {
       "id": "07dc7638c5e770ed0018dbf8663b3a9f",
-      "title": "RWS zoekt een Senior AI Engineer in Den Haag | LinkedIn",
-      "company": "LinkedIn",
+      "title": "Senior AI Engineer bij RWS - Den Haag | LinkedIn Vacatures",
+      "company": "Rws - Den Haag",
       "location": "",
       "url": "https://nl.linkedin.com/jobs/view/senior-ai-engineer-at-rws-4456944845",
-      "snippet": "1 day ago \u00b7 The Senior AI Engineer is an individual contributor who defines technical direction while driving the quality, scalability, and reliability of next-generation AI-powered systems. This role operates at the intersection of research, software engineering, and advanced testing, transforming cutting-edge ideas into robust, production-ready platforms.",
+      "snippet": "Experience with experimentation and observability tooling, data/test-set versioning, and rigorous benchmarking workflows. Established practice in AI governance and documentation - model cards, system cards, reproducibility, and responsible-AI considerations - at an organizational level.",
       "source": "ddg:linkedin",
-      "date_found": "2026-08-26T06:41:52.414775"
+      "date_found": "2026-12-18T11:57:26.089525"
     },
-    "score": 2,
-    "reason": "Senior AI Engineer at RWS in Den Haag focused on 'technical direction', 'quality, scalability, and reliability of next-generation AI-powered systems' at the 'intersection of research, software engineering, and advanced testing' \u2014 this is building/architecting AI systems, not enabling adoption. Wrong focus.",
-    "embed_sim": 0.489578515291214,
-    "ai_native_score": 0.6625251173973083
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4698573648929596,
+    "ai_native_score": 0.6699501872062683
   },
   {
     "job": {
@@ -35186,18 +35186,18 @@
   {
     "job": {
       "id": "71323da5bae3f6bcbe13fda5c415f548",
-      "title": "259 vacature (s) voor Ai transformation specialist in ...",
+      "title": "336 vacature (s) voor Ai transformation specialist in ...",
       "company": "",
       "location": "",
       "url": "https://www.glassdoor.nl/Vacature/ai-transformation-specialist-vacatures-SRCH_KO0,28.htm",
-      "snippet": "Zoek vacatures voor Ai transformation specialist. Vind de juiste vacature voor Ai transformation specialist met bedrijfsreviews en salarissen. 259 vacatures voor Ai transformation specialist.",
+      "snippet": "Zoek vacatures voor Ai transformation specialist. Vind de juiste vacature voor Ai transformation specialist met bedrijfsreviews en salarissen. 336 vacatures voor Ai transformation specialist.",
       "source": "ddg:glassdoor",
-      "date_found": "2026-10-18T10:19:58.578418"
+      "date_found": "2026-12-18T11:58:25.057049"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.26550745964050293,
-    "ai_native_score": 0.6458091139793396
+    "embed_sim": 0.24181261658668518,
+    "ai_native_score": 0.6260265111923218
   },
   {
     "job": {
@@ -40350,5 +40350,21 @@
     "reason": "API error",
     "embed_sim": 0.28594231605529785,
     "ai_native_score": 0.509208619594574
+  },
+  {
+    "job": {
+      "id": "826001b42bdb43c0fa40d6e98287559a",
+      "title": "AI Engineer bij Tulip Tech - Den Bosch | LinkedIn Vacatures",
+      "company": "Tulip Tech - Den Bosch",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-engineer-at-tulip-tech-4500130861",
+      "snippet": "Dec 11, 2026 \u00b7 Solliciteer naar AI Engineer bij Tulip Tech in Den Bosch. Fulltime Senior medewerker rol. Bekijk verantwoordelijkheden, kwalificaties en vergelijkbare vacatures op LinkedIn.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-18T11:57:26.089502"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3765237033367157,
+    "ai_native_score": 0.6238469481468201
   }
 ]
