@@ -27446,14 +27446,14 @@
       "company": "",
       "location": "",
       "url": "https://nl.indeed.com/q-digital-adoption-specialist-vacatures.html?vjk=0c622f9c2f2af69e",
-      "snippet": "Digital Adoption Specialist vacatures. Customer Success Manager, Process Technician, Partnership Manager en meer op Indeed.com",
+      "snippet": "Build and activate communities around digital adoption topics, with a strong current focus on Copilot, peer learning, and practical value cases. For example by facilitating user groups, sharing use cases, and connecting early adopters across business teams.",
       "source": "ddg:indeed",
-      "date_found": "2026-10-16T10:36:39.966566"
+      "date_found": "2026-12-19T11:27:01.530803"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.16267183423042297,
-    "ai_native_score": 0.6349877715110779
+    "embed_sim": 0.1412355899810791,
+    "ai_native_score": 0.6123173236846924
   },
   {
     "job": {
@@ -40366,5 +40366,133 @@
     "reason": "API error",
     "embed_sim": 0.3765237033367157,
     "ai_native_score": 0.6238469481468201
+  },
+  {
+    "job": {
+      "id": "efcb20c979c8d01676ab7839cc11f724",
+      "title": "Vacature: Senior .NET Developer Edge AI, Douane - Werken voor ...",
+      "company": "Werken voor ...",
+      "location": "Utrecht",
+      "url": "https://www.werkenvoornederland.nl/vacatures/senior-net-developer-edge-ai-DOU-2026-3631",
+      "snippet": "Senior .NET Developer Edge AI Douane Utrecht - route Wo 32 - 36 uur Schaal 12 / \u20ac4.818 - \u20ac7.094 (bruto) ICT Solliciteren Kenmerk: 12708, Plaatsingsdatum: 17 december 2026",
+      "source": "ddg:web-nl",
+      "date_found": "2026-12-19T11:27:15.483487"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.24573352932929993,
+    "ai_native_score": 0.6586522459983826
+  },
+  {
+    "job": {
+      "id": "00e168982de6141f7382bc2064ae802c",
+      "title": "Traineeship Change & AI Adoption @ ASML in Veldhoven bij ...",
+      "company": "...",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1128624/traineeship-change---ai-adoption---asml",
+      "snippet": "Dec 10, 2026 \u00b7 Werk aan actuele AI- en digital adoption vraagstukken binnen ASML. Van Microsoft Copilot tot nieuwe digitale oplossingen: jij helpt technologie daadwerkelijk onderdeel te maken van het dagelijks werk.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-19T11:27:19.406054"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.26758021116256714,
+    "ai_native_score": 0.7344449758529663
+  },
+  {
+    "job": {
+      "id": "cbff81b5f4d06ba23e6511add5f02bf1",
+      "title": "AI Discoverability Specialist in Amsterdam bij Philips ...",
+      "company": "Philips ...",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1131530/ai-discoverability-specialist",
+      "snippet": "3 days ago \u00b7 Act as a subject-matter partner for AI Discoverability, shaping responses to business questions and advising on the evidence needed to answer them. Drive adoption of AI Discoverability best practices across markets through clear guidance, enablement and follow-up.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-19T11:27:19.406097"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.42797693610191345,
+    "ai_native_score": 0.7224270105361938
+  },
+  {
+    "job": {
+      "id": "b38980f7aae0ab87bcc61ab1805397a6",
+      "title": "64 vacature (s) voor Ai prompt engineer in Nederland",
+      "company": "",
+      "location": "",
+      "url": "https://www.glassdoor.nl/Vacature/ai-prompt-engineer-vacatures-SRCH_KO0,18.htm",
+      "snippet": "Zoek vacatures voor Ai prompt engineer. Vind de juiste vacature voor Ai prompt engineer met bedrijfsreviews en salarissen. 64 vacatures voor Ai prompt engineer.",
+      "source": "ddg:glassdoor",
+      "date_found": "2026-12-19T11:27:32.168933"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.22676981985569,
+    "ai_native_score": 0.700003981590271
+  },
+  {
+    "job": {
+      "id": "7cfcb0eafde75af670ef381d9a2dd1ce",
+      "title": "AI & Innovation Lead in Veenendaal bij DataExpert | Magnet.me",
+      "company": "Dataexpert",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1132137/ai---innovation-lead",
+      "snippet": "3 days ago \u00b7 Veenendaal, the Netherlands \u2013 1.0 FTE As AI & Innovation Lead, you\u2019ll look at DataExpert Group as a whole. You\u2019ll examine how strategy, processes, systems and data connect and put the right foundations in place so innovations such as AI create real\u2026",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-19T11:28:00.235961"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.37479594349861145,
+    "ai_native_score": 0.6031948328018188
+  },
+  {
+    "job": {
+      "id": "b02e15cc09fb9905bde5d4215c6332e7",
+      "title": "Principal AI Engineer in Eindhoven bij ML6 | Magnet.me",
+      "company": "Ml6",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1098040/principal-ai-engineer",
+      "snippet": "As a Principal Engineer, you will further build out the strategy of our AI offerings across all our ML6 domains, with a notable focus on the Customer Experience and Emerging domains.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-19T11:28:00.235984"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4225764572620392,
+    "ai_native_score": 0.6410200595855713
+  },
+  {
+    "job": {
+      "id": "fcf4aed06450247c20813495cc1e217e",
+      "title": "Internship: Building the Future of Work with Low-Code AI ...",
+      "company": "",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1126522/internship--building-the-future-of-work-with-low-code-ai-skills-for-vanderlande",
+      "snippet": "Dec 9, 2026 \u00b7 At Vanderlande, we are accelerating the way our global workforce operates by embedding AI initiatives into daily workflows. Today, many employees and citizen developers across teams are actively experimenting with Microsoft 365 Copilot, Power Platform, SharePoint agents, and Copilot Studio.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-19T11:28:00.235999"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4466733932495117,
+    "ai_native_score": 0.7394023537635803
+  },
+  {
+    "job": {
+      "id": "742f5c1b72b2968e73f84d0e4fe7973e",
+      "title": "AI Developer \u2013 Multi-Agent Systems & Generative AI in ...",
+      "company": "",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1129851/ai-developer--multi-agent-systems---generative-ai",
+      "snippet": "6 days ago \u00b7 Voor een innovatief R&D-project zoeken we een AI Developer \u2013 Multi-Agent Systems & Generative AI die wil werken aan slimme AI-oplossingen die daadwerkelijk in de praktijk worden toegepast.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-19T11:28:16.503665"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4088740944862366,
+    "ai_native_score": 0.7306799292564392
   }
 ]
