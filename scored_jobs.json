@@ -13938,18 +13938,18 @@
   {
     "job": {
       "id": "5d1f1f5f817cd8c57d62e0807acb4800",
-      "title": "3.000+ vacatures voor Ai Specialist en werk: 18 oktober 2026 ...",
+      "title": "3.000+ vacatures voor Ai Specialist en werk: 13 ... - Indeed",
       "company": "",
       "location": "",
       "url": "https://nl.indeed.com/Ai-Specialist-vacatures",
-      "snippet": "As we scale, we want to become a truly data-driven company \u2014 and we're looking for an AI Implementation & Automation Specialist to make that happen. This isn't a pure development role: we need someone who can take an idea, build it, and actually get it live and working inside the business.",
-      "source": "ddg:web-nl",
-      "date_found": "2026-10-19T12:00:35.496762"
+      "snippet": "Ai Specialist vacatures. Traineeship Data Science, Ai Engineer, Psycholoog en meer op Indeed.com",
+      "source": "ddg:indeed",
+      "date_found": "2026-12-20T11:34:33.452498"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.46247491240501404,
-    "ai_native_score": 0.6204432845115662
+    "embed_sim": 0.43122589588165283,
+    "ai_native_score": 0.720552384853363
   },
   {
     "job": {
@@ -26770,18 +26770,18 @@
   {
     "job": {
       "id": "3484d6ebfc930b303a1db7d07e40d450",
-      "title": "700+ vacatures voor Tooling Engineer en werk: 5 oktober 2026 ...",
+      "title": "tooling engineer vacatures",
       "company": "",
       "location": "",
       "url": "https://nl.indeed.com/q-tooling-engineer-vacatures.html?vjk=d76c67396f4c0b64",
       "snippet": "Als AI Engineer ben jij degene die het verschil maakt in het succesvol uitrollen van de AI-componenten binnen onze documentautomatisering. Je werkt daarbij vanuit ons kantoor in Breda of Zoetermeer.",
       "source": "ddg:indeed",
-      "date_found": "2026-10-17T10:05:38.541787"
+      "date_found": "2026-12-20T11:34:37.799113"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.2865154445171356,
-    "ai_native_score": 0.6893578171730042
+    "embed_sim": 0.3409523069858551,
+    "ai_native_score": 0.7616549730300903
   },
   {
     "job": {
@@ -27672,12 +27672,12 @@
       "url": "https://magnet.me/nl-NL/vacature/1070766/vacature-ai-engineer",
       "snippet": "Aug 18, 2026 \u00b7 Als AI Engineer bij Always Be Learning zorg jij dat slimme modellen bouwen en een stevig datafundament hand in hand gaan. Je bouwt AI-toepassingen op basis van betrouwbare, goed gemodelleerde data, geen losse demo\u2019s, maar oplossingen die in het dataplatform van de klant landen en dagelijks gebruikt worden.",
       "source": "ddg:magnet",
-      "date_found": "2026-10-19T11:59:04.740535"
+      "date_found": "2026-12-20T11:34:29.501302"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.23299747705459595,
-    "ai_native_score": 0.6142159700393677
+    "embed_sim": 0.23299744725227356,
+    "ai_native_score": 0.6142158508300781
   },
   {
     "job": {
@@ -40494,5 +40494,69 @@
     "reason": "API error",
     "embed_sim": 0.4088740944862366,
     "ai_native_score": 0.7306799292564392
+  },
+  {
+    "job": {
+      "id": "4ce0b1503e44a7f6f7293f11d4a40285",
+      "title": "Senior AI Software Engineer bij CodeGuild - Amsterdam ...",
+      "company": "Codeguild - Amsterdam ...",
+      "location": "Amsterdam",
+      "url": "https://nl.linkedin.com/jobs/view/senior-ai-software-engineer-at-codeguild-4502932880",
+      "snippet": "Solliciteer naar Senior AI Software Engineer bij CodeGuild in Amsterdam. Fulltime Senior medewerker rol. Bekijk verantwoordelijkheden, kwalificaties en vergelijkbare vacatures op LinkedIn.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-20T11:34:16.064579"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.39989209175109863,
+    "ai_native_score": 0.8184502124786377
+  },
+  {
+    "job": {
+      "id": "ebdb3c5505fa6730491746026b215a31",
+      "title": "Tooling Engineer (Hoogeveen) in Hoogeveen bij GKN Aerospace ...",
+      "company": "Gkn Aerospace ...",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1131218/tooling-engineer--hoogeveen-",
+      "snippet": "4 days ago \u00b7 Als Tooling Engineer (Hoogeveen) ben jij d\u00e9 specialist in het ontwikkelen, realiseren en onderhouden van tooling voor onze hoogwaardige vliegtuigonderdelen. Je bent betrokken vanaf het eerste ontwerp tot en met de oplevering en optimalisatie van tooling, en werkt nauw samen met engineering, productie, inkoop en externe leveranciers.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-20T11:34:52.323232"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.21546103060245514,
+    "ai_native_score": 0.6628046631813049
+  },
+  {
+    "job": {
+      "id": "6147c74da3c0fb9534ab82f6de620e9b",
+      "title": "AI Engineer in Den Haag bij NN Group | Magnet.me",
+      "company": "Nn Group",
+      "location": "Den Haag",
+      "url": "https://magnet.me/nl-NL/vacature/1132373/ai-engineer",
+      "snippet": "3 days ago \u00b7 Functieomschrijving: AI Engineer Den Haag Data & Analytics Onbepaalde tijd/Bepaalde tijd \u20ac 4.527 - \u20ac 6.036 36 27 vakantiedagen en 3 Diversiteitsdagen Within the Data Office, we have a team responsible for building impactful AI solutions. With these AI solutions, we help Schade & Inkomen to digitize important processes. An example of this is the digitization of our Claims processes. Your ...",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-20T11:34:52.323243"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.32736292481422424,
+    "ai_native_score": 0.5693901181221008
+  },
+  {
+    "job": {
+      "id": "e94df8d0a47a05869dc42245bcd3fc68",
+      "title": "25+ vacatures voor Ai Automattion Engineer en werk: 13 ...",
+      "company": "",
+      "location": "",
+      "url": "https://nl.indeed.com/q-ai-automattion-engineer-vacatures.html?vjk=5f1fcbd6c5178ebf",
+      "snippet": "The assignment therefore combines hands-on AI engineering with technical leadership, communication, knowledge transfer, and organizational enablement.",
+      "source": "ddg:indeed",
+      "date_found": "2026-12-20T11:35:03.974455"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4049007296562195,
+    "ai_native_score": 0.7685600519180298
   }
 ]
