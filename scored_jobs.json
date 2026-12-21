@@ -9016,12 +9016,12 @@
       "url": "https://nl.linkedin.com/jobs/adoption-specialist-jobs",
       "snippet": "1,000+ topvacatures voor Adoption Specialist in Nederland vandaag. Benut uw professionele netwerk en vind een baan. Dagelijks worden nieuwe vacatures voor Adoption Specialist toegevoegd.",
       "source": "ddg:linkedin",
-      "date_found": "2026-10-13T13:27:56.113581"
+      "date_found": "2026-12-21T14:06:49.375356"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.14001896977424622,
-    "ai_native_score": 0.6480790376663208
+    "embed_sim": 0.14001895487308502,
+    "ai_native_score": 0.6480790972709656
   },
   {
     "job": {
@@ -12226,18 +12226,18 @@
   {
     "job": {
       "id": "ef4d98446ac98be2220418a059f0b69d",
-      "title": "576 vacatures voor Tooling Engineer in Nederland - LinkedIn",
+      "title": "Vacatures voor Tooling Engineer in Nederland (4,000 ...",
       "company": "",
       "location": "",
       "url": "https://nl.linkedin.com/jobs/tooling-engineer-jobs",
-      "snippet": "576 topvacatures voor Tooling Engineer in Nederland vandaag. Benut uw professionele netwerk en vind een baan. Dagelijks nieuwe vacatures voor Tooling Engineer toegevoegd.",
+      "snippet": "4,000+ topvacatures voor Tooling Engineer in Nederland vandaag. Benut uw professionele netwerk en vind een baan. Dagelijks worden nieuwe vacatures voor Tooling Engineer toegevoegd.",
       "source": "ddg:linkedin",
-      "date_found": "2026-10-14T11:06:48.083298"
+      "date_found": "2026-12-21T14:06:32.838799"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.25288987159729004,
-    "ai_native_score": 0.6803287267684937
+    "embed_sim": 0.20969781279563904,
+    "ai_native_score": 0.6695345044136047
   },
   {
     "job": {
@@ -32626,18 +32626,18 @@
   {
     "job": {
       "id": "83e1cdcf7d14550009f74e8c0d461477",
-      "title": "100+ vacatures voor Ai Engineer en werk in Den Haag 19 september 2026 ...",
+      "title": "ai engineer vacatures in Den Haag",
       "company": "",
-      "location": "Den Haag",
+      "location": "",
       "url": "https://nl.indeed.com/q-ai-engineer-l-den-haag-vacatures.html?vjk=d76c67396f4c0b64",
-      "snippet": "Ai Engineer vacatures in Den Haag. Ai Engineer, Data Scientist, IT Project Manager en meer op Indeed.com",
+      "snippet": "Als AI Engineer ben jij degene die het verschil maakt in het succesvol uitrollen van de AI-componenten binnen onze documentautomatisering. Je werkt daarbij vanuit ons kantoor in Breda of Zoetermeer.",
       "source": "ddg:indeed",
-      "date_found": "2026-09-19T10:14:40.852411"
+      "date_found": "2026-12-21T14:07:29.744306"
     },
     "score": 0,
-    "reason": "This is a search results aggregation page for Den Haag, not a specific job listing. Cannot evaluate an actual role.",
-    "embed_sim": 0.24804367125034332,
-    "ai_native_score": 0.672109842300415
+    "reason": "API error",
+    "embed_sim": 0.30954980850219727,
+    "ai_native_score": 0.754120945930481
   },
   {
     "job": {
@@ -35428,16 +35428,16 @@
       "id": "a44ba4305b8d088a47698e44554c2436",
       "title": "AI Engineer in Zwolle bij ilionx | Magnet.me | #1097947 (nl)",
       "company": "Ilionx",
-      "location": "Utrecht",
+      "location": "",
       "url": "https://magnet.me/nl-NL/vacature/1097947/ai-engineer",
-      "snippet": "Locatie: Woerden, Utrecht, Groningen, Amersfoort, Zwolle Jouw nieuwe functie als AI Engineer Binnen ilionx en dan op een vestiging bij jou in de buurt werk je als AI Engineer aan het praktisch \u00e9n schaalbaar toepassen van AI bij onze klanten. Jij bouwt niet alleen slimme oplossingen, je helpt organisaties ook echt vooruit.",
+      "snippet": "Oct 20, 2026 \u00b7 Binnen ilionx en dan op een vestiging bij jou in de buurt werk je als AI Engineer aan het praktisch \u00e9n schaalbaar toepassen van AI bij onze klanten. Jij bouwt niet alleen slimme oplossingen, je helpt organisaties ook echt vooruit.",
       "source": "ddg:magnet",
-      "date_found": "2026-10-21T11:05:09.162540"
+      "date_found": "2026-12-21T14:06:36.585992"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.30093643069267273,
-    "ai_native_score": 0.6836415529251099
+    "embed_sim": 0.2641247808933258,
+    "ai_native_score": 0.6892196536064148
   },
   {
     "job": {
@@ -35544,12 +35544,12 @@
       "url": "https://nl.linkedin.com/jobs/view/ai-adoption-specialist-at-delaware-the-netherlands-4472756721",
       "snippet": "Solliciteer naar AI Adoption Specialist bij delaware Netherlands in Den Bosch. Fulltime Senior medewerker rol. Bekijk verantwoordelijkheden, kwalificaties en vergelijkbare vacatures op LinkedIn.",
       "source": "ddg:linkedin",
-      "date_found": "2026-10-21T11:06:07.415121"
+      "date_found": "2026-12-21T14:06:49.375305"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.28695833683013916,
-    "ai_native_score": 0.6474909782409668
+    "embed_sim": 0.28695836663246155,
+    "ai_native_score": 0.6474910378456116
   },
   {
     "job": {
@@ -40558,5 +40558,37 @@
     "reason": "API error",
     "embed_sim": 0.4049007296562195,
     "ai_native_score": 0.7685600519180298
+  },
+  {
+    "job": {
+      "id": "9017fc8140e06555fffaf66b49cab457",
+      "title": "Senior AI Engineer (Forward Deployed Engineering)",
+      "company": "",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1133770/senior-ai-engineer--forward-deployed-engineering-",
+      "snippet": "Senior AI Engineer (Forward Deployed Engineering) Adyen\u2019s Business Enablement Engineering Team is looking for a Senior AI Engineer who has a deep passion for AI and Automation. They will work on improving how teams work using their day to day productivity tooling by applying AI and automation where it has a huge effect and value.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-21T14:06:36.586024"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.6061080694198608,
+    "ai_native_score": 0.7392711639404297
+  },
+  {
+    "job": {
+      "id": "8a87709736f72598982235b87b4ee006",
+      "title": "100+ vacatures voor Generative Ai Engineer en werk: 17 ...",
+      "company": "",
+      "location": "",
+      "url": "https://nl.indeed.com/q-generative-ai-engineer-vacatures.html",
+      "snippet": "Met de komst van een AI Engineer en een AI Lead wil de organisatie de kennis uitbreiden en meer toepassingen ontwikkelen die dagelijks waarde toevoegen. Je stapt dus in op een moment waarop je nog veel kunt vormgeven.",
+      "source": "ddg:indeed",
+      "date_found": "2026-12-21T14:07:29.744319"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.19427329301834106,
+    "ai_native_score": 0.7433717250823975
   }
 ]
