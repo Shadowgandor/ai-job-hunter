@@ -10610,18 +10610,18 @@
   {
     "job": {
       "id": "38f2fbe68a355e93d9063a035ba9ff40",
-      "title": "342 vacatures voor artificial intelligence in Nederland ...",
+      "title": "356 vacatures voor artificial intelligence in Nederland ...",
       "company": "",
       "location": "",
       "url": "https://www.glassdoor.nl/Vacature/nederland-artificial-intelligence-vacatures-SRCH_IL.0,9_IN178_KO10,33.htm",
-      "snippet": "Je werkt vanaf dag \u00e9\u00e9n aan echte vraagstukken rondom Artificial Intelligence, data-analyse en digitalisering en ontdekt hoe je nieuwe technologie vertaalt naar toepassingen waar een organisatie daadwerkelijk iets aan heeft.",
+      "snippet": "Zoek vacatures voor Artificial intelligence in Nederland met bedrijfsreviews en salarissen. 356 vacatures voor Artificial intelligence in Nederland.",
       "source": "ddg:glassdoor",
-      "date_found": "2026-10-16T10:36:14.578711"
+      "date_found": "2026-12-22T13:25:15.887853"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.16204936802387238,
-    "ai_native_score": 0.6787852644920349
+    "embed_sim": 0.16248121857643127,
+    "ai_native_score": 0.6096232533454895
   },
   {
     "job": {
@@ -12050,18 +12050,18 @@
   {
     "job": {
       "id": "e6f6844ce0486414549273bb505b25ee",
-      "title": "12.015 vacatures voor ai in Nederland | Glassdoor",
+      "title": "13.393 vacatures voor ai in Nederland | Glassdoor",
       "company": "Glassdoor",
       "location": "",
       "url": "https://www.glassdoor.nl/Vacature/nederland--ai-vacatures-SRCH_IL.0,9_IN178_KO10,13.htm",
-      "snippet": "Zoek vacatures voor Ai in Nederland met bedrijfsreviews en salarissen. 12.015 vacatures voor Ai in Nederland.",
+      "snippet": "Zoek vacatures voor Ai in Nederland met bedrijfsreviews en salarissen. 13.393 vacatures voor Ai in Nederland.",
       "source": "ddg:glassdoor",
-      "date_found": "2026-10-17T10:05:25.980196"
+      "date_found": "2026-12-22T13:25:15.887844"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.11343574523925781,
-    "ai_native_score": 0.6301806569099426
+    "embed_sim": 0.11228831112384796,
+    "ai_native_score": 0.63161700963974
   },
   {
     "job": {
@@ -14072,11 +14072,11 @@
       "url": "https://werkeninai.nl/over-ons/",
       "snippet": "Wij verzamelen alle Nederlandse vacatures op het gebied van AI in \u00e9\u00e9n handig overzicht. Wij verbinden getalenteerde AI professionals met bedrijven die op zoek zijn naar AI-talent.",
       "source": "ddg:werkeninai",
-      "date_found": "2026-10-22T11:06:02.461478"
+      "date_found": "2026-12-22T13:26:30.122453"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.16395042836666107,
+    "embed_sim": 0.16395050287246704,
     "ai_native_score": 0.6928821206092834
   },
   {
@@ -35590,14 +35590,14 @@
       "company": "",
       "location": "",
       "url": "https://www.werkenvoornederland.nl/vacatures/ai-trainer-adoptiespecialist-DEF-2026-4487",
-      "snippet": "AI-Trainer &-adoptiespecialist Ministerie van Defensie Breda - route Hbo bachelor 38 uur Schaal 10 / \u20ac3.913 - \u20ac6.244 (bruto) ICT Solliciteren Kenmerk: 81757, Plaatsingsdatum: 19 oktober 2026",
+      "snippet": "Als AI- Trainer en Adoptiespecialist helpt u de NLDA om AI op een veilige, verantwoorde en bruikbare manier toe te passen. U adviseert collega\u2019s, ontwikkelt praktische ondersteuning en draagt bij aan kennisontwikkeling binnen de organisatie.",
       "source": "ddg:web-nl",
-      "date_found": "2026-10-22T11:05:48.827712"
+      "date_found": "2026-12-22T13:26:12.137929"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.23027797043323517,
-    "ai_native_score": 0.6837396025657654
+    "embed_sim": 0.23856300115585327,
+    "ai_native_score": 0.7833551168441772
   },
   {
     "job": {
@@ -40590,5 +40590,101 @@
     "reason": "API error",
     "embed_sim": 0.19427329301834106,
     "ai_native_score": 0.7433717250823975
+  },
+  {
+    "job": {
+      "id": "94f972213546e1c950828ff7b3a6a145",
+      "title": "Applicatiespecialist AI - UWV",
+      "company": "UWV",
+      "location": "",
+      "url": "https://www.uwv.nl/nl/werken-bij/vacatures/utrecht/utrecht/it-data/applicatiespecialist-ai/a1WSc000009G3ETMA0",
+      "snippet": "Als Applicatiespecialist AI werk je aan concrete oplossingen voor generatieve AI, (test)automatisering en intelligente ondersteuning. Je maakt voortdurend technische afwegingen in samenwerking met collega ontwikkelaars.",
+      "source": "ddg:web-nl",
+      "date_found": "2026-12-22T13:26:12.137980"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.34733060002326965,
+    "ai_native_score": 0.7794623970985413
+  },
+  {
+    "job": {
+      "id": "32362bdaa012147066ad356d324fce35",
+      "title": "AI Forward Deployed Engineer bij DTACT - Nederland - LinkedIn",
+      "company": "Dtact - Nederland - Linkedin",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-forward-deployed-engineer-at-dtact-4500481335",
+      "snippet": "Dec 9, 2026 \u00b7 A working knowledge of networking, including DNS, ports, firewalls, and TLS. Curiosity, independence, and creative problem-solving. When there\u2019s no established approach, you can work out what you need to learn, investigate independently, and find a practical way forward.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-22T13:26:16.699410"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4808562099933624,
+    "ai_native_score": 0.6792479157447815
+  },
+  {
+    "job": {
+      "id": "514709304651d89eede5ef6a094db01d",
+      "title": "AI Operations Builder bij WeGrow - Vianen | LinkedIn Vacatures",
+      "company": "Wegrow - Vianen",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-operations-builder-at-wegrow-4486104468",
+      "snippet": "Nov 12, 2026 \u00b7 You understand a process better than the people who run it, write instructions an AI follows without mistakes, and keep tinkering until it works on real cases. When something needs real code, you...",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-22T13:26:16.699420"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.2525850832462311,
+    "ai_native_score": 0.7171452045440674
+  },
+  {
+    "job": {
+      "id": "ea3f6ed40191794cab2d89c6c7c901d7",
+      "title": "Organisation Development Manager - AI & Transformation",
+      "company": "AI & Transformation",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/organisation-development-manager-ai-transformation-at-action-4502211538",
+      "snippet": "Dec 14, 2026 \u00b7 Good understanding of AI, automation and data-driven ways of working (technical development experience is not required) Strong skills in business case development, process redesign, organisation design, workforce planning and benefits tracking Experience with change management, stakeholder management and adoption in a complex organisation",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-22T13:26:16.699433"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.5219148993492126,
+    "ai_native_score": 0.7512897849082947
+  },
+  {
+    "job": {
+      "id": "ad15e1c4f75407fc89dcd46baec1b417",
+      "title": "AI Specialist/Consultant bij 2WCF B.V. - Panningen - LinkedIn",
+      "company": "2Wcf B.V. - Panningen - Linkedin",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-specialist-consultant-at-2wcf-b-v-4494640016",
+      "snippet": "Solliciteer naar AI Specialist/Consultant bij 2WCF B.V. in Panningen. Fulltime Senior medewerker rol. Bekijk verantwoordelijkheden, kwalificaties en vergelijkbare vacatures op LinkedIn.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-22T13:26:25.977131"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.39680540561676025,
+    "ai_native_score": 0.6706734895706177
+  },
+  {
+    "job": {
+      "id": "90d0358e8781ebbd7c3863b2894e08c4",
+      "title": "AI Solutions Engineer bij Fini - Amsterdam Area - LinkedIn",
+      "company": "Fini - Amsterdam Area - Linkedin",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-solutions-engineer-at-fini-4476177738",
+      "snippet": "We\u2019re looking for an AI Solutions Engineer to own that journey, from technical discovery through deployment and ongoing performance. This is a forward-deployed engineering role. You\u2019ll work directly with customers and our engineering team to connect systems, configure agent workflows, define what \u201ccorrect\u201d looks like, and get agents performing reliably in the real world.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-22T13:26:34.955053"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.5919976830482483,
+    "ai_native_score": 0.6282075047492981
   }
 ]
