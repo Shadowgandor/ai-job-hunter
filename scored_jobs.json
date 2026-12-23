@@ -14466,18 +14466,18 @@
   {
     "job": {
       "id": "a89abec85aef3236b3ff16edc7e49312",
-      "title": "1.718 vacatures voor ai developer in Nederland | Glassdoor",
+      "title": "1.804 vacatures voor ai developer in Nederland | Glassdoor",
       "company": "Glassdoor",
       "location": "",
       "url": "https://www.glassdoor.nl/Vacature/nederland-ai-developer-vacatures-SRCH_IL.0,9_IN178_KO10,22.htm",
-      "snippet": "Zoek vacatures voor Ai developer in Nederland met bedrijfsreviews en salarissen. 1.718 vacatures voor Ai developer in Nederland.",
+      "snippet": "Zoek vacatures voor Ai developer in Nederland met bedrijfsreviews en salarissen. 1.804 vacatures voor Ai developer in Nederland.",
       "source": "ddg:glassdoor",
-      "date_found": "2026-10-20T10:53:12.364900"
+      "date_found": "2026-12-23T13:03:00.884727"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.2768908739089966,
-    "ai_native_score": 0.6669919490814209
+    "embed_sim": 0.2722718417644501,
+    "ai_native_score": 0.6694008111953735
   },
   {
     "job": {
@@ -40686,5 +40686,149 @@
     "reason": "API error",
     "embed_sim": 0.5919976830482483,
     "ai_native_score": 0.6282075047492981
+  },
+  {
+    "job": {
+      "id": "9f26edd1605618af9243b2a8819c3b8e",
+      "title": "AI Engineer (GenAI, RAG, cloud) in Regio Utrecht | Pearson ...",
+      "company": "Pearson ...",
+      "location": "Utrecht",
+      "url": "https://pearsonpartners.nl/vacature/ai-engineer-genai-rag-cloud/",
+      "snippet": "Aug 31, 2026 \u00b7 Een IT-consultancy in de regio Utrecht neemt een AI Engineer aan. Je bouwt GenAI-oplossingen voor opdrachtgevers en adviseert ze over de adoptie en governance van AI.",
+      "source": "ddg:web-nl",
+      "date_found": "2026-12-23T13:02:24.895882"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3162373900413513,
+    "ai_native_score": 0.7069749236106873
+  },
+  {
+    "job": {
+      "id": "2e1ab402460831cebd7c4c0fbd6022d2",
+      "title": "Alle fulltime vacatures in AI - Werken in AI",
+      "company": "Werken in AI",
+      "location": "",
+      "url": "https://werkeninai.nl/category/fulltime/feed/",
+      "snippet": "Als Prompt Engineer maak je onze chatbots slimmer en persoonlijker, zodat ze klanten vriendelijker en effici\u00ebnter helpen. Je stuurt LLM\u2019s aan met slimme prompts en bouwt prototype agents in Python met LangChain.",
+      "source": "ddg:werkeninai",
+      "date_found": "2026-12-23T13:02:33.594934"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.34755605459213257,
+    "ai_native_score": 0.6423200964927673
+  },
+  {
+    "job": {
+      "id": "1384186c5af5f1cf0aab0fd09d1e359a",
+      "title": "AI Platform Engineer in Maassluis bij Lely | Magnet.me",
+      "company": "Lely",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1134189/ai-platform-engineer",
+      "snippet": "1 day ago \u00b7 Work with the platform team to extend platform tooling, supporting safe AI adoption and providing insights into its impact on productivity and software quality. What is your experience? You are a software engineer who enjoys discovering what new technologies can offer and sharing that knowledge with others.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-23T13:02:38.184223"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.48268595337867737,
+    "ai_native_score": 0.623240053653717
+  },
+  {
+    "job": {
+      "id": "529d4eeb3007ebf19bff81c685f8cc35",
+      "title": "Internship - AI Afstudeerstage in Arnhem bij Arcadis | Magnet ...",
+      "company": "Arcadis",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1134214/internship---ai-afstudeerstage",
+      "snippet": "1 day ago \u00b7 Arnhem, Gelderland, Netherlands +2 more Role Description Do you want to put your technical AI background into practice to solve spatial challenges? In this MSc graduation internship at Arcadis, you will research and develop an AI system that translates a specialist's question in natural language into a complete spatial analysis.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-23T13:02:51.987579"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3181794285774231,
+    "ai_native_score": 0.6997882723808289
+  },
+  {
+    "job": {
+      "id": "1476ff27352ec46dfff8d193e2703f07",
+      "title": "Consultant - AI & Data - Process & Work Excellence",
+      "company": "Process & Work Excellence",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1134685/consultant---ai---data---process---work-excellence",
+      "snippet": "1 day ago \u00b7 Job Description YOU ARE You're eager to learn how large organizations improve the way they work. You're comfortable doing research, organizing information, and helping the team stay on top of the details. You enjoy structure, take direction well, and want to understand how AI is changing the way your industry or function operates. You're experienced using AI tools and curious about how AI ...",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-23T13:02:51.987619"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.45414745807647705,
+    "ai_native_score": 0.5922136902809143
+  },
+  {
+    "job": {
+      "id": "1d50c59fedafcd03b6f6756e1a60f4bd",
+      "title": "AI & Data \u2013 Data Science/ML Engineering Thesis Internship",
+      "company": "",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1134006/ai---data--data-science-ml-engineering-thesis-internship",
+      "snippet": "2 days ago \u00b7 Summary Disrupt the way the world works by using your skills to revolutionize traditional business practices through the power of AI. Let your talent run free and bring these companies closer to the people they serve using sophisticated AI-driven so\u2026",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-23T13:02:51.987631"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3985314965248108,
+    "ai_native_score": 0.47776246070861816
+  },
+  {
+    "job": {
+      "id": "89cdac840e2515f46648a485e49e9e6f",
+      "title": "12 vacature (s) voor Conversational ai developer in Nederland",
+      "company": "",
+      "location": "",
+      "url": "https://www.glassdoor.nl/Vacature/conversational-ai-developer-vacatures-SRCH_KO0,27.htm",
+      "snippet": "Engage in UI, UX and software design sessions to shape AI-powered experiences that customers find intuitive and trustworthy, such as conversational interfaces, streaming responses, source citations and feedback controls.",
+      "source": "ddg:glassdoor",
+      "date_found": "2026-12-23T13:03:00.884780"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4086536169052124,
+    "ai_native_score": 0.6908590793609619
+  },
+  {
+    "job": {
+      "id": "a6775f81eee112edab330b3607240978",
+      "title": "Vacature AI Officer - Nederlandse Loterij - Werken in AI",
+      "company": "Werken in AI",
+      "location": "",
+      "url": "https://werkeninai.nl/ai-officer-nederlandse-loterij/",
+      "snippet": "Dankzij jouw inzet maken we AI toegankelijk, toepasbaar \u00e9n strategisch waardevol binnen de hele organisatie. Daarmee draag jij direct bij aan een gelukkig, gezond en sportief Nederland.",
+      "source": "ddg:werkeninai",
+      "date_found": "2026-12-23T13:03:05.558498"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.2628108859062195,
+    "ai_native_score": 0.7828003168106079
+  },
+  {
+    "job": {
+      "id": "4f0978b79d7f3c78312e28b473c0cb47",
+      "title": "Essent - Werken in AI",
+      "company": "Werken in AI",
+      "location": "",
+      "url": "https://werkeninai.nl/tag/essent/feed/",
+      "snippet": "Vacature: Essent in Den Bosch zoekt een Conversational AI Engineer voor 32 tot 40 uur per week | Salaris: van \u20ac 4.796 tot \u20ac 6.851 per maand | Sluitingsdatum: onbekend. Dagelijks bezig zijn met het bouwen en verbeteren van chatbots, voicebots en live chat. Samen met jouw collega\u2019s in het Conversational Team zorg je ervoor [\u2026]",
+      "source": "ddg:werkeninai",
+      "date_found": "2026-12-23T13:03:13.562291"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.2523680329322815,
+    "ai_native_score": 0.6101915836334229
   }
 ]
