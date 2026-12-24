@@ -776,12 +776,12 @@
       "url": "https://werkeninai.nl/it-project-manager-data-and-ai-fugro/",
       "snippet": "You will be responsible for creating project plans, including milestones, adhering to deadlines and allocating resources, with a focus on AI and data projects. Specific technologies that play a role here are CoPilot, AzureML, PyTorch, Snowflake and PowerBi.",
       "source": "ddg:werkeninai",
-      "date_found": "2026-10-17T10:05:34.858245"
+      "date_found": "2026-12-24T13:11:28.348956"
     },
     "score": 0,
     "reason": "API error",
     "embed_sim": 0.4253087043762207,
-    "ai_native_score": 0.5923917293548584
+    "ai_native_score": 0.5923916697502136
   },
   {
     "job": {
@@ -14294,14 +14294,14 @@
       "company": "Werken in AI",
       "location": "",
       "url": "https://werkeninai.nl/product-owner-finn-ai-bunq/",
-      "snippet": "Product Development: Leading end-to-end AI product creation, from concept to market, optimizing both the backend and frontend to guarantee top performance. User Experience: Designing intuitive AI features that guide users through their banking journey smoothly, ensuring Finn delivers clear, accurate responses to their questions about account setup, features, and everyday tasks. AI Advocacy ...",
+      "snippet": "User Experience: Designing intuitive AI features that guide users through their banking journey smoothly, ensuring Finn delivers clear, accurate responses to their questions about account setup, features, and everyday tasks.",
       "source": "ddg:werkeninai",
-      "date_found": "2026-10-23T10:58:12.504106"
+      "date_found": "2026-12-24T13:11:09.515835"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.36585283279418945,
-    "ai_native_score": 0.5006674528121948
+    "embed_sim": 0.3185464143753052,
+    "ai_native_score": 0.5644963979721069
   },
   {
     "job": {
@@ -40830,5 +40830,37 @@
     "reason": "API error",
     "embed_sim": 0.2523680329322815,
     "ai_native_score": 0.6101915836334229
+  },
+  {
+    "job": {
+      "id": "c21f355c1442de165958ede0090bd58e",
+      "title": "Senior Data Scientist: AI Strategy Team \u2013 ABN Amro",
+      "company": "",
+      "location": "",
+      "url": "https://werkeninai.nl/senior-data-scientist-ai-strategy-team-abn-amro/",
+      "snippet": "Your profile You are a curious, pragmatic developer with at least 7+ years of experience in Data Science and/or AI Engineering. You have at least 5+ years of hands\u2011on experience with Python, Spark, SQL, Databricks, Azure, basic ML-models, pipeline structuring and optimization techniques.",
+      "source": "ddg:werkeninai",
+      "date_found": "2026-12-24T13:11:09.515860"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.5436128377914429,
+    "ai_native_score": 0.5684337019920349
+  },
+  {
+    "job": {
+      "id": "3a4687dd0c79622a200efb6062540b70",
+      "title": "49 vacature (s) voor Ai enablement lead salary in Nederland",
+      "company": "",
+      "location": "",
+      "url": "https://www.glassdoor.nl/Vacature/nederland-ai-enablement-lead-salary-vacatures-SRCH_IL.0,9_KO10,35.htm",
+      "snippet": "Zoek vacatures voor Ai enablement lead salary in Nederland met bedrijfsreviews en salarissen. 49 vacatures voor Ai enablement lead salary in Nederland.",
+      "source": "ddg:glassdoor",
+      "date_found": "2026-12-24T13:11:41.130017"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.16356518864631653,
+    "ai_native_score": 0.6304506659507751
   }
 ]
