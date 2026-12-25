@@ -5554,18 +5554,18 @@
   {
     "job": {
       "id": "211ad5a4c00035c1c467fd4e841185cf",
-      "title": "227 vacatures voor machine learning engineer in Nederland",
+      "title": "235 vacatures voor machine learning engineer in Nederland ...",
       "company": "",
       "location": "",
       "url": "https://www.glassdoor.nl/Vacature/nederland-machine-learning-engineer-vacatures-SRCH_IL.0,9_IN178_KO10,35.htm",
-      "snippet": "227 vacature(s) voor Machine learning engineer in Nederland. Relevantie. Logo van ABN AMRO. ABN AMRO. 3,9. Machine Learning & AI Engineer ... tooling ten behoeve ...",
+      "snippet": "Als Machine Learning Engineer werk je samen met het team aan het oplossen van complexe problemen en draag je bij aan de adoptie van AI in Nederland door ML-oplossingen te ontwikkelen en implementeren bij onze partners.",
       "source": "ddg:glassdoor",
-      "date_found": "2026-05-21T09:35:07.694503"
+      "date_found": "2026-12-25T13:00:09.476919"
     },
     "score": 0,
-    "reason": "Search results page listing 227 ML engineer vacancies, not a specific job posting. Cannot evaluate relevance of aggregated content. Not a real vacancy.",
-    "embed_sim": 0.2467004805803299,
-    "ai_native_score": 0.5631549954414368
+    "reason": "API error",
+    "embed_sim": 0.20751792192459106,
+    "ai_native_score": 0.6151008009910583
   },
   {
     "job": {
@@ -20216,11 +20216,11 @@
       "url": "https://magnet.me/nl-NL/vacature/999106/developer-experience-engineer--devex-engineer-",
       "snippet": "Feb 24, 2026 \u00b7 You make development faster, safer, and simpler by strengthening our toolchain, scaling integrations, and making our platform AI-ready. Daarom kies je als Developer Experience Engineer (DevEx Engineer) voor PostNL",
       "source": "ddg:magnet",
-      "date_found": "2026-09-14T11:40:27.776032"
+      "date_found": "2026-12-25T13:00:27.461867"
     },
-    "score": 7,
-    "reason": "Developer Experience Engineer (DevEx) at PostNL in Den Haag. Strong match for DevEx/platform engineering focused on making development faster and simpler, with explicit mention of 'making our platform AI-ready.' Den Haag is within 40km of Utrecht. Aligns well with candidate's AI enablement goals. Only drawback: snippet is brief, so full role details unknown.",
-    "embed_sim": 0.4179544448852539,
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4179544746875763,
     "ai_native_score": 0.6414584517478943
   },
   {
@@ -40862,5 +40862,69 @@
     "reason": "API error",
     "embed_sim": 0.16356518864631653,
     "ai_native_score": 0.6304506659507751
+  },
+  {
+    "job": {
+      "id": "57daf24796211ef98c7c42682cc09e97",
+      "title": "AI Engineer in Wageningen bij KeyGene | Magnet.me",
+      "company": "Keygene",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1135922/ai-engineer",
+      "snippet": "1 day ago \u00b7 Strong software engineering skills, particularly in Python, with experience building maintainable applications, APIs, and database/tool integrations. Hands-on experience building applications with large language models, retrieval-augmented generation (RAG) and agentic AI.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-25T13:00:27.461858"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4975419044494629,
+    "ai_native_score": 0.7048359513282776
+  },
+  {
+    "job": {
+      "id": "be11d3e589ab8475e42b68d91c76f9ae",
+      "title": "9 vacatures voor AI-adoptie | AI Vacatures",
+      "company": "AI Vacatures",
+      "location": "",
+      "url": "https://www.aivacatures.nl/vacatures/vaardigheden/ai-adoptie",
+      "snippet": "Dec 11, 2026 \u00b7 Bekijk 9 vacatures voor AI-adoptie op AI Vacatures.",
+      "source": "ddg:web-nl",
+      "date_found": "2026-12-25T13:01:13.791904"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.12569893896579742,
+    "ai_native_score": 0.6384329199790955
+  },
+  {
+    "job": {
+      "id": "4c6e4122f97d232f5c5ae253f067ec68",
+      "title": "AI Engineer bij Ardena - Oss | LinkedIn Vacatures",
+      "company": "Ardena - Oss",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-engineer-at-ardena-4491184449",
+      "snippet": "Programming experience, preferably in Python or TypeScript. Hands-on experience building with large language models (for example prompting, retrieval or agents), at work or in your own projects.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-25T13:01:22.032975"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.41421055793762207,
+    "ai_native_score": 0.5821357369422913
+  },
+  {
+    "job": {
+      "id": "870abbcb206452f4afb5dcb24cdc7223",
+      "title": "Lead Forward Deployed AI Engineer bij EPAM Systems ... - LinkedIn",
+      "company": "Epam Systems ... - Linkedin",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/lead-forward-deployed-ai-engineer-at-epam-systems-4495331114",
+      "snippet": "Experience with AI-assisted and spec-driven development tools such as GitHub Copilot and Spec Kit Practical knowledge of AI governance and cloud cost management, including token tracking, guardrails and testing",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-25T13:01:22.032987"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.5201650857925415,
+    "ai_native_score": 0.5889836549758911
   }
 ]
