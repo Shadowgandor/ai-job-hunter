@@ -11522,18 +11522,18 @@
   {
     "job": {
       "id": "1576009901ba029157019ee2ff0532f2",
-      "title": "150 artificial intelligence vacatures | 26 oktober 2026 ...",
-      "company": "26 oktober 2026 ...",
+      "title": "210 artificial intelligence vacatures | 26 december 2026 ...",
+      "company": "26 december 2026 ...",
       "location": "",
       "url": "https://www.nationalevacaturebank.nl/vacatures/functie/artificial-intelligence",
       "snippet": "Wil jij aan de slag als Artificial intelligence? Bij Nationale Vacaturebank vind je een uitgebreid aanbod Artificial intelligence vacatures. Solliciteer direct!",
       "source": "ddg:web-nl",
-      "date_found": "2026-10-26T12:11:14.291956"
+      "date_found": "2026-12-26T12:23:31.513587"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.25192439556121826,
-    "ai_native_score": 0.6681323051452637
+    "embed_sim": 0.25401782989501953,
+    "ai_native_score": 0.66523277759552
   },
   {
     "job": {
@@ -27362,18 +27362,18 @@
   {
     "job": {
       "id": "b6dc7df2fb9ce2d4113612bb20f00ffd",
-      "title": "TreeHouse NL zoekt een AI Engineer in Rotterdam | LinkedIn",
-      "company": "LinkedIn",
-      "location": "",
+      "title": "AI Engineer bij TreeHouse NL - Rotterdam | LinkedIn Vacatures",
+      "company": "Treehouse Nl - Rotterdam",
+      "location": "Rotterdam",
       "url": "https://nl.linkedin.com/jobs/view/ai-engineer-at-treehouse-nl-4434108451",
-      "snippet": "Je verbindt disciplines \u2014 engineering, product, data en business \u2014 en zorgt dat AI-initiatieven niet op een eiland blijven liggen. Je jaagt versnelling aan \u00e9n faciliteert die: je tilt de AI-werkwijze van onze engineers naar een hoger niveau en helpt teams effectiever met tooling als Cursor en Claude te werken.",
+      "snippet": "Solliciteer naar AI Engineer bij TreeHouse NL in Rotterdam. Fulltime Senior medewerker rol. Bekijk verantwoordelijkheden, kwalificaties en vergelijkbare vacatures op LinkedIn.",
       "source": "ddg:linkedin",
-      "date_found": "2026-10-24T10:13:17.539870"
+      "date_found": "2026-12-26T12:22:24.526809"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.3850031793117523,
-    "ai_native_score": 0.7048571705818176
+    "embed_sim": 0.30957889556884766,
+    "ai_native_score": 0.5999677181243896
   },
   {
     "job": {
@@ -35526,14 +35526,14 @@
       "company": "Roxit",
       "location": "",
       "url": "https://magnet.me/nl-NL/vacature/1098458/onboarding---adoption-specialist",
-      "snippet": "11 hours ago \u00b7 Onboarding & Adoption Specialist Baan \u2022 Arnhem, NL Geplaatst 21 okt. 2026 Vacature delen Werkervaring 2 tot 5 jaar Full-time / part-time",
+      "snippet": "Oct 21, 2026 \u00b7 Als Onboarding & Adoption Specialist ben jij de onmisbare schakel achter een geslaagde livegang: je combineert de functionele en technische configuratie van de software met het begeleiden van onze gebruikers.",
       "source": "ddg:magnet",
-      "date_found": "2026-10-21T11:06:03.463361"
+      "date_found": "2026-12-26T12:23:13.700390"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.2532861828804016,
-    "ai_native_score": 0.5637951493263245
+    "embed_sim": 0.2906878590583801,
+    "ai_native_score": 0.6354787349700928
   },
   {
     "job": {
@@ -40926,5 +40926,133 @@
     "reason": "API error",
     "embed_sim": 0.5201650857925415,
     "ai_native_score": 0.5889836549758911
+  },
+  {
+    "job": {
+      "id": "51924c36374e8a563758aeed87fa88d7",
+      "title": "AI & Automation Engineer bij Samotics - Leiden - LinkedIn",
+      "company": "Samotics - Leiden - Linkedin",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-automation-engineer-at-samotics-4500034132",
+      "snippet": "Dec 8, 2026 \u00b7 Solliciteer naar AI & Automation Engineer bij Samotics in Leiden. Fulltime Instapniveau rol. Bekijk verantwoordelijkheden, kwalificaties en vergelijkbare vacatures op LinkedIn.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-26T12:22:24.526801"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.393046110868454,
+    "ai_native_score": 0.630372166633606
+  },
+  {
+    "job": {
+      "id": "78df86b1bfe419efc06d1acd214fdee3",
+      "title": "AI Developer in Hengelo bij Twentse Kracht | Magnet.me",
+      "company": "Twentse Kracht",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1135517/ai-developer",
+      "snippet": "3 days ago \u00b7 Als AI Developer bij de gemeente Hengelo krijg je de ruimte om nieuwe technologie om te zetten in praktische toepassingen. Van slimme AI-assistenten tot geautomatiseerde werkprocessen: jij ontwikkelt oplossingen die \u00e9cht gebruikt worden.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-26T12:22:37.328702"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.35668185353279114,
+    "ai_native_score": 0.6937286853790283
+  },
+  {
+    "job": {
+      "id": "76578e95fd879e2bf0d89577c9904967",
+      "title": "Quantitative Developer bij Seer - Amsterdam | LinkedIn Vacatures",
+      "company": "Seer - Amsterdam",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/quantitative-developer-at-seer-4499273345",
+      "snippet": "Dec 7, 2026 \u00b7 Experience working with artificial intelligence, machine learning or data science technologies. Familiarity with modern AI-assisted development tools, coding agents and automated research workflows. Understanding of fundamental machine learning concepts and their practical applications.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-26T12:22:53.689392"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3836453855037689,
+    "ai_native_score": 0.4975057542324066
+  },
+  {
+    "job": {
+      "id": "1917b8bcccc960f4754fbdca3c5f958c",
+      "title": "Cloud Backend / Full-Stack Developer (AI-native) - LinkedIn",
+      "company": "",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/cloud-backend-full-stack-developer-ai-native-at-corsano-health-4505175499",
+      "snippet": "Corsano Health is looking for a Cloud Backend or Full-Stack Developer who builds with AI as a matter of course and who takes work in hand. You will join our engineering team at The Hague Tech...",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-26T12:22:53.689439"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3948974609375,
+    "ai_native_score": 0.4031614363193512
+  },
+  {
+    "job": {
+      "id": "2f3ecbceb82223690488d28a4b869d3f",
+      "title": "Senior AI Engineer bij SKIM - Rotterdam | LinkedIn Vacatures",
+      "company": "Skim - Rotterdam",
+      "location": "Rotterdam",
+      "url": "https://nl.linkedin.com/jobs/view/senior-ai-engineer-at-skim-4484971705",
+      "snippet": "Job Description Do you want to take technical ownership of a platform that helps consultants and clients make faster, better-informed decisions? Do you enjoy combining hands-on engineering, AI-enabled development and product thinking? At SKIM, we don\u2019t just follow trends, we help shape them. As we continue to grow, we are looking for a (Senior) AI Engineer in Rotterdam to help shape the ...",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-26T12:22:53.689451"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4727877676486969,
+    "ai_native_score": 0.5580849647521973
+  },
+  {
+    "job": {
+      "id": "2e789a3c402ef0c15c6bef9873390ab7",
+      "title": "Senior Consultant \u2013 AI Solutions & Adoption in Amstelveen bij ...",
+      "company": "...",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1121665/senior-consultant--ai-solutions---adoption",
+      "snippet": "Dec 4, 2026 \u00b7 We are looking for someone who combines AI solution understanding with strong consulting and adoption capabilities. You do not need to come from one specific technology ecosystem.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-26T12:23:13.700367"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.5067093372344971,
+    "ai_native_score": 0.6596311330795288
+  },
+  {
+    "job": {
+      "id": "f9d583c79a35356993609c97eacf090f",
+      "title": "AI Engineer jobs in Utrecht, December 2026 | DataJobs",
+      "company": "DataJobs",
+      "location": "Utrecht",
+      "url": "https://www.datajobs.nl/en/vacatures/ai-engineer/utrecht",
+      "snippet": "AI Engineer jobs in Utrecht: 10 current jobs at 4 employers. Compare salary, hours and ways of working per job, and apply directly to the employer.",
+      "source": "ddg:web-nl",
+      "date_found": "2026-12-26T12:23:31.513577"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4413655698299408,
+    "ai_native_score": 0.6028051972389221
+  },
+  {
+    "job": {
+      "id": "a5a7d4408cb0b3dd436cc7bb34c58a40",
+      "title": "Vacatures in Utrecht: data en analytics, december 2026 | DataJobs",
+      "company": "DataJobs",
+      "location": "Utrecht",
+      "url": "https://www.datajobs.nl/vacatures/locatie/utrecht",
+      "snippet": "Data vacatures in Utrecht: 84 actuele vacatures bij 29 werkgevers. Vergelijk per vacature salaris, uren en werkvorm en solliciteer direct bij de werkgever.",
+      "source": "ddg:web-nl",
+      "date_found": "2026-12-26T12:23:31.513596"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.06587623804807663,
+    "ai_native_score": 0.344104528427124
   }
 ]
