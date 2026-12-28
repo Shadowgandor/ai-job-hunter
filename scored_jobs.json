@@ -10802,18 +10802,18 @@
   {
     "job": {
       "id": "13eec06675d2a82202ec455a8cbefc5b",
-      "title": "3.107 vacatures voor ai specialist in Nederland | Glassdoor",
+      "title": "3.316 vacatures voor ai specialist in Nederland | Glassdoor",
       "company": "Glassdoor",
       "location": "",
       "url": "https://www.glassdoor.nl/Vacature/nederland-ai-specialist-vacatures-SRCH_IL.0,9_IN178_KO10,23.htm",
-      "snippet": "Zoek vacatures voor Ai specialist in Nederland met bedrijfsreviews en salarissen. 3.107 vacatures voor Ai specialist in Nederland.",
+      "snippet": "Zoek vacatures voor Ai specialist in Nederland met bedrijfsreviews en salarissen. 3.316 vacatures voor Ai specialist in Nederland.",
       "source": "ddg:glassdoor",
-      "date_found": "2026-10-24T10:13:46.064236"
+      "date_found": "2026-12-28T15:30:07.226642"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.26496151089668274,
-    "ai_native_score": 0.6325973272323608
+    "embed_sim": 0.25621461868286133,
+    "ai_native_score": 0.6200399994850159
   },
   {
     "job": {
@@ -41054,5 +41054,101 @@
     "reason": "API error",
     "embed_sim": 0.06587623804807663,
     "ai_native_score": 0.344104528427124
+  },
+  {
+    "job": {
+      "id": "3c675cc9fc73368d8a88d382e843873d",
+      "title": "AI Engineer jobs in the Netherlands, December 2026 | DataJobs",
+      "company": "DataJobs",
+      "location": "",
+      "url": "https://www.datajobs.nl/en/vacatures/ai-engineer",
+      "snippet": "Nov 11, 2026 \u00b7 AI Engineer jobs: 38 current jobs at 21 employers. Median salary \u20ac5,500 per month (52 jobs, December 2025 to December 2026).",
+      "source": "ddg:web-nl",
+      "date_found": "2026-12-28T15:29:32.618638"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4864470958709717,
+    "ai_native_score": 0.6875024437904358
+  },
+  {
+    "job": {
+      "id": "9efb4dbc7a41daa85cd114822bbf9a0e",
+      "title": "Data and AI Manager in Amsterdam bij parsionate | Magnet.me",
+      "company": "Parsionate",
+      "location": "Amsterdam",
+      "url": "https://magnet.me/nl-NL/vacature/1137126/data-and-ai-manager",
+      "snippet": "1 day ago \u00b7 Data and AI Manager \u2014 Security Consulting Manager | Senior Level | Full time | Amsterdam About the role As a Data & AI Security Practitioner within Accenture Cybersecurity, you will help clients protect data and enable the secure adoption of artificial intelligence across enterprise environments. You will contribute to data security, privacy-aware controls and the security of AI/ML systems ...",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-28T15:29:44.809059"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.42253971099853516,
+    "ai_native_score": 0.5942210555076599
+  },
+  {
+    "job": {
+      "id": "33f5b09bd64d528b97e5e60f28bdd744",
+      "title": "Consultant - AI & Data - Process & Work Excellence",
+      "company": "Process & Work Excellence",
+      "location": "Amsterdam",
+      "url": "https://magnet.me/nl-NL/vacature/1137119/consultant---ai---data---process---work-excellence",
+      "snippet": "1 day ago \u00b7 Consultant - AI & Data - Process & Work Excellence Process & Work Excellence Analyst | Early Career | Full time Amsterdam YOU ARE You're eager to learn how large organizations improve the way they work. You're comfortable doing research, organizing information, and helping the team stay on top of the details. You enjoy structure, take direction well, and want to understand how AI is changing ...",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-28T15:29:44.809070"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4156706631183624,
+    "ai_native_score": 0.6252505779266357
+  },
+  {
+    "job": {
+      "id": "597e8269302cf675e5d5a71d72bda18e",
+      "title": "Senior Manager - AI & Data- Process & Work Excellence",
+      "company": "AI & Data- Process & Work Excellence",
+      "location": "Amsterdam",
+      "url": "https://magnet.me/nl-NL/vacature/1137122/senior-manager---ai---data--process---work-excellence",
+      "snippet": "1 day ago \u00b7 Senior Manager - AI & Data- Process & Work Excellence Senior Level Amsterdam Full time THE WORK Embed AI into future state design for clients as well as in ways of working for your full workstream using the appropriate AI tools and creating agents strategically to aid in deliverable creation.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-28T15:29:44.809079"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4390837848186493,
+    "ai_native_score": 0.6305754780769348
+  },
+  {
+    "job": {
+      "id": "6251a0675bb6fd3cb2130abeda03932b",
+      "title": "Organisation Development Manager \u2013 AI & Transformation in ...",
+      "company": "",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1136152/organisation-development-manager--ai---transformation",
+      "snippet": "4 days ago \u00b7 Good understanding of AI, automation and data-driven ways of working (technical development experience is not required) Strong skills in business case development, process redesign, organisation design, workforce planning and benefits tracking Experience with change management, stakeholder management and adoption in a complex organisation",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-28T15:29:44.809093"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.47938621044158936,
+    "ai_native_score": 0.7507337331771851
+  },
+  {
+    "job": {
+      "id": "6efc73f46438167b699316d16d58d442",
+      "title": "Bekijk alle vacatures bij de Rijksoverheid - Werken voor ...",
+      "company": "De Rijksoverheid - Werken Voor ...",
+      "location": "",
+      "url": "https://www.werkenvoornederland.nl/vacatures?type=vacature&vakgebied=CVG.08",
+      "snippet": "Bekijk ruim 1500 vacatures bij de Rijksoverheid en meld je aan voor de vacaturemailing. Zo mis jij nooit meer een interessante vacature.",
+      "source": "ddg:web-nl",
+      "date_found": "2026-12-28T15:30:28.530586"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.02470233105123043,
+    "ai_native_score": 0.5009828805923462
   }
 ]
