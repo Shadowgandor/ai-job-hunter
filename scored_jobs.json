@@ -14354,18 +14354,18 @@
   {
     "job": {
       "id": "353b8c24ac5d9b81093b1b8ecc9b83e4",
-      "title": "MLOps Engineer - Picnic - Werken in AI",
+      "title": "MLOps Engineer \u2013 Picnic - Werken in AI",
       "company": "Werken in AI",
-      "location": "",
+      "location": "Amsterdam",
       "url": "https://werkeninai.nl/mlops-engineer-picnic/",
-      "snippet": "\ud83e\udd5c In a nutshell As a MLOps Engineer at Picnic, you'll work on building the tools and infrastructure to help our data scientists quickly build and productionize robust machine learning models.",
+      "snippet": "If you\u2019re a passionate MLOps Engineer, we\u2019re offering you the opportunity to join the diverse team at our Amsterdam HQ and make a real difference in our data-driven, scale-up environment.",
       "source": "ddg:werkeninai",
-      "date_found": "2026-10-26T12:10:32.199875"
+      "date_found": "2026-12-29T14:30:42.699523"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.3811541795730591,
-    "ai_native_score": 0.4618777632713318
+    "embed_sim": 0.4640764594078064,
+    "ai_native_score": 0.543382465839386
   },
   {
     "job": {
@@ -41150,5 +41150,53 @@
     "reason": "API error",
     "embed_sim": 0.02470233105123043,
     "ai_native_score": 0.5009828805923462
+  },
+  {
+    "job": {
+      "id": "8a2cb8c0bf08f28c5ef88681cfaa5d0c",
+      "title": "AI Automation Engineer in Utrecht bij bol | Magnet.me",
+      "company": "Bol",
+      "location": "",
+      "url": "https://www.magnet.me/nl-NL/vacature/1046009/ai-automation-engineer",
+      "snippet": "Jun 9, 2026 \u00b7 Join our team as an AI Automation Engineer. How do you make our customers happy? By helping bol deliver a high-quality, scalable customer experience without increasing operational overhead. With millions of products and constant change, traditional processes can\u2019t keep up.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-29T14:30:28.934894"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3770914375782013,
+    "ai_native_score": 0.5645318031311035
+  },
+  {
+    "job": {
+      "id": "56fba6d92667e2f9ff01783ddf3e649b",
+      "title": "Software/AI Engineer bij Harnham - Amsterdam Area - LinkedIn",
+      "company": "Harnham - Amsterdam Area - Linkedin",
+      "location": "Amsterdam",
+      "url": "https://nl.linkedin.com/jobs/view/software-ai-engineer-at-harnham-4498122856",
+      "snippet": "Dec 3, 2026 \u00b7 Solliciteer naar Software/AI Engineer bij Harnham in Amsterdam Area. Fulltime Senior medewerker rol. Bekijk verantwoordelijkheden, kwalificaties en vergelijkbare vacatures op LinkedIn.",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-29T14:30:51.981337"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3873288631439209,
+    "ai_native_score": 0.6241027116775513
+  },
+  {
+    "job": {
+      "id": "1494e0655df236d50701b57061215441",
+      "title": ".NET Developer AI in Utrecht | Pearson & Partners",
+      "company": "Pearson & Partners",
+      "location": "Utrecht",
+      "url": "https://pearsonpartners.nl/vacature/net-developer-ai/",
+      "snippet": "Oct 27, 2026 \u00b7 Een softwarebedrijf voor accountants en ondernemers neemt een .NET developer aan die AI dagelijks inzet om sneller en beter te bouwen. Een softwarebedrijf in de provincie Utrecht bouwt een cloudplatform voor accountants, administratiekantoren en ondernemers. Het team neemt een .NET Developer AI aan.",
+      "source": "ddg:web-nl",
+      "date_found": "2026-12-29T14:30:56.153301"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.3864327073097229,
+    "ai_native_score": 0.7244285345077515
   }
 ]
