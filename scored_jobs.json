@@ -9574,14 +9574,14 @@
       "company": "",
       "location": "",
       "url": "https://nl.linkedin.com/jobs/artificial-intelligence-engineer-jobs",
-      "snippet": "1,000+ topvacatures voor Artificial Intelligence Engineer in Nederland vandaag. Benut uw professionele netwerk en vind een baan. Dagelijks worden nieuwe vacatures voor Artificial...",
+      "snippet": "3,000+ topvacatures voor Artificial Intelligence Engineer in Nederland vandaag. Benut uw professionele netwerk en vind een baan. Dagelijks worden nieuwe vacatures voor Artificial...",
       "source": "ddg:linkedin",
-      "date_found": "2026-10-27T11:32:31.536274"
+      "date_found": "2026-12-31T13:52:03.875428"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.2508500814437866,
-    "ai_native_score": 0.6746498942375183
+    "embed_sim": 0.25903749465942383,
+    "ai_native_score": 0.6758780479431152
   },
   {
     "job": {
@@ -13394,18 +13394,18 @@
   {
     "job": {
       "id": "5c2b9a679fea31ce1984b3605321efc5",
-      "title": "82 vacature (s) voor Artificial intelligence engineer in Nederland",
+      "title": "115 vacatures voor artificial intelligence engineer in ...",
       "company": "",
       "location": "",
       "url": "https://www.glassdoor.nl/Vacature/nederland-artificial-intelligence-engineer-vacatures-SRCH_IL.0,9_IN178_KO10,42.htm",
-      "snippet": "Zoek vacatures voor Artificial intelligence engineer in Nederland met bedrijfsreviews en salarissen. 82 vacatures voor Artificial intelligence engineer in Nederland.",
+      "snippet": "Zoek vacatures voor Artificial intelligence engineer in Nederland met bedrijfsreviews en salarissen. 115 vacatures voor Artificial intelligence engineer in Nederland.",
       "source": "ddg:glassdoor",
-      "date_found": "2026-10-29T12:12:56.740768"
+      "date_found": "2026-12-31T13:51:22.673073"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.316356897354126,
-    "ai_native_score": 0.6956857442855835
+    "embed_sim": 0.3030444383621216,
+    "ai_native_score": 0.6787739992141724
   },
   {
     "job": {
@@ -31058,18 +31058,18 @@
   {
     "job": {
       "id": "652bdaf693305d675ad248259812df6c",
-      "title": "AI Engineer / LLM Engineer bij What's Next AI - LinkedIn",
-      "company": "What'S Next Ai - Linkedin",
-      "location": "",
+      "title": "AI Engineer / LLM Engineer bij What's Next AI - Rotterdam ...",
+      "company": "What'S Next Ai - Rotterdam ...",
+      "location": "Rotterdam",
       "url": "https://nl.linkedin.com/jobs/view/ai-engineer-llm-engineer-at-what-s-next-ai-4410582755",
-      "snippet": "Debug AI systems that do not behave the way they should Work with project leads, consultants and other engineers to translate client questions into working solutions",
+      "snippet": "Solliciteer naar AI Engineer / LLM Engineer bij What's Next AI in Rotterdam. Fulltime Instapniveau rol. Bekijk verantwoordelijkheden, kwalificaties en vergelijkbare vacatures op LinkedIn.",
       "source": "ddg:linkedin",
-      "date_found": "2026-09-06T10:12:08.701155"
+      "date_found": "2026-12-31T13:52:11.734745"
     },
-    "score": 3,
-    "reason": "AI Engineer/LLM Engineer title suggests ML model building and debugging AI systems ('Debug AI systems that do not behave'), not helping teams adopt AI tools. Candidate explicitly does NOT want pure ML/model building roles.",
-    "embed_sim": 0.495451420545578,
-    "ai_native_score": 0.6375312805175781
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.37795716524124146,
+    "ai_native_score": 0.5706311464309692
   },
   {
     "job": {
@@ -41198,5 +41198,85 @@
     "reason": "API error",
     "embed_sim": 0.3864327073097229,
     "ai_native_score": 0.7244285345077515
+  },
+  {
+    "job": {
+      "id": "8f614bb03df686db1c8d7b98c69927c4",
+      "title": "Internship: Program AI Enablement (Master, non-thesis)",
+      "company": "",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1135166/internship--program-ai-enablement--master--non-thesis-",
+      "snippet": "Dec 23, 2026 \u00b7 Create simple templates, guidance and documentation so teams can use dashboards and AI-enabled ways of working consistently. Collaborate with project managers, squad leads, technical teams and other stakeholders to understand reporting needs and improve transparency.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-31T13:51:37.779900"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.5006594657897949,
+    "ai_native_score": 0.767921507358551
+  },
+  {
+    "job": {
+      "id": "d75bc3ce2e257e7cfc234c132c0c33fd",
+      "title": "AI Engineer in Amsterdam bij SuitSupply | Magnet.me",
+      "company": "Suitsupply",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1138145/ai-engineer",
+      "snippet": "1 day ago \u00b7 As one of Suitsupply\u2019s first dedicated AI Engineers, you will build the agents that turn our GCP data platform and governed context layer into automated, tool-calling workflows running real business processes. This role is forward-deployed: you will\u2026",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-31T13:51:49.337619"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.42813241481781006,
+    "ai_native_score": 0.5641211867332458
+  },
+  {
+    "job": {
+      "id": "4ecb31154e88217b1a5463a1375afa40",
+      "title": "AI Engineer in Amsterdam at SuitSupply | Magnet.me",
+      "company": "Magnet.me",
+      "location": "",
+      "url": "https://magnet.me/en/opportunity/1120332/ai-engineer",
+      "snippet": "Dec 2, 2026 \u00b7 As one of Suitsupply\u2019s first dedicated AI Engineers, you will build the agents that turn our GCP data platform and governed context layer into automated, tool-calling workflows running real business processes.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-31T13:51:49.337680"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4223680794239044,
+    "ai_native_score": 0.6457347869873047
+  },
+  {
+    "job": {
+      "id": "23c68a727d0df698ca44ff7b3a18ed0c",
+      "title": "AI Engineering Lead | AI Management & Operational ...",
+      "company": "AI Management & Operational ...",
+      "location": "",
+      "url": "https://nl.linkedin.com/jobs/view/ai-engineering-lead-ai-management-operational-excellence-data-ai-at-ikea-4505922659",
+      "snippet": "Dec 23, 2026 \u00b7 As AI Engineering Lead, you are the hands-on technical leader for AI engineering across Inter IKEA. Your purpose is to help the business turn data into action: AI solutions that solve real...",
+      "source": "ddg:linkedin",
+      "date_found": "2026-12-31T13:52:03.875439"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.498157799243927,
+    "ai_native_score": 0.7349109053611755
+  },
+  {
+    "job": {
+      "id": "fccbf994dca7c668e693a608d0ffd54c",
+      "title": "AI software developer in Enschede bij OVSoftware (APELDOORN ...",
+      "company": "Ovsoftware (Apeldoorn ...",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1087967/ai-software-developer",
+      "snippet": "Sep 29, 2026 \u00b7 AI software developer: Ben jij een developer met minimaal twee jaar werkervaring en een enorme passie voor AI? Volg jij de nieuwste ontwikkelingen op de voet, experimenteer je hier zelf actief mee en krijg je energie van het meenemen van anderen? Dan zijn wij bij OVSoftware op zoek naar jou.",
+      "source": "ddg:magnet",
+      "date_found": "2026-12-31T13:52:19.681421"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.36042216420173645,
+    "ai_native_score": 0.7272892594337463
   }
 ]
