@@ -6258,18 +6258,18 @@
   {
     "job": {
       "id": "9d7163a136c98d524e2a19fab6b8057e",
-      "title": "500+ vacatures voor Ai Developer en werk in Amsterdam 19 ...",
+      "title": "600+ vacatures voor Ai Developer en werk in Amsterdam 30 ...",
       "company": "",
-      "location": "",
+      "location": "Amsterdam",
       "url": "https://nl.indeed.com/q-ai-developer-l-amsterdam-centrum-vacatures.html",
-      "snippet": "We zoeken een ervaren full stack developer die een belangrijke rol wil spelen in de verdere ontwikkeling van het platform. Je werkt aan de chat interface, het adminpanel, de backend, realtime communicatie en integraties met externe diensten.",
+      "snippet": "Ai Developer vacatures in Amsterdam. Senior Data Engineer, Cloud Engineer, Product Owner en meer op Indeed.com",
       "source": "ddg:indeed",
-      "date_found": "2026-10-07T12:34:48.394584"
+      "date_found": "2027-01-01T14:28:15.175151"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.20651262998580933,
-    "ai_native_score": 0.6517581343650818
+    "embed_sim": 0.3101317584514618,
+    "ai_native_score": 0.625425398349762
   },
   {
     "job": {
@@ -14546,18 +14546,18 @@
   {
     "job": {
       "id": "7600b724b19ffb17da3642149c98d5be",
-      "title": "518 vacatures voor ai software developer in Nederland | Glassdoor",
-      "company": "Glassdoor",
+      "title": "476 vacature (s) voor Ai software developer in Nederland",
+      "company": "",
       "location": "",
       "url": "https://www.glassdoor.nl/Vacature/nederland-ai-software-developer-vacatures-SRCH_IL.0,9_IN178_KO10,31.htm",
-      "snippet": "Zoek vacatures voor Ai software developer in Nederland met bedrijfsreviews en salarissen. 518 vacatures voor Ai software developer in Nederland.",
+      "snippet": "Zoek vacatures voor Ai software developer in Nederland met bedrijfsreviews en salarissen. 476 vacatures voor Ai software developer in Nederland.",
       "source": "ddg:glassdoor",
-      "date_found": "2026-10-29T12:13:14.643937"
+      "date_found": "2027-01-01T14:27:54.788737"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.32297277450561523,
-    "ai_native_score": 0.7144379019737244
+    "embed_sim": 0.2660678029060364,
+    "ai_native_score": 0.6974186897277832
   },
   {
     "job": {
@@ -23588,16 +23588,16 @@
       "id": "150ae69dbf226561cbb37a212649c831",
       "title": "Werken in AI",
       "company": "",
-      "location": "Hilversum",
+      "location": "",
       "url": "https://werkeninai.nl/feed/",
-      "snippet": "Vacature: KRO-NCRV in Hilversum zoekt een fulltime Creative Technologist (AI & Interactie) voor 32 tot 36 uur per week | Salaris: tussen \u20ac3.449,57 en \u20ac5.056,94 per maand | Sluitingsdatum: 16 april 2026.",
+      "snippet": "Als Prompt Engineer maak je onze chatbots slimmer en persoonlijker, zodat ze klanten vriendelijker en effici\u00ebnter helpen. Je stuurt LLM\u2019s aan met slimme prompts en bouwt prototype agents in Python met LangChain.",
       "source": "ddg:werkeninai",
-      "date_found": "2026-09-25T11:03:26.976600"
+      "date_found": "2027-01-01T14:27:22.181058"
     },
-    "score": 4,
-    "reason": "Creative Technologist (AI & Interactie) at KRO-NCRV Hilversum \u2014 location acceptable (Hilversum in range). Role could have AI adoption aspects but 'Creative Technologist' suggests media/production focus rather than developer enablement for engineering teams. Ambiguous fit.",
-    "embed_sim": 0.330288290977478,
-    "ai_native_score": 0.7113139033317566
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.25200939178466797,
+    "ai_native_score": 0.5933126211166382
   },
   {
     "job": {
@@ -33894,14 +33894,14 @@
       "company": "Dept\u00ae",
       "location": "",
       "url": "https://magnet.me/nl-NL/vacature/1087360/ai-engineer",
-      "snippet": "Experience with cloud platforms (AWS, Azure, GCP) and their respective AI services (SageMaker, Azure ML, Vertex AI) Solid proficiency in Python and experience writing clean, testable, reusable code in professional software development environments.",
+      "snippet": "3 days ago \u00b7 We are seeking a talented and passionate AI Engineer to join our growing team. In this role, you will design, develop, and deploy AI solutions for our clients across various industries.",
       "source": "ddg:magnet",
-      "date_found": "2026-10-01T12:21:13.689907"
+      "date_found": "2027-01-01T14:28:34.421488"
     },
     "score": 0,
     "reason": "API error",
-    "embed_sim": 0.5245444774627686,
-    "ai_native_score": 0.5297750234603882
+    "embed_sim": 0.48485642671585083,
+    "ai_native_score": 0.6622287034988403
   },
   {
     "job": {
@@ -41278,5 +41278,37 @@
     "reason": "API error",
     "embed_sim": 0.36042216420173645,
     "ai_native_score": 0.7272892594337463
+  },
+  {
+    "job": {
+      "id": "71577cc72a0bc3d87a5e7a70419e331a",
+      "title": "Experienced AI & Data Specialist in Amsterdam bij Roland ...",
+      "company": "Roland ...",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1129775/experienced-ai---data-specialist",
+      "snippet": "Dec 13, 2026 \u00b7 As an Experienced AI & Data Specialist at Roland Berger, you will work at the intersection of AI, data and strategy, using new and innovative technologies and analytical approaches to solve real business challenges.",
+      "source": "ddg:magnet",
+      "date_found": "2027-01-01T14:27:50.607517"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.4143725037574768,
+    "ai_native_score": 0.6481366157531738
+  },
+  {
+    "job": {
+      "id": "82d6ac11e28232cd0e94de3878c46c87",
+      "title": "AI Agent Engineer in Hilversum bij Hunkem\u00f6ller | Magnet.me",
+      "company": "Hunkem\u00f6ller",
+      "location": "",
+      "url": "https://magnet.me/nl-NL/vacature/1137997/ai-agent-engineer",
+      "snippet": "2 days ago \u00b7 Collaborate with HR\u2019s AI enablement lead on onboarding and training. Connect Personal Workflows: Help colleagues who already work with Copilot or Claude turn a personal workflow into one that a whole team can rely on.",
+      "source": "ddg:magnet",
+      "date_found": "2027-01-01T14:28:34.421449"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.5024124383926392,
+    "ai_native_score": 0.7594813108444214
   }
 ]
