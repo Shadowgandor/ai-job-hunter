@@ -12754,18 +12754,18 @@
   {
     "job": {
       "id": "b0ae812e36ab2087ea72fd919041def2",
-      "title": "Onboarding & Adoption Specialist in Zwolle bij Roxit | Magnet.me",
+      "title": "Onboarding & Adoption Specialist in Zwolle bij Roxit | Magnet ...",
       "company": "Roxit",
       "location": "",
       "url": "https://magnet.me/nl-NL/vacature/1046945/onboarding---adoption-specialist",
-      "snippet": "Als Onboarding & Adoption Specialist ben jij de schakel tussen product en praktijk: je laat gebruikers vanaf dag \u00e9\u00e9n maximale waarde uit onze ...",
+      "snippet": "Als Onboarding & Adoption Specialist ben jij de schakel tussen product en praktijk: je laat gebruikers vanaf dag \u00e9\u00e9n maximale waarde uit onze software halen. Slim met data, AI en je inlevingsvermogen, gewoon d\u00f3\u00e9n, samen verbeteren, elke gebruiker iets verder helpen. Herken je jezelf hierin? Dan is dit de functie voor jou!",
       "source": "ddg:magnet",
-      "date_found": "2026-06-13T08:54:25.363418"
+      "date_found": "2027-01-02T12:59:45.595559"
     },
-    "score": 3,
-    "reason": "Onboarding & Adoption Specialist at Roxit in Zwolle (unclear exact location, ~80km from Utrecht, at edge of range). Role focuses on product adoption but no indication this is AI-focused or for engineering teams.",
-    "embed_sim": 0.21196331083774567,
-    "ai_native_score": 0.5203878283500671
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.21898269653320312,
+    "ai_native_score": 0.531082808971405
   },
   {
     "job": {
@@ -41310,5 +41310,37 @@
     "reason": "API error",
     "embed_sim": 0.5024124383926392,
     "ai_native_score": 0.7594813108444214
+  },
+  {
+    "job": {
+      "id": "f5b7e199eb06cedf5b063ac8aabbdfb0",
+      "title": "200+ vacatures voor Adoptie Specialist en werk: 16 december ...",
+      "company": "",
+      "location": "",
+      "url": "https://nl.indeed.com/q-adoptie-specialist-vacatures.html?vjk=b348552258aa501c",
+      "snippet": "Alle vacatures voor CGI - Maastricht vacatures - vacatures voor Specialist (m/v) in Maastricht bekijken Zoeken op salaris: AI Adoptie Specialist- Maastricht salarissen in Maastricht Zie veelgestelde vragen en antwoorden over CGI",
+      "source": "ddg:web-nl",
+      "date_found": "2027-01-02T12:59:02.294132"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.12690216302871704,
+    "ai_native_score": 0.5550510287284851
+  },
+  {
+    "job": {
+      "id": "5095a7c022f2cef77fc07db8233d876b",
+      "title": "Azure Integration Platform Engineer in Utrecht | Pearson ...",
+      "company": "Pearson ...",
+      "location": "Utrecht",
+      "url": "https://pearsonpartners.nl/vacature/azure-integration-platform-engineer/",
+      "snippet": "Dec 21, 2026 \u00b7 Consultancy, Utrecht, Nederland, geplaatst 21 dec 2026 Solliciteer \u2192 Contract Vast dienstverband Markt Cloud Cloud Branche IT en software IT en software Locatie Utrecht Uren 36-40 uur per week Salaris \u20ac5.500 per maand Werkgever Consultancy Solliciteer op deze vacature",
+      "source": "ddg:web-nl",
+      "date_found": "2027-01-02T12:59:36.741610"
+    },
+    "score": 0,
+    "reason": "API error",
+    "embed_sim": 0.1571827530860901,
+    "ai_native_score": 0.40416908264160156
   }
 ]
